@@ -1,0 +1,114 @@
+[
+  {
+    "target": "soh_pct",
+    "fold": 0,
+    "train_cells": [
+      "('NASA', 'B0006')",
+      "('NASA', 'B0007')",
+      "('NASA', 'B0018')"
+    ],
+    "test_cells": [
+      "('NASA', 'B0005')"
+    ],
+    "n_train": 466,
+    "n_test": 167
+  },
+  {
+    "target": "soh_pct",
+    "fold": 1,
+    "train_cells": [
+      "('NASA', 'B0005')",
+      "('NASA', 'B0007')",
+      "('NASA', 'B0018')"
+    ],
+    "test_cells": [
+      "('NASA', 'B0006')"
+    ],
+    "n_train": 466,
+    "n_test": 167
+  },
+  {
+    "target": "soh_pct",
+    "fold": 2,
+    "train_cells": [
+      "('NASA', 'B0005')",
+      "('NASA', 'B0006')",
+      "('NASA', 'B0018')"
+    ],
+    "test_cells": [
+      "('NASA', 'B0007')"
+    ],
+    "n_train": 466,
+    "n_test": 167
+  },
+  {
+    "target": "soh_pct",
+    "fold": 3,
+    "train_cells": [
+      "('NASA', 'B0005')",
+      "('NASA', 'B0006')",
+      "('NASA', 'B0007')"
+    ],
+    "test_cells": [
+      "('NASA', 'B0018')"
+    ],
+    "n_train": 501,
+    "n_test": 132
+  },
+  {
+    "target": "rul_cycles",
+    "fold": 0,
+    "train_cells": [
+      "('NASA', 'B0006')",
+      "('NASA', 'B0007')",
+      "('NASA', 'B0018')"
+    ],
+    "test_cells": [
+      "('NASA', 'B0005')"
+    ],
+    "n_train": 191,
+    "n_test": 74
+  },
+  {
+    "target": "rul_cycles",
+    "fold": 1,
+    "train_cells": [
+      "('NASA', 'B0005')",
+      "('NASA', 'B0007')",
+      "('NASA', 'B0018')"
+    ],
+    "test_cells": [
+      "('NASA', 'B0006')"
+    ],
+    "n_train": 203,
+    "n_test": 62
+  },
+  {
+    "target": "rul_cycles",
+    "fold": 2,
+    "train_cells": [
+      "('NASA', 'B0005')",
+      "('NASA', 'B0006')",
+      "('NASA', 'B0018')"
+    ],
+    "test_cells": [
+      "('NASA', 'B0007')"
+    ],
+    "n_train": 180,
+    "n_test": 85
+  },
+  {
+    "target": "rul_cycles",
+    "fold": 3,
+    "train_cells": [
+      "('NASA', 'B0005')",
+      "('NASA', 'B0006')",
+      "('NASA', 'B0007')"
+    ],
+    "test_cells": [
+      "('NASA', 'B0018')"
+    ],
+    "n_train": 221,
+    "n_test": 44
+  }
+]

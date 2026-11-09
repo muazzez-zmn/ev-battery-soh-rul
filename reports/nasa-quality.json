@@ -1,0 +1,22 @@
+[
+  {
+    "cell_id": "B0005",
+    "record": 313,
+    "reason": "Geçerli önceki şarj yok"
+  },
+  {
+    "cell_id": "B0006",
+    "record": 313,
+    "reason": "Geçerli önceki şarj yok"
+  },
+  {
+    "cell_id": "B0007",
+    "record": 313,
+    "reason": "Geçerli önceki şarj yok"
+  },
+  {
+    "cell_id": "B0018",
+    "record": 115,
+    "reason": "Geçersiz şarj ölçümü veya geriye giden zaman"
+  }
+]

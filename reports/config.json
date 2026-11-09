@@ -1,0 +1,141 @@
+{
+  "kind": "development_pilot_not_external_validation",
+  "created_at": "2026-11-09T09:56:52.579823+00:00",
+  "data_sha256": "65684da713e8125e8ce08f7ec02dc9bace61b2577cb937f05c9aa5b605ce9a9b",
+  "git_commit": "uncommitted",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "features": [
+    "cycle_index",
+    "charge_duration_s",
+    "charge_voltage_mean_V",
+    "charge_voltage_std_V",
+    "charge_current_mean_A",
+    "charge_temp_max_C"
+  ],
+  "models": [
+    "mean",
+    "rf",
+    "xgb"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "threshold_pct": 80.0,
+  "q_ref": "nominal_capacity_Ah",
+  "eol": "first_observed_crossing",
+  "split": "leave_one_cell_out",
+  "tuning": "none; fixed pilot parameters",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.2.0"
+  },
+  "elapsed_s": 7.555059500038624,
+  "source_sha256": {
+    "__init__.py": "26ff8740902d2e969aa0037405e13fd215ed42d81684ec343318a3f0caa5fdb4",
+    "cli.py": "c241de80488ae1922e77cac8c795e489cb5841595e581f3e4e6f06d85f844a98",
+    "experiment.py": "f31e56fd3b57df9aa627702dab55e390979f0c489bb7d0d9e2215b776cbb3ea9",
+    "inference.py": "c9809269fb19496f9ad59b10667d39a90d879fe1d2d04ef2e51cd951d1e4a962",
+    "metrics.py": "285f747baef6ed286cfc8b4f98efc37b88174721c36e187b80c85bbe124c0e43",
+    "models.py": "46715bab11d9882332d1bc78ecbf27561d9de556462fa03dda70325148ced21d",
+    "nasa.py": "03a61263f682e7b8eab430244d550a3bb6c1bcddcbe99768f2ed52044f3411f5",
+    "schema.py": "466bba96423d77e8c06fabc2bf447e7f864bb94103fc1f9ec1d7bfae97acc53e",
+    "targets.py": "20017248a69d6a438a788606d8a9f298d9632057c4b2d92db6bdcd67d7444793"
+  },
+  "model_parameters": {
+    "mean": {
+      "constant": null,
+      "quantile": null,
+      "strategy": "mean"
+    },
+    "rf": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": 6,
+      "max_features": 1.0,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 5,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 150,
+      "n_jobs": 1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "xgb": {
+      "objective": "reg:squarederror",
+      "base_score": null,
+      "booster": null,
+      "callbacks": null,
+      "colsample_bylevel": null,
+      "colsample_bynode": null,
+      "colsample_bytree": null,
+      "device": null,
+      "early_stopping_rounds": null,
+      "enable_categorical": false,
+      "eval_metric": null,
+      "feature_types": null,
+      "feature_weights": null,
+      "gamma": null,
+      "grow_policy": null,
+      "importance_type": null,
+      "interaction_constraints": null,
+      "learning_rate": 0.04,
+      "max_bin": null,
+      "max_cat_threshold": null,
+      "max_cat_to_onehot": null,
+      "max_delta_step": null,
+      "max_depth": 3,
+      "max_leaves": null,
+      "min_child_weight": null,
+      "missing": NaN,
+      "monotone_constraints": null,
+      "multi_strategy": null,
+      "n_estimators": 150,
+      "n_jobs": 1,
+      "num_parallel_tree": null,
+      "random_state": 42,
+      "reg_alpha": null,
+      "reg_lambda": 5,
+      "sampling_method": null,
+      "scale_pos_weight": null,
+      "subsample": null,
+      "tree_method": null,
+      "validate_parameters": null,
+      "verbosity": null
+    }
+  },
+  "censoring": [
+    {
+      "dataset_id": "NASA",
+      "cell_id": "B0005",
+      "censored": false
+    },
+    {
+      "dataset_id": "NASA",
+      "cell_id": "B0006",
+      "censored": false
+    },
+    {
+      "dataset_id": "NASA",
+      "cell_id": "B0007",
+      "censored": false
+    },
+    {
+      "dataset_id": "NASA",
+      "cell_id": "B0018",
+      "censored": false
+    }
+  ]
+}

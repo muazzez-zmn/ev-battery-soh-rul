@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/processed/
+runs/
+*.joblib
+.env
+github-issues.png
+issue-plan.json
+github-issue-links.md
+publish-payload.json
+*.egg-info/
+build/
+dist/
+reports/demo.png

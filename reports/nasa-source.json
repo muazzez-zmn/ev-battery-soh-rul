@@ -1,0 +1,13 @@
+{
+  "url": "https://phm-datasets.s3.amazonaws.com/NASA/5.+Battery+Data+Set.zip",
+  "retrieved_at": "2026-11-09T09:52:26.432721+00:00",
+  "sha256": "82302a7db4fc1b34e0b6676326610438d43b816bdf11a69d1d012a464ef2f92e",
+  "bytes": 209708670,
+  "extracted": [
+    "B0005.mat",
+    "B0006.mat",
+    "B0007.mat",
+    "B0018.mat"
+  ],
+  "citation": "B. Saha and K. Goebel (2007), Battery Data Set, NASA PCoE"
+}

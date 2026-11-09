@@ -2,7 +2,32 @@
 
 Makine öğrenmesi ve derin öğrenme modellerinin farklı veri setlerinde genelleme başarısını inceleyen bilgisayar mühendisliği tasarım çalışması.
 
-> Durum: Araştırma ve geliştirme planı hazırdır. Henüz model eğitimi veya deney sonucu bulunmamaktadır.
+> Durum: İlk çalışan NASA pilotu hazır. RF/XGBoost ve ortalama baseline, hücre bazlı deneyler, hedef hesaplamaları ve Streamlit demo uygulandı. CALCE/MIT, LSTM/Transformer ve veri setleri arası genelleme henüz uygulanmadı.
+
+## Çalıştırma (Python 3.11)
+
+Yeni bir ortamda:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[demo]"
+.\.venv\Scripts\python.exe scripts/download_nasa.py
+.\.venv\Scripts\python.exe -m battery.cli prepare-nasa --input data/raw/nasa
+.\.venv\Scripts\python.exe -m battery.cli benchmark --output runs/nasa-pilot-v2
+.\.venv\Scripts\python.exe -m battery.cli train-demo
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py --server.address 127.0.0.1
+```
+
+Linux/macOS'ta `.venv/Scripts/python.exe` yerine `.venv/bin/python` kullanın. Bu çalışma bilgisayarında hazır paketleri kullanan `.venv` oluşturuldu; indirme, dönüştürme ve eğitim adımları tamamlandı. Burada demoyu açmak için son komut yeterlidir.
+
+İlk indirme yaklaşık 200 MB'dır; yalnız B0005, B0006, B0007 ve B0018 MAT dosyaları çıkarılır. Arşiv ve dosya hash'leri kaydedilir. Deney çıktıları aynı klasöre tekrar yazılmaz; yeni koşuda farklı `--output` verin. Uygulama varsayılan olarak `runs/nasa-pilot-v2` sonuçlarını okur. Model klasörü zaten varsa yeni `train-demo --output` seçin; uygulamanın varsayılan modeli `runs/demo-model` konumundadır.
+
+### İlk sonuçlar ve kapsam
+
+[Deney raporu](reports/nasa-pilot.md) ve [ölçüm/etiket protokolü](docs/protocol.md). Demo, ham zaman serisi değil, belgelenmiş şarj öznitelik CSV'si kabul eder. Yalnız güvenilen yerel model dosyaları yüklenir.
+
+`runs/` içinde tahminler, hücre bazlı metrikler, splitler, kullanılan parametreler, kaynak kod hash'leri ve çalışma süreleri bulunur. Ham veriler ve model ağırlıkları Git'e eklenmez. GitHub'a yalnız kod, manifestler ve özet değerlendirme sonuçları gönderilir.
 
 ## Amaç
 
@@ -75,3 +100,4 @@ Batarya verimliliği, kestirimci bakım ve atık azaltımına olası katkılar t
 - [Birleşmiş Milletler SKA](https://sdgs.un.org/goals)
 
 Veri ve kod kullanım koşulları ayrı değerlendirilir. Ham veri bu depoya eklenmez. CALCE atıf koşulları ve Severson modelleme kodunun lisans notu #3 kapsamında belgelenir.
+

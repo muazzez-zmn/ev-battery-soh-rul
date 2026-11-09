@@ -1,0 +1,9 @@
+dataset_id,cell_id,target,total_rows,eligible_rows,censored
+NASA,B0005,soh_pct,168,167,False
+NASA,B0006,soh_pct,168,167,False
+NASA,B0007,soh_pct,168,167,False
+NASA,B0018,soh_pct,132,132,False
+NASA,B0005,rul_cycles,168,74,False
+NASA,B0006,rul_cycles,168,62,False
+NASA,B0007,rul_cycles,168,85,False
+NASA,B0018,rul_cycles,132,44,False
