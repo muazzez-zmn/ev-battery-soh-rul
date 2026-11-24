@@ -2,6 +2,7 @@
   "name": "ev-battery-soh-rul-web",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "EV batarya SOH/RUL tahmin arayüzü (araştırma prototipi)",
   "scripts": {
     "dev": "next dev",
