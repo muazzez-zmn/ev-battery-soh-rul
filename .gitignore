@@ -1,0 +1,52 @@
+# --- Veri: ham/ara/işlenmiş veri Git'e eklenmez (bkz. docs/setup.md) ---
+data/*
+!data/README.md
+
+# --- Model ağırlıkları ve deney çıktıları ---
+models/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.onnx
+reports/runs/
+reports/tmp/
+mlruns/
+
+# --- Büyük/ham veri biçimleri (yanlışlıkla eklenmesin) ---
+*.mat
+*.h5
+*.hdf5
+*.parquet
+*.zip
+*.tar.gz
+
+# --- Gizli bilgiler ---
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*.json
+
+# --- Python / araçlar ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# --- İşletim sistemi / editör ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

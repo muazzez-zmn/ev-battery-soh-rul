@@ -1,0 +1,11 @@
+# CPU'da birkaç saniyede biten uçtan uca smoke deneyi (sentetik veri).
+extends: base.yaml
+
+experiment:
+  name: smoke
+
+data:
+  source: synthetic
+  synthetic:
+    n_cells: 8
+    max_cycles: 120

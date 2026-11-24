@@ -1,0 +1,26 @@
+# Tüm deneylerin ortak varsayılanları. Diğer yapılandırmalar "extends: base.yaml" ile devralır.
+seed: 42
+
+experiment:
+  name: base
+
+data:
+  source: synthetic          # synthetic | nasa | calce | severson (adaptörler #5–#7)
+  target: soh
+  features:
+    - internal_resistance_ohm
+    - discharge_v_mean
+    - temperature_max_c
+    - charge_time_min
+
+split:
+  strategy: cell_holdout     # aynı hücre iki bölüme düşmez (#9'da genişletilecek)
+  test_fraction: 0.25
+
+model:
+  name: ridge
+  params:
+    alpha: 1.0
+
+output:
+  root: reports/runs
