@@ -6,4 +6,5 @@ scikit-learn==1.9.1
 pyyaml==6.0.3
 openpyxl==3.1.5  # CALCE .xlsx (#6)
 xlrd==2.0.2  # CALCE .xls (#6)
+h5py==3.14.0  # Severson MATLAB 7.3 / HDF5 (#7)
 pytest==9.1.1
