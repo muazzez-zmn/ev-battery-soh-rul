@@ -1,0 +1,4 @@
+dataset_id,cell_id,chemistry,nominal_capacity_Ah,form_factor,manufacturer_model,batch_id,protocol,ambient_temperature_C,source_files,notes
+nasa,B0005,,2.0,cylindrical_18650,,BatteryAgingARC-FY08Q4,cc_discharge_2A,,nasa_B0005,Kaynak yalnızca 'oda sıcaklığı' diyor; sayısal değer bilinmiyor → null
+calce,CS2_35,LCO,1.1,prismatic,,,cc_discharge_1C,,calce_CS2_35,
+severson,EXAMPLE_BARCODE_01,LFP,1.1,cylindrical_18650,A123 APR18650M1A,2017-06-30,fastcharge_5.4C(60%)-3C,30.0,severson_2017-06-30,
