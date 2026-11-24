@@ -1,13 +1,16 @@
 # Batarya Ömrü — web arayüzü
 
-Döngü verisinden batarya sağlık durumu (SOH) ve kalan faydalı ömür (RUL) tahmini yapan Next.js uygulaması. Araştırma prototipidir; sonuçlar laboratuvar hücrelerine dayanır ve gerçek EV paketleri için güvenlik, garanti veya ikinci ömür onayı değildir.
+Elektrikli araç sahiplerine bataryalarının sağlığını anlatan, değerlendiren ve bakım önerileri veren Next.js uygulaması. Ayrıca araştırmacılar için laboratuvar hücre verisiyle SOH/RUL tahmini yapan bir uzman aracı içerir. Sonuçlar bilgilendirme amaçlı tahminlerdir; teşhis, garanti veya ikinci el değerlemesi yerine geçmez.
 
 ## Sayfalar
 
 | Yol | İçerik |
 |---|---|
-| `/` | Proje tanıtımı ve örnek hücre üzerinde canlı tahmin grafiği |
-| `/tahmin` | Tahmin aracı: CSV yükleme, kolon/birim kontrolü, önizleme, SOH/RUL kartları, geçmiş/tahmin/gerçek grafiği |
+| `/` | Araç sahibi için bilgilendirme: SOH nedir, neden yıpranır, gerçek araç verileri, garanti, SSS |
+| `/degerlendir` | 3 adımlı form: araç, batarya durumu (SOH / menzil / bilinmiyor), kullanım alışkanlıkları |
+| `/sonuc` | Genel değerlendirme, SOH, %80'e kalan süre, garanti sonu beklentisi, yıllara göre grafik, alışkanlık karnesi, kişisel öneriler |
+| `/bakim` | Batarya bakım rehberi: şarj seviyesi (NMC/LFP), hızlı şarj, sıcak/soğuk, uzun park, mitler, kontrol listesi, ikinci el; kaynaklı |
+| `/tahmin` | Uzman aracı: hücre döngü CSV'si yükleme, kolon/birim kontrolü, SOH/RUL kartları, geçmiş/tahmin/gerçek grafiği |
 | `/veri` | Veri setleri, lisans ve atıf koşulları |
 | `/yontem` | Hedef tanımları, görevler, değerlendirme protokolü, modeller |
 | `POST /api/predict` | Programatik tahmin (aşağıda) |
@@ -18,11 +21,20 @@ Döngü verisinden batarya sağlık durumu (SOH) ve kalan faydalı ömür (RUL) 
 cd web
 npm install
 npm run dev        # http://localhost:3000
-npm test           # hesap çekirdeği birim testleri (Node ≥ 22.18)
+npm test           # hesap birim testleri: lib/battery.ts ve lib/owner.ts (Node ≥ 22.18)
 npm run build      # üretim derlemesi + tip denetimi
 ```
 
-## Tahmin nasıl yapılıyor?
+## Araç sahibi değerlendirmesi nasıl yapılıyor?
+
+Hesaplar `lib/owner.ts` içindedir ve tarayıcıda çalışır. Form verisi sonuç sayfasına adresin `#` kısmıyla taşınır, bu yüzden sunucuya gitmez ve kaydedilmez.
+
+- **Kaynak oranlar:** Geotab EV Battery Health (2025 analizi; 21 modelden 22 700+ araç). Ortalama yıllık kayıp %2,3; az hızlı şarj (<%12 oturum) %1,5; sık hızlı şarj %2,5; ağırlıklı 100 kW üstü %3,0. Sıcak iklim +%0,4, en yoğun kullanım +%0,8.
+- **Kişisel hız:** Kullanıcı SOH ya da menzil verdiyse bugüne kadarki kayıp hızı alışkanlık modeliyle harmanlanır (ağırlık = yaş / 6, en az 0,2, en fazla 0,7). Ölçüm yoksa yalnız alışkanlık modeli kullanılır ve sonuç "tahmini" olarak işaretlenir.
+- **Varsayımlar** (kaynakta sayısal karşılığı yok; `ASSUMPTIONS` sabitinde ve sonuç sayfasında açıkça listelenir): yılda 15–25 bin km için +%0,4; aracın sık sık çok dolu/boş beklemesi için +%0,3 (LFP'de yarısı); olası aralık hızın %75–135'i.
+- **Sınırlar:** Kayıp doğrusal kabul edilir; model farkları ve arızalar hesaba katılmaz.
+
+## Hücre verisiyle tahmin (uzman aracı) nasıl yapılıyor?
 
 Hesaplar `lib/battery.ts` içindedir ve tarayıcıda çalışır; yüklenen dosya sunucuya gönderilmez.
 

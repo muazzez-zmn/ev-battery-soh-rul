@@ -4,13 +4,13 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Batarya Ömrü Tahmini",
-  description: "EV bataryalarında SOH ve kalan ömür (RUL) tahmini: araştırma prototipi.",
+  description: "Elektrikli aracınızın batarya sağlığını değerlendirin, kalan ömrünü tahmin edin ve bataryanızı uzun ömürlü kullanmayı öğrenin.",
 };
 
 const NAV = [
-  { href: "/tahmin", label: "Tahmin" },
-  { href: "/veri", label: "Veri setleri" },
-  { href: "/yontem", label: "Yöntem" },
+  { href: "/degerlendir", label: "Bataryamı değerlendir" },
+  { href: "/bakim", label: "Bakım rehberi" },
+  { href: "/yontem", label: "Araştırma" },
 ];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -28,8 +28,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </header>
         <main>{children}</main>
         <footer className="foot">
-          <p><b>Araştırma prototipi.</b> Sonuçlar laboratuvar hücrelerinden elde edilir; gerçek EV paketleri için güvenlik, garanti veya ikinci ömür onayı değildir.</p>
-          <p>Veri: NASA PCoE, CALCE (University of Maryland), Severson ve ark. (2019, CC BY 4.0). Kaynak kod: <a href="https://github.com/muazzez-zmn/ev-battery-soh-rul">github.com/muazzez-zmn/ev-battery-soh-rul</a></p>
+          <p><b>Bilgilendirme amaçlıdır.</b> Sonuçlar gerçek araç filolarının ortalamalarına ve sizin girdiğiniz bilgilere dayanan tahminlerdir; teşhis, garanti veya ikinci el değerlemesi yerine geçmez. Resmi değerlendirme için yetkili servise başvurun.</p>
+          <p>Araç verileri: Geotab EV Battery Health (2025). Araştırma verileri: NASA PCoE, CALCE (University of Maryland), Severson ve ark. (2019, CC BY 4.0). Kaynak kod: <a href="https://github.com/muazzez-zmn/ev-battery-soh-rul">github.com/muazzez-zmn/ev-battery-soh-rul</a></p>
         </footer>
       </body>
     </html>

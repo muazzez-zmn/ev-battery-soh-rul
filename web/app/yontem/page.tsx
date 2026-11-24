@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
-export const metadata: Metadata = { title: "Yöntem · Batarya Ömrü" };
+export const metadata: Metadata = { title: "Araştırma · Batarya Ömrü" };
 
 const TASKS = [
   { k: "T1", t: "SOH kestirimi", when: "Her döngü", input: "Gerilim, akım, sıcaklık, süre öznitelikleri; kapasite ve türevleri hariç" },
@@ -18,7 +19,9 @@ const MODELS = [
 export default function YontemPage() {
   return (
     <div className="page">
-      <h1>Yöntem</h1>
+      <span className="kicker">Araştırma</span>
+      <h1>Arka plandaki araştırma</h1>
+      <div className="note">Bu bölüm teknik okuyucular içindir. Araç sahibiyseniz <Link href="/degerlendir">değerlendirme aracını</Link> kullanın. Laboratuvar hücre verisiyle çalışanlar için <Link href="/tahmin">hücre verisiyle tahmin aracı</Link> ve <Link href="/veri">veri setleri</Link> sayfaları var.</div>
       <p className="lede narrow">Araştırma sorusu: bir veri setinde ölçülen tahmin başarısı, başka bir laboratuvarın hücrelerine aktarıldığında korunur mu? Bunu ölçmek için hedef tanımları ve veri ayrımları deneylerden önce sabitlendi.</p>
 
       <h2>Hedefler</h2>

@@ -25,6 +25,7 @@ const ROWS = [
 export default function VeriPage() {
   return (
     <div className="page">
+      <span className="kicker">Araştırma</span>
       <h1>Veri setleri</h1>
       <p className="lede narrow">Üç veri seti hücre tipi, kimya, sıcaklık ve çevrim protokolü bakımından birlikte farklılaşır. Bu yüzden veri setleri arası performans farkı yalnızca kimyaya bağlanamaz; sonuçlar “veri seti kayması” olarak yorumlanır.</p>
       <div className="scroll">

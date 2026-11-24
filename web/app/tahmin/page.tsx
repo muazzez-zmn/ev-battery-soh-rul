@@ -10,7 +10,8 @@ const sample = readFileSync(join(process.cwd(), "public", "ornek-sentetik-hucre.
 export default function TahminPage() {
   return (
     <div className="page">
-      <h1>Kalan ömür tahmini</h1>
+      <span className="kicker">Araştırma · uzman aracı</span>
+      <h1>Hücre verisiyle kalan ömür tahmini</h1>
       <p className="lede narrow">Döngü verisini yükleyin, nominal kapasiteyi girin ve tahmin anını seçin. Sayfa açılışta sentetik bir örnek hücreyle gelir; tüm hesap tarayıcınızda yapılır, dosyanız sunucuya gönderilmez.</p>
       <PredictTool initialCsv={sample} />
       <details className="help">
