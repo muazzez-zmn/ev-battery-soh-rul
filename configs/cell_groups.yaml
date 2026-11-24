@@ -1,0 +1,25 @@
+# Hücre protokol grupları (tabakalı katlama için). Kaynak: docs/data_sources.md (#3),
+# NASA alt arşiv README'leri ve CALCE CS2 test açıklamaları. Severson grupları #7'de eklenecek.
+#
+# Aynı gruptaki hücreler aynı ortam sıcaklığı / deşarj protokolünü paylaşır. Veri seti içi
+# K-fold'da her grup katlamalara dengeli dağıtılır; böylece bir protokol grubunun tamamı
+# tek bir test katlamasına düşmez.
+
+nasa:
+  rt_2A_cc:            [B0005, B0006, B0007, B0018]          # oda sıcaklığı, 2 A
+  t24_4A_square:       [B0025, B0026, B0027, B0028]          # 24 °C, 4 A kare dalga
+  t43_4A:              [B0029, B0030, B0031, B0032]          # 43 °C, 4 A
+  t24_4A_2A:           [B0033, B0034, B0036]                 # 24 °C, 4 A / 2 A
+  t24_44_multi:        [B0038, B0039, B0040]                 # 24 ve 44 °C, 1/2/4 A
+  t4_4A_1A:            [B0041, B0042, B0043, B0044]          # 4 °C, 4 A ve 1 A
+  t4_1A:               [B0045, B0046, B0047, B0048]          # 4 °C, 1 A
+  t4_2A_crashed:       [B0049, B0050, B0051, B0052]          # 4 °C, 2 A, yazılım çökmesi
+  t4_2A:               [B0053, B0054, B0055, B0056]          # 4 °C, 2 A
+
+calce:
+  cc_0p5C:             [CS2_8, CS2_21, CS2_33, CS2_34]
+  cc_1C:               [CS2_35, CS2_36, CS2_37, CS2_38]
+  multi_rate:          [CS2_3, CS2_9]
+  random_cutoff:       [CS2_7]
+  partial_low_soc:     [CS2_5, CS2_6]
+  partial_high_soc:    [CS2_24, CS2_25]

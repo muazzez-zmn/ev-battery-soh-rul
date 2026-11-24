@@ -1,0 +1,139 @@
+{
+  "name": "in_domain__calce",
+  "family": "in_domain",
+  "sources": [
+    "calce"
+  ],
+  "target": "calce",
+  "strategy": "stratified_group_kfold_5",
+  "seed": 2024,
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "calce/CS2_21",
+        "calce/CS2_25",
+        "calce/CS2_33",
+        "calce/CS2_34",
+        "calce/CS2_35",
+        "calce/CS2_36",
+        "calce/CS2_37",
+        "calce/CS2_6",
+        "calce/CS2_7",
+        "calce/CS2_9"
+      ],
+      "validation": [
+        "calce/CS2_3",
+        "calce/CS2_5"
+      ],
+      "test": [
+        "calce/CS2_24",
+        "calce/CS2_38",
+        "calce/CS2_8"
+      ]
+    },
+    {
+      "fold": 1,
+      "train": [
+        "calce/CS2_21",
+        "calce/CS2_3",
+        "calce/CS2_34",
+        "calce/CS2_35",
+        "calce/CS2_37",
+        "calce/CS2_38",
+        "calce/CS2_5",
+        "calce/CS2_6",
+        "calce/CS2_7",
+        "calce/CS2_9"
+      ],
+      "validation": [
+        "calce/CS2_24",
+        "calce/CS2_8"
+      ],
+      "test": [
+        "calce/CS2_25",
+        "calce/CS2_33",
+        "calce/CS2_36"
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "calce/CS2_21",
+        "calce/CS2_24",
+        "calce/CS2_25",
+        "calce/CS2_3",
+        "calce/CS2_37",
+        "calce/CS2_38",
+        "calce/CS2_5",
+        "calce/CS2_7",
+        "calce/CS2_8",
+        "calce/CS2_9"
+      ],
+      "validation": [
+        "calce/CS2_33",
+        "calce/CS2_36"
+      ],
+      "test": [
+        "calce/CS2_34",
+        "calce/CS2_35",
+        "calce/CS2_6"
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "calce/CS2_24",
+        "calce/CS2_3",
+        "calce/CS2_33",
+        "calce/CS2_34",
+        "calce/CS2_35",
+        "calce/CS2_36",
+        "calce/CS2_37",
+        "calce/CS2_38",
+        "calce/CS2_7",
+        "calce/CS2_8"
+      ],
+      "validation": [
+        "calce/CS2_25",
+        "calce/CS2_6"
+      ],
+      "test": [
+        "calce/CS2_21",
+        "calce/CS2_5",
+        "calce/CS2_9"
+      ]
+    },
+    {
+      "fold": 4,
+      "train": [
+        "calce/CS2_21",
+        "calce/CS2_24",
+        "calce/CS2_33",
+        "calce/CS2_34",
+        "calce/CS2_35",
+        "calce/CS2_36",
+        "calce/CS2_38",
+        "calce/CS2_6",
+        "calce/CS2_8",
+        "calce/CS2_9"
+      ],
+      "validation": [
+        "calce/CS2_25",
+        "calce/CS2_5"
+      ],
+      "test": [
+        "calce/CS2_3",
+        "calce/CS2_37",
+        "calce/CS2_7"
+      ]
+    }
+  ],
+  "version": "v1",
+  "access_rules": {
+    "train": "Model ve ön işleme (imputer, ölçekleyici, öznitelik seçimi) yalnız bu hücrelere fit edilir.",
+    "validation": "Hiperparametre ve erken durdurma seçimi yalnız bu hücrelerle yapılır.",
+    "test": "Yalnız seçim dondurulduktan sonra bir kez değerlendirme için açılır; seçimde kullanılmaz."
+  },
+  "split_id": "83d915a132fe3955"
+}
