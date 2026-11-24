@@ -1,0 +1,20 @@
+# Hedef tanımları (#8). Ayrıntı: docs/target_protocol.md
+# Bu değerler deney öncesi sabitlenmiştir; test sonuçlarına bakılarak değiştirilmez.
+
+primary:            # Ana protokol: tüm veri setlerinde aynı tanım
+  q_ref_method: nominal
+  eol_threshold_pct: 80.0
+  persistence: 3
+  early_life_cycles: 100
+
+sensitivity:        # Duyarlılık analizleri (ana sonuçlardan ayrı raporlanır)
+  early_reference:
+    q_ref_method: early_reference
+    early_reference_cycles: 5
+    min_reference_cycles: 3
+    eol_threshold_pct: 80.0
+    persistence: 3
+  source_original:  # Kaynakların özgün eşikleri (ayrı deney)
+    nasa:     {q_ref_method: nominal, eol_threshold_pct: 70.0, persistence: 3}   # README: 2 Ah → 1,4 Ah
+    severson: {q_ref_method: nominal, eol_threshold_pct: 80.0, persistence: 3}   # 1,1 Ah → 0,88 Ah
+    calce:    {q_ref_method: nominal, eol_threshold_pct: 80.0, persistence: 3}   # kaynakta özgün eşik belirtilmemiş
