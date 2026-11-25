@@ -36,6 +36,22 @@ Ana protokolde `nominal` seçilmesinin nedenleri:
 
 Sonucu: Bazı hücreler SOH < 100 ile başlayabilir. Örneğin NASA hücrelerinin ilk kapasitesi nominal 2 Ah'nin altındaysa başlangıç SOH'u %100'ün altında olur; gerçek değerler #5'te ölçülecek. Bu bir hata değildir ve keşifsel analizde (#10) raporlanır.
 
+### 2.1 Olanaksız ölçümler
+
+Gerçek veride bazı döngülerin kapasitesi fiziksel olarak mümkün değildir. Gerçek veri çalıştırmasında görülen örnekler:
+- NASA: nominalin %2–6'sı (yarıda kesilmiş deşarj) ve %120–130'u (kayıt hatası).
+- CALCE: birden çok döngünün tek `Cycle_Index` altında birleşmesi. Bu durum adaptörde düzeltilir.
+
+Bu tür döngüler etiketlenmez; geçerli döngü sırasına ve özniteliklere de girmez. Sayıları `cell_labels.n_implausible` sütununda raporlanır.
+
+| Kural | Değer | Gerekçe |
+|---|---|---|
+| Alt sınır | SOH < %5 | Kapasite ölçümü değil, başında kesilmiş deşarjdır |
+| Üst sınır | SOH > %115 | Hücre nominalinin %15 üstünü veremez. Bu değer birleşmiş döngü ya da kayıt hatasıdır |
+| Tek döngülük sıçrama | İki komşusundan da aynı yönde 15 yüzde puandan fazla ayrılan, komşuları ise birbirine yakın olan döngü | Ölçüm hatasıdır. Kalıcı düşüş (diz noktası) ve dinlenme sonrası birkaç puanlık toparlanma bu tanıma girmez |
+
+Kurallar hücreden bağımsızdır, sabit eşiklerle uygulanır ve hedeften öğrenilmez. Eşikler `TargetConfig` içindedir: `soh_min_pct`, `soh_max_pct`, `spike_tol_pct`.
+
 ## 3. EOL: kalıcı ilk geçiş kuralı
 
 **Ana ortak eşik: SOH < %80** (kesin küçük; tam %80,0 eşik altı sayılmaz).
@@ -128,6 +144,8 @@ T2 ve T3 ayrı görevlerdir ve sonuçları birbiriyle karşılaştırılmaz. T3 
 | Eksik referans doldurulmaz | `test_missing_reference_is_not_imputed` |
 | Kalibrasyon ve eksik döngüler sayılmaz | `test_non_aging_and_missing_cycles_are_not_counted` |
 | Severson eşiği 0,88 Ah | `test_severson_style_threshold_is_0p88_Ah` |
+| Olanaksız kapasiteler etiketlenmez | `test_implausible_capacities_are_not_labelled` |
+| Diz noktası ve küçük toparlanma korunur | `test_knee_and_small_recovery_are_kept` |
 | Sızıntı kuralları | `test_soh_task_rejects_*`, `test_label_columns_*`, `test_information_horizon`, `test_leakage_checklist_*` |
 
 Kuralların testlerce gerçekten korunduğu bilinçli bozma (mutasyon) ile doğrulanmıştır: eşik `<=` yapıldığında, kalıcılık kaldırıldığında, RUL sınırı kaydırıldığında veya `discharge_time_s` yasak listeden çıkarıldığında ilgili testler başarısız olur.
