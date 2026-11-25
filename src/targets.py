@@ -41,6 +41,10 @@ class TargetConfig:
     early_reference_cycles: int = 5  # early_reference için kullanılan ilk geçerli döngü sayısı
     min_reference_cycles: int = 3  # bu kadar geçerli döngü yoksa Q_ref eksik sayılır
     early_life_cycles: int = 100  # T3: tahmin için kullanılabilecek ilk N geçerli döngü
+    # Fiziksel olarak olanaksız kapasite ölçümleri etiketlenmez (bkz. docs/target_protocol.md, "Olanaksız ölçümler"):
+    soh_min_pct: float = 5.0  # bunun altı kapasite ölçümü değil, yarıda kesilmiş deşarjdır
+    soh_max_pct: float = 115.0  # nominalin %15'inden fazla kapasite birleşmiş döngü ya da kayıt hatasıdır
+    spike_tol_pct: float = 15.0  # iki komşusundan da bu kadar yüzde puan ayrılan tek döngü sıçrama sayılır
 
     @classmethod
     def from_dict(cls, d: dict) -> "TargetConfig":
@@ -50,6 +54,7 @@ class TargetConfig:
 CELL_LABEL_COLUMNS = [
     "dataset_id", "cell_id", "q_ref_method", "q_ref_Ah", "eol_threshold_pct", "n_valid_cycles",
     "eol_cycle", "eol_observed", "eol_at_end_of_test", "censored", "last_valid_cycle", "exclusion_reason",
+    "n_implausible",
 ]
 CYCLE_LABEL_COLUMNS = [
     "dataset_id", "cell_id", "cycle_index", "label_cycle", "soh_pct", "rul_cycles", "rul_lower_bound", "censored",
@@ -81,6 +86,30 @@ def first_sustained_crossing(soh: np.ndarray, threshold: float, persistence: int
     return None, False
 
 
+def implausible_soh(soh: np.ndarray, cfg: TargetConfig) -> np.ndarray:
+    """Olanaksız SOH değerlerinin maskesi: mutlak sınır dışı değerler ve tek döngülük sıçramalar.
+
+    Sıçrama: sınır içindeki komşularının ikisinden de aynı yönde ``spike_tol_pct``'den fazla ayrılan,
+    komşuları ise birbirine yakın olan döngü (uçlarda sonraki/önceki iki döngüye bakılır). Kalıcı
+    düşüşler (diz noktası) ve dinlenme sonrası küçük toparlanmalar bu tanıma girmez.
+    """
+    soh = np.asarray(soh, dtype=float)
+    out = ~((soh >= cfg.soh_min_pct) & (soh <= cfg.soh_max_pct))
+    idx = np.flatnonzero(~out)
+    v = soh[idx]
+    tol = cfg.spike_tol_pct
+    spike = np.zeros(len(v), dtype=bool)
+    for k in range(len(v)):
+        if 0 < k < len(v) - 1:
+            a, b = v[k] - v[k - 1], v[k] - v[k + 1]
+            spike[k] = a * b > 0 and min(abs(a), abs(b)) > tol and abs(v[k - 1] - v[k + 1]) < tol
+        elif len(v) >= 3:
+            n1, n2 = (v[1], v[2]) if k == 0 else (v[-2], v[-3])
+            spike[k] = abs(v[k] - n1) > tol and abs(n1 - n2) < tol
+    out[idx[spike]] = True
+    return out
+
+
 def _q_ref(cap: np.ndarray, nominal: float, cfg: TargetConfig) -> float:
     if cfg.q_ref_method == "nominal":
         return float(nominal) if np.isfinite(nominal) and nominal > 0 else np.nan
@@ -100,11 +129,18 @@ def build_labels(bundle: CellBundle, cfg: TargetConfig = TargetConfig()) -> tupl
         cap = g["discharge_capacity_Ah"].to_numpy(float)
         nominal = cells.loc[(ds, cell), "nominal_capacity_Ah"] if (ds, cell) in cells.index else np.nan
         q_ref = _q_ref(cap, nominal, cfg)
+        n_bad = 0
+        if len(g) and np.isfinite(q_ref):
+            bad = implausible_soh(100.0 * cap / q_ref, cfg)
+            n_bad = int(bad.sum())
+            g, cap = g[~bad], cap[~bad]
+            if cfg.q_ref_method != "nominal":  # erken referans olanaksız döngüler çıkarıldıktan sonra yeniden hesaplanır
+                q_ref = _q_ref(cap, nominal, cfg)
         row = dict(
             dataset_id=ds, cell_id=cell, q_ref_method=cfg.q_ref_method, q_ref_Ah=q_ref,
             eol_threshold_pct=cfg.eol_threshold_pct, n_valid_cycles=len(g), eol_cycle=np.nan,
             eol_observed=False, eol_at_end_of_test=False, censored=False,
-            last_valid_cycle=len(g) if len(g) else np.nan, exclusion_reason=None,
+            last_valid_cycle=len(g) if len(g) else np.nan, exclusion_reason=None, n_implausible=n_bad,
         )
         if len(g) == 0:
             row["exclusion_reason"] = "no_valid_cycles"
