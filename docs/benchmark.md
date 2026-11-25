@@ -20,6 +20,7 @@ Erişim günlüğü her satırda tam olarak `train, validation, freeze, train_fi
 
 - **Hedefte fit yok:** İmputer, ölçekleyici ve model yalnız kaynak hücrelerde fit edilir.
 - **Hücre ağırlığı:** Öğrenilen modellerde her hücrenin toplam ağırlığı eşittir (`cell_weights`). Böylece uzun ömürlü hücreler (MIT) eğitimi baskılamaz.
+- **Eğitimde seyreltme:** Model eğitiminde her hücreden en çok 200 satır, ömür boyunca eşit aralıkla alınır (`thin_per_cell`). MIT hücreleri 2000 döngüye kadar uzadığı için bu, eğitim süresini makul tutar. Doğrulama ve test **tüm satırlarda** yapılır.
 - **Split'ler:** Kayıtlı split'ler `splits/v1` dosyalarından gelir. Severson split'leri, veri yüklendiğinde aynı `configs/scenarios.yaml` ve tohumla üretilir. Kaynak `split_source` sütununda yazılır.
 
 ## Modeller

@@ -88,3 +88,11 @@ def test_selection_uses_validation_not_test(store, monkeypatch):
     bad.loc[bad.dataset_id == "calce", "y"] = 0.0
     _, b = bm.run_one(bad, m, 0, "soh", "ridge", "common", 0)
     assert a["selected_params"] == b["selected_params"] and a["val_mae_macro"] == b["val_mae_macro"]
+
+
+def test_thin_per_cell_keeps_endpoints_and_caps_rows():
+    df = pd.DataFrame({"dataset_id": "x", "cell_id": ["a"] * 1000 + ["b"] * 50, "label_cycle": list(range(1000)) + list(range(50))})
+    t = bm.thin_per_cell(df, 200)
+    assert (t.cell_id == "a").sum() == 200 and (t.cell_id == "b").sum() == 50
+    a = t[t.cell_id == "a"].label_cycle
+    assert a.min() == 0 and a.max() == 999

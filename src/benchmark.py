@@ -50,6 +50,18 @@ EXPERIMENTS: dict[str, list[tuple[str, str]]] = {
             ("random_forest", "history"), ("xgboost", "history")],
 }
 DEFAULT_FAMILIES = ("in_domain", "cross_domain_zero_shot", "cross_domain_mit_source")
+MAX_TRAIN_ROWS_PER_CELL = 200  # eğitimde uzun hücreler eşit aralıkla seyreltilir; değerlendirme tüm satırlarda
+
+
+def thin_per_cell(df: pd.DataFrame, max_rows: int = MAX_TRAIN_ROWS_PER_CELL) -> pd.DataFrame:
+    """Her hücreden en çok ``max_rows`` satır, ömür boyunca eşit aralıklı (deterministik). Yalnız eğitim için."""
+    if max_rows is None or df.empty:
+        return df
+    keep = []
+    for _, g in df.groupby(["dataset_id", "cell_id"], sort=False):
+        idx = g.index.to_numpy()
+        keep.append(idx if len(idx) <= max_rows else idx[np.unique(np.linspace(0, len(idx) - 1, max_rows).round().astype(int))])
+    return df.loc[np.concatenate(keep)]
 
 
 @dataclass
@@ -99,6 +111,7 @@ def scenario_manifests(store: Store, families: tuple[str, ...], splits_dir: Path
 def _fit_predict(name: str, params: dict, seed: int, tr: pd.DataFrame, X_cols: list[str], other: pd.DataFrame,
                  use_weights: bool) -> np.ndarray:
     m = build_model(name, params, seed)
+    tr = thin_per_cell(tr)
     w = cell_weights(tr) if use_weights else None
     fit_model(m, tr[X_cols], tr["y"].to_numpy(float), w)
     return m.predict(other[X_cols]) if len(other) else np.array([])
@@ -132,7 +145,7 @@ def run_one(df: pd.DataFrame, manifest: SplitManifest, fold: int, task: str, mod
     params = grid[best]
     rec["selection_hash"] = guard.freeze({"task": task, "model": model, "feature_set": fset, "params": params})
     rec.update(search_budget=len(grid), val_mae_macro=scores[best], selected_params=json.dumps(params, sort_keys=True))
-    final = guard.train_final(df)
+    final = thin_per_cell(guard.train_final(df))
     m = build_model(model, params, seed)
     fit_model(m, final[X_cols], final["y"].to_numpy(float), cell_weights(final) if spec.cell_weights else None)
     rec["fit_seconds"] = round(time.time() - t0, 2)
