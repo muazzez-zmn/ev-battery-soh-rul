@@ -1,0 +1,16 @@
+cell_id,group,main_experiment,files_used,files_excluded,cycles,full_cycles,partial_cycles,median_discharge_current_A,capacity_first_Ah,capacity_last_Ah,overlap_dropped,resets_within_file,chronology_conflicts,no_discharge,capacity_from_column,capacity_from_integral,capacity_integral_mismatch,invalid_capacity,capacity_outliers,recoveries,temperature,resistance,samples_dropped
+CS2_3,multi_rate,False,39,0,1584,1025,559,-1.013,1.1046,0.0109,335,0,1,142,1584,0,4,0,557,174,False,True,0
+CS2_5,partial_low_soc,False,73,4,6971,70,6901,-0.55,1.1552,0.2299,61,2,0,11,6971,0,1,0,0,2,False,True,16
+CS2_6,partial_low_soc,False,65,1,6306,65,6241,-0.55,1.1561,0.136,0,0,0,4,6306,0,0,0,0,1,False,True,2
+CS2_7,random_cutoff,False,48,2,1118,101,1017,-0.55,1.1374,0.026,6,0,0,20,1118,0,62,0,0,0,False,False,0
+CS2_8,cc_0p5C,True,0,0,0,0,0,,,,0,0,0,0,0,0,0,0,0,0,False,False,0
+CS2_9,multi_rate,False,41,0,1182,1174,8,-0.55,1.1265,0.0026,0,0,0,161,1182,0,1,0,172,226,False,True,2
+CS2_21,cc_0p5C,True,0,0,0,0,0,,,,0,0,0,0,0,0,0,0,0,0,False,False,0
+CS2_24,partial_high_soc,False,52,1,5038,52,4986,-0.55,1.1107,0.053,0,0,0,3,5038,0,0,0,0,4,False,True,1
+CS2_25,partial_high_soc,False,71,1,6607,68,6539,-0.55,1.1046,0.0541,183,0,0,3,6607,0,0,0,0,7,False,True,0
+CS2_33,cc_0p5C,True,23,0,866,862,4,-0.55,1.1617,0.0593,0,0,0,2,866,0,0,0,22,37,False,True,1
+CS2_34,cc_0p5C,True,23,0,776,773,3,-0.55,1.1539,0.516,0,0,0,5,776,0,0,0,14,26,False,True,0
+CS2_35,cc_1C,True,24,1,882,880,2,-1.1,1.1385,0.3036,0,0,0,4,882,0,0,0,19,42,False,True,0
+CS2_36,cc_1C,True,26,0,973,970,3,-1.1,1.1448,0.1723,0,0,0,3,973,0,1,0,20,56,False,True,0
+CS2_37,cc_1C,True,27,0,1038,1036,2,-1.1,1.1349,0.1912,0,0,0,5,1038,0,1,0,18,54,False,True,0
+CS2_38,cc_1C,True,27,1,1028,1025,3,-1.099,1.1395,0.2898,0,0,0,4,1028,0,1,0,28,58,False,True,0

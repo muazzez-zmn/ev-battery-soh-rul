@@ -1,0 +1,25 @@
+{
+  "n_predictions": 347440,
+  "n_cell_rows": 1366,
+  "figures": [
+    "ci_rul.png",
+    "ci_soh.png",
+    "scatter__cross_domain_zero_shot__calce__to__nasa__rul__random_forest__history.png",
+    "cells__cross_domain_zero_shot__calce__to__nasa__rul__random_forest__history.png",
+    "scatter__cross_domain_zero_shot__calce__to__nasa__soh__xgboost__extended.png",
+    "cells__cross_domain_zero_shot__calce__to__nasa__soh__xgboost__extended.png",
+    "scatter__cross_domain_zero_shot__nasa__to__calce__rul__random_forest__history.png",
+    "cells__cross_domain_zero_shot__nasa__to__calce__rul__random_forest__history.png",
+    "scatter__cross_domain_zero_shot__nasa__to__calce__soh__random_forest__extended.png",
+    "cells__cross_domain_zero_shot__nasa__to__calce__soh__random_forest__extended.png",
+    "scatter__in_domain__calce__rul__random_forest__common.png",
+    "cells__in_domain__calce__rul__random_forest__common.png",
+    "scatter__in_domain__calce__soh__xgboost__common.png",
+    "cells__in_domain__calce__soh__xgboost__common.png",
+    "scatter__in_domain__nasa__rul__random_forest__history.png",
+    "cells__in_domain__nasa__rul__random_forest__history.png",
+    "scatter__in_domain__nasa__soh__xgboost__common.png",
+    "cells__in_domain__nasa__soh__xgboost__common.png"
+  ],
+  "n_boot": 2000
+}

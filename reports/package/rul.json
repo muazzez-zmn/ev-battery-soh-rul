@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "task": "rul",
+  "model": "random_forest",
+  "feature_set": "history",
+  "features": [
+    "age__cycles",
+    "charge_time_s__rel",
+    "charge_time_s__rel_mean10",
+    "charge_time_s__rel_slope20",
+    "charge_time_s__rel_delta20",
+    "charge_time_s__missing",
+    "discharge_capacity_Ah__soh",
+    "discharge_capacity_Ah__soh_lag1",
+    "discharge_capacity_Ah__soh_mean10",
+    "discharge_capacity_Ah__slope20",
+    "discharge_capacity_Ah__slope50",
+    "discharge_capacity_Ah__drop"
+  ],
+  "params": {
+    "max_depth": null,
+    "min_samples_leaf": 5,
+    "max_features": 1.0
+  },
+  "seed": 2024,
+  "unit": "RUL döngü (EOL eşiğine kalan)",
+  "target_config": {
+    "q_ref_method": "nominal",
+    "eol_threshold_pct": 80.0,
+    "persistence": 3
+  },
+  "min_history_cycles": 20,
+  "training_domain": {
+    "datasets": [
+      "calce",
+      "nasa"
+    ],
+    "n_cells": 26,
+    "chemistry": [
+      "LCO"
+    ],
+    "nominal_capacity_Ah": [
+      1.1,
+      2.0
+    ],
+    "feature_p01": {
+      "age__cycles": 3.0,
+      "charge_time_s__rel": 0.5879821977414508,
+      "charge_time_s__rel_mean10": 0.7908805720270443,
+      "charge_time_s__rel_slope20": -1.8294299344763425,
+      "charge_time_s__rel_delta20": -0.10839279347514781,
+      "charge_time_s__missing": 0.0,
+      "discharge_capacity_Ah__soh": 53.61873527245587,
+      "discharge_capacity_Ah__soh_lag1": 53.58953083125307,
+      "discharge_capacity_Ah__soh_mean10": 77.82501897204975,
+      "discharge_capacity_Ah__slope20": -68.86416127566491,
+      "discharge_capacity_Ah__slope50": -55.63202587624515,
+      "discharge_capacity_Ah__drop": -0.0026586648794755577
+    },
+    "feature_p99": {
+      "age__cycles": 612.0199999999995,
+      "charge_time_s__rel": 1.0542081495654587,
+      "charge_time_s__rel_mean10": 1.0722627504352045,
+      "charge_time_s__rel_slope20": 1.083606758271289,
+      "charge_time_s__rel_delta20": 0.09033178908689009,
+      "charge_time_s__missing": 0.0,
+      "discharge_capacity_Ah__soh": 103.39906556620998,
+      "discharge_capacity_Ah__soh_lag1": 103.40126799464956,
+      "discharge_capacity_Ah__soh_mean10": 103.62820212298882,
+      "discharge_capacity_Ah__slope20": 32.64960131671808,
+      "discharge_capacity_Ah__slope50": 10.049596057715064,
+      "discharge_capacity_Ah__drop": 23.503371104707888
+    }
+  },
+  "internal_validation": {
+    "mae_macro": 61.63012695803663,
+    "search_budget": 8,
+    "note": "hücre bazlı %20 iç doğrulama; dış genelleme skoru için reports/benchmark"
+  },
+  "created_utc": "2026-11-25T11:16:39+00:00",
+  "commit": "94f0a3549402b520a692a77f7aa981d1b0f21373",
+  "version": "rul-random_forest-history-e24e78eeaa44"
+}

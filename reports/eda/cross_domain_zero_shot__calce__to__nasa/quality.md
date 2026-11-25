@@ -1,0 +1,3 @@
+| dataset_id | cells | cycles | cycles_flag_free | valid_label_cycles | flag_MISSING_MEASUREMENT | flag_CAPACITY_OUTLIER | flag_PARTIAL_CYCLE | flag_DUPLICATE | flag_NON_AGING | flag_TIME_DISCONTINUITY | flag_RESUMED | flag_SOURCE_ANNOTATED | missing_start_time_utc | missing_test_time_s | missing_charge_capacity_Ah | missing_discharge_capacity_Ah | missing_charge_time_s | missing_discharge_time_s | missing_discharge_current_A | missing_temperature_mean_C | missing_temperature_max_C | missing_ambient_temperature_C |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| calce | 13 | 34369 | 7250 | 8101 | 0 | 916 | 26268 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0.008583 | 0 | 0.008583 | 0 | 0 | 1 | 1 | 1 |

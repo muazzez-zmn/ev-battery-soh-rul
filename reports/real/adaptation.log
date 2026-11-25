@@ -1,0 +1,13 @@
+[soh] nasa→calce k=1 tamam
+[soh] nasa→calce k=2 tamam
+[soh] nasa→calce k=4 tamam
+[soh] calce→nasa k=1 tamam
+[soh] calce→nasa k=2 tamam
+[soh] calce→nasa k=4 tamam
+[rul] nasa→calce k=1 tamam
+[rul] nasa→calce k=2 tamam
+[rul] nasa→calce k=4 tamam
+[rul] calce→nasa k=1 tamam
+[rul] calce→nasa k=2 tamam
+[rul] calce→nasa k=4 tamam
+120 uyarlama çalıştırması → reports/adaptation

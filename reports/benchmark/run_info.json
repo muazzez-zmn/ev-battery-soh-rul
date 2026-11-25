@@ -1,0 +1,239 @@
+{
+  "seed": 2024,
+  "quick": false,
+  "families": [
+    "in_domain",
+    "cross_domain_zero_shot",
+    "cross_domain_mit_source"
+  ],
+  "split_source": {
+    "in_domain__nasa": "splits/v1/in_domain__nasa.json",
+    "in_domain__calce": "splits/v1/in_domain__calce.json",
+    "cross_domain_zero_shot__nasa__to__calce": "splits/v1/cross_domain_zero_shot__nasa__to__calce.json",
+    "cross_domain_zero_shot__calce__to__nasa": "splits/v1/cross_domain_zero_shot__calce__to__nasa.json"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1",
+    "torch": "2.15.0+cpu"
+  },
+  "python": "3.13.18",
+  "commit": "94f0a3549402b520a692a77f7aa981d1b0f21373",
+  "grids": {
+    "train_mean": [
+      {}
+    ],
+    "mean_life_minus_age": [
+      {}
+    ],
+    "slope_extrapolation": [
+      {}
+    ],
+    "soh_persistence_ref": [
+      {}
+    ],
+    "ridge": [
+      {
+        "alpha": 0.1
+      },
+      {
+        "alpha": 1.0
+      },
+      {
+        "alpha": 10.0
+      }
+    ],
+    "random_forest": [
+      {
+        "max_depth": null,
+        "min_samples_leaf": 5,
+        "max_features": 1.0
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 20,
+        "max_features": 1.0
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 20,
+        "max_features": 0.5
+      },
+      {
+        "max_depth": 12,
+        "min_samples_leaf": 5,
+        "max_features": 1.0
+      },
+      {
+        "max_depth": 12,
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      {
+        "max_depth": 12,
+        "min_samples_leaf": 20,
+        "max_features": 1.0
+      },
+      {
+        "max_depth": 12,
+        "min_samples_leaf": 20,
+        "max_features": 0.5
+      }
+    ],
+    "xgboost": [
+      {
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "n_estimators": 400,
+        "reg_lambda": 1.0
+      },
+      {
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "n_estimators": 400,
+        "reg_lambda": 10.0
+      },
+      {
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "n_estimators": 400,
+        "reg_lambda": 1.0
+      },
+      {
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "n_estimators": 400,
+        "reg_lambda": 10.0
+      },
+      {
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "n_estimators": 400,
+        "reg_lambda": 1.0
+      },
+      {
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "n_estimators": 400,
+        "reg_lambda": 10.0
+      },
+      {
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "n_estimators": 400,
+        "reg_lambda": 1.0
+      },
+      {
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "n_estimators": 400,
+        "reg_lambda": 10.0
+      }
+    ],
+    "lstm": [
+      {
+        "window": 10
+      },
+      {
+        "window": 30
+      }
+    ],
+    "transformer": [
+      {
+        "window": 10
+      },
+      {
+        "window": 30
+      }
+    ]
+  },
+  "experiments": {
+    "soh": [
+      [
+        "train_mean",
+        "common"
+      ],
+      [
+        "ridge",
+        "common"
+      ],
+      [
+        "random_forest",
+        "common"
+      ],
+      [
+        "xgboost",
+        "common"
+      ],
+      [
+        "random_forest",
+        "extended"
+      ],
+      [
+        "xgboost",
+        "extended"
+      ],
+      [
+        "lstm",
+        "common"
+      ],
+      [
+        "transformer",
+        "common"
+      ],
+      [
+        "soh_persistence_ref",
+        "history"
+      ]
+    ],
+    "rul": [
+      [
+        "train_mean",
+        "common"
+      ],
+      [
+        "mean_life_minus_age",
+        "common"
+      ],
+      [
+        "slope_extrapolation",
+        "history"
+      ],
+      [
+        "ridge",
+        "history"
+      ],
+      [
+        "random_forest",
+        "common"
+      ],
+      [
+        "xgboost",
+        "common"
+      ],
+      [
+        "random_forest",
+        "history"
+      ],
+      [
+        "xgboost",
+        "history"
+      ],
+      [
+        "lstm",
+        "history"
+      ],
+      [
+        "transformer",
+        "history"
+      ]
+    ]
+  }
+}

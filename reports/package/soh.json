@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "task": "soh",
+  "model": "random_forest",
+  "feature_set": "common",
+  "features": [
+    "age__cycles",
+    "charge_time_s__rel",
+    "charge_time_s__rel_mean10",
+    "charge_time_s__rel_slope20",
+    "charge_time_s__rel_delta20",
+    "charge_time_s__missing"
+  ],
+  "params": {
+    "max_depth": null,
+    "min_samples_leaf": 5,
+    "max_features": 0.5
+  },
+  "seed": 2024,
+  "unit": "SOH yüzde (nominal kapasiteye göre)",
+  "target_config": {
+    "q_ref_method": "nominal",
+    "eol_threshold_pct": 80.0,
+    "persistence": 3
+  },
+  "min_history_cycles": 5,
+  "training_domain": {
+    "datasets": [
+      "calce",
+      "nasa"
+    ],
+    "n_cells": 47,
+    "chemistry": [
+      "LCO"
+    ],
+    "nominal_capacity_Ah": [
+      1.1,
+      2.0
+    ],
+    "feature_p01": {
+      "age__cycles": 3.0,
+      "charge_time_s__rel": 0.15570484917997499,
+      "charge_time_s__rel_mean10": 0.2678098851129193,
+      "charge_time_s__rel_slope20": -1.564950462638185,
+      "charge_time_s__rel_delta20": -0.16927682386770274,
+      "charge_time_s__missing": 0.0
+    },
+    "feature_p99": {
+      "age__cycles": 980.8899999999994,
+      "charge_time_s__rel": 1.0307759600867827,
+      "charge_time_s__rel_mean10": 1.0384259763974772,
+      "charge_time_s__rel_slope20": 0.873537951666633,
+      "charge_time_s__rel_delta20": 0.0824891146942259,
+      "charge_time_s__missing": 0.0
+    }
+  },
+  "internal_validation": {
+    "mae_macro": 9.216876233707975,
+    "search_budget": 8,
+    "note": "hücre bazlı %20 iç doğrulama; dış genelleme skoru için reports/benchmark"
+  },
+  "created_utc": "2026-11-25T11:16:31+00:00",
+  "commit": "94f0a3549402b520a692a77f7aa981d1b0f21373",
+  "version": "soh-random_forest-common-78ba4f18e9d9"
+}
