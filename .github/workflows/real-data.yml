@@ -18,8 +18,8 @@ on:
         default: ""
         required: false
       results_branch:
-        description: "Sonuçların yazılacağı dal (paralel çalıştırmalar için farklı ad verin)"
-        default: "results"
+        description: "Sonuçların yazılacağı dal (yalnız reports/ içerir; paralel çalıştırmalar için farklı ad verin)"
+        default: "sonuclar"
         required: true
 
 permissions:
@@ -84,8 +84,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B "$RESULTS_BRANCH"
-          find reports -type f -size +5M -print -delete
-          git add -f reports
-          git commit -q -m "results: $DATASETS / $STAGES (${GITHUB_SHA::7})" || echo "değişiklik yok"
+          # Yalnız reports/ içeren yetim (orphan) dal: iş akışı dosyası taşımadığı için GITHUB_TOKEN ile itilebilir
+          rm -rf /tmp/out && mkdir -p /tmp/out && cp -r reports /tmp/out/
+          find /tmp/out/reports -type f -size +5M -print -delete
+          git checkout -q --orphan "$RESULTS_BRANCH"
+          git rm -rfq . || true
+          git clean -fdxq
+          cp -r /tmp/out/reports .
+          printf '# Sonuçlar (%s)\n\nBu dal real-data iş akışı tarafından üretilir; elle düzenlemeyin.\n\n- Veri setleri: %s\n- Aşamalar: %s\n- Kod: %s\n- Özet: reports/results.md\n' \
+            "$RESULTS_BRANCH" "$DATASETS" "$STAGES" "$GITHUB_SHA" > README.md
+          git add -f reports README.md
+          git commit -q -m "results: $DATASETS / $STAGES (${GITHUB_SHA::7})"
           git push -f origin "$RESULTS_BRANCH"
