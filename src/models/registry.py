@@ -104,13 +104,23 @@ def _xgb(params: dict[str, Any], seed: int):
                         **params)
 
 
+def _seq(kind: str, defaults: dict[str, Any]):
+    def build(params: dict[str, Any], seed: int):
+        from src.models.sequence import SequenceRegressor
+
+        return SequenceRegressor(kind=kind, seed=seed, **{**defaults, **params})
+
+    return build
+
+
 @dataclass(frozen=True)
 class ModelSpec:
     build: Callable[[dict[str, Any], int], Any]
     tasks: tuple[str, ...]
     grid: list[dict[str, Any]] = field(default_factory=lambda: [{}])
     cell_weights: bool = True  # her hücre toplamda eşit ağırlık
-    kind: str = "learned"  # learned | baseline | reference
+    kind: str = "learned"  # learned | baseline | reference | sequence
+    n_seeds: int = 1  # sıralı modeller tohuma duyarlı: 3 tohum (#14, #15)
 
 
 SPECS: dict[str, ModelSpec] = {
@@ -130,6 +140,11 @@ SPECS: dict[str, ModelSpec] = {
         _xgb, ("soh", "rul"),
         [{"max_depth": d, "learning_rate": lr, "n_estimators": 400, "reg_lambda": l}
          for d in (3, 6) for lr in (0.05, 0.1) for l in (1.0, 10.0)]),
+    # Pencere uzunluğu kaynak doğrulamada seçilir (#14); boyutlar küçük tutulur (#15)
+    "lstm": ModelSpec(_seq("lstm", {"hidden": 32, "layers": 1}), ("soh", "rul"),
+                      [{"window": 10}, {"window": 30}], kind="sequence", n_seeds=3),
+    "transformer": ModelSpec(_seq("transformer", {"hidden": 32, "layers": 2, "heads": 2}), ("soh", "rul"),
+                             [{"window": 10}, {"window": 30}], kind="sequence", n_seeds=3),
 }
 
 

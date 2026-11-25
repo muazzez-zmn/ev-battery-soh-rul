@@ -412,6 +412,8 @@ def adapter_exclusions(adapter: Any) -> pd.DataFrame:
     if isinstance(manifest, pd.DataFrame) and "status" in manifest:
         for r in manifest[manifest["status"] == "excluded"].itertuples():
             add("cell", f"{r.canonical_cell_id} ({r.segments})", r.reason, "hücre analize alınmadı")
+    for cell, why in (getattr(adapter, "excluded_cells", None) or {}).items():
+        add("cell", cell, why, "hücre okunamadı; analize alınmadı")
     qc = getattr(adapter, "qc", None)
     items = qc.items() if isinstance(qc, dict) else []
     for cell, q in items:
@@ -724,6 +726,9 @@ def load_available(data_root: str | Path | None, datasets: list[str], include_ti
             bundles.append(ad.load(include_timeseries=include_timeseries))
         except (FileNotFoundError, OSError) as e:
             notes.append(f"{ds}: yüklenemedi ({e}); önce `python -m src.data.acquire download --dataset {ds}`")
+            continue
+        except Exception as e:  # bir veri setindeki biçim hatası diğerlerinin analizini durdurmaz; gerekçe günlükte
+            notes.append(f"{ds}: okunamadı ({type(e).__name__}: {str(e)[:500]})")
             continue
         excl.append(adapter_exclusions(ad))
     if not bundles:

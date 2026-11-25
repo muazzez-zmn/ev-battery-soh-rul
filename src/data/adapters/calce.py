@@ -172,7 +172,8 @@ def _read_table(name: str, raw: bytes) -> pd.DataFrame:
         lines = text.split("\n")
         head = next((i for i, ln in enumerate(lines[:50]) if re.search(r"volt", ln, re.I)), None)
         if head is None:
-            raise CalceFormatError(f"{name}: başlık satırı (Voltage sütunu) bulunamadı")
+            sample = [ln.strip()[:120] for ln in lines[:40] if ln.strip()][:3]
+            raise CalceFormatError(f"{name}: başlık satırı (Voltage sütunu) bulunamadı; ilk satırlar: {sample}")
         sep = "\t" if "\t" in lines[head] else ("," if "," in lines[head] else r"\s+")
         return pd.read_csv(io.StringIO("\n".join(lines[head:])), sep=sep, engine="python")
     except CalceFormatError:
@@ -290,6 +291,7 @@ class CalceQC:
     has_resistance: bool = False
     samples_dropped: int = 0
     cycles: int = 0
+    cell_excluded: str = ""  # hücrenin hiç kullanılabilir dosyası yoksa gerekçe
 
     def summary_row(self, cycles: pd.DataFrame) -> dict:
         cap = cycles["discharge_capacity_Ah"].dropna()
@@ -579,14 +581,23 @@ class CalceAdapter(BaseAdapter):
 
     def _read(self, include_timeseries: bool) -> CellBundle:
         cells, cycles, res, ts = [], [], [], []
+        self.excluded_cells: dict[str, str] = {}
         for cell in self.cells:
-            c, cy, r, t, qc = self.convert_cell(cell, include_timeseries)
+            try:
+                c, cy, r, t, qc = self.convert_cell(cell, include_timeseries)
+            except CalceFormatError as e:  # bir hücrenin okunamaması veri setinin geri kalanını durdurmaz
+                group = self.groups[cell]
+                self.qc[cell] = CalceQC(cell_id=cell, group=group, main_experiment=GROUPS[group].main, cell_excluded=str(e)[:2000])
+                self.excluded_cells[cell] = str(e)[:300]
+                continue
             cells.append(c)
             cycles.append(cy)
             res.append(r)
             if t is not None:
                 ts.append(t)
             self.qc[cell] = qc
+        if not cells:
+            raise CalceFormatError(f"hiçbir CALCE hücresi okunamadı: {self.excluded_cells}")
         return CellBundle(cells=pd.DataFrame(cells), cycles=pd.concat(cycles, ignore_index=True),
                           resistance=pd.concat(res, ignore_index=True),
                           timeseries=pd.concat(ts, ignore_index=True) if include_timeseries else None)

@@ -1,5 +1,7 @@
-# Model aşamasında gereken ek bağımlılıklar. Sürümler ilgili issue'larda
-# (#13 XGBoost, #14–#15 PyTorch) test edilip birebir sabitlenecektir.
+# Derin öğrenme (#14 LSTM, #15 Transformer). PyTorch yalnız CPU sürümüyle kullanılır:
+#   pip install -r requirements.txt
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# CI'da kurulan sürüm reports/benchmark/run_info.json içine yazılır. torch kurulu değilse
+# LSTM/Transformer benchmark'ta "atlandı" olarak raporlanır; diğer modeller etkilenmez.
 -r requirements.txt
-xgboost>=2.1
 torch>=2.5

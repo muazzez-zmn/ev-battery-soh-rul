@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Gerçek veri akışı: adaptör raporları → EDA → öznitelikler → benchmark.
 # CI'da .github/workflows/real-data.yml tarafından çalıştırılır; yerelde de aynı şekilde kullanılabilir:
-#   scripts/real_data.sh "nasa calce" "report eda features benchmark" data/raw
+#   scripts/real_data.sh "nasa calce" "report eda features benchmark errors" data/raw
 # Bir aşama başarısız olsa da sonrakiler denenir; her aşamanın günlüğü reports/real/<aşama>.log dosyasındadır.
 set -uo pipefail
 
 DATASETS="${1:-nasa calce}"
-STAGES="${2:-report eda features benchmark}"
+STAGES="${2:-report eda features benchmark errors}"
 ROOT="${3:-data/raw}"
 OUT=reports/real
 mkdir -p "$OUT"
@@ -46,7 +46,8 @@ if has report; then
 fi
 has eda && run eda python -m src.analysis.eda run --datasets $DATASETS --data-root "$ROOT"
 has features && run features python -m src.features.build --datasets $DATASETS --data-root "$ROOT" --out reports/real/features
-has benchmark && run benchmark python -m src.benchmark run --features reports/real/features --out reports/benchmark
+has benchmark && run benchmark python -m src.benchmark run --features reports/real/features --out reports/benchmark --save-models
+has errors && run errors python -m src.analysis.errors --benchmark reports/benchmark --features reports/real/features --out reports/errors
 
 echo >>"$STATUS"
 exit 0

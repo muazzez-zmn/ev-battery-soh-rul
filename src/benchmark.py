@@ -44,10 +44,11 @@ from src.targets import check_feature_leakage
 # görev → (model, öznitelik kümesi) listesi
 EXPERIMENTS: dict[str, list[tuple[str, str]]] = {
     "soh": [("train_mean", "common"), ("ridge", "common"), ("random_forest", "common"), ("xgboost", "common"),
-            ("random_forest", "extended"), ("xgboost", "extended"), ("soh_persistence_ref", "history")],
+            ("random_forest", "extended"), ("xgboost", "extended"), ("lstm", "common"), ("transformer", "common"),
+            ("soh_persistence_ref", "history")],
     "rul": [("train_mean", "common"), ("mean_life_minus_age", "common"), ("slope_extrapolation", "history"),
             ("ridge", "history"), ("random_forest", "common"), ("xgboost", "common"),
-            ("random_forest", "history"), ("xgboost", "history")],
+            ("random_forest", "history"), ("xgboost", "history"), ("lstm", "history"), ("transformer", "history")],
 }
 DEFAULT_FAMILIES = ("in_domain", "cross_domain_zero_shot", "cross_domain_mit_source")
 MAX_TRAIN_ROWS_PER_CELL = 200  # eğitimde uzun hücreler eşit aralıkla seyreltilir; değerlendirme tüm satırlarda
@@ -108,13 +109,28 @@ def scenario_manifests(store: Store, families: tuple[str, ...], splits_dir: Path
     return out, source
 
 
+def _fit(name: str, params: dict, seed: int, tr: pd.DataFrame, X_cols: list[str], use_weights: bool):
+    m = build_model(name, params, seed)
+    if getattr(m, "needs_context", False):  # sıralı model: tam hücre geçmişi gerekir, seyreltmeyi kendi yapar
+        m.feature_cols = X_cols
+        m.fit(tr[KEYS + ["label_cycle"] + X_cols], tr["y"].to_numpy(float))
+        return m
+    tr = thin_per_cell(tr)
+    fit_model(m, tr[X_cols], tr["y"].to_numpy(float), cell_weights(tr) if use_weights else None)
+    return m
+
+
+def _predict(m, df: pd.DataFrame, X_cols: list[str]) -> np.ndarray:
+    if not len(df):
+        return np.array([])
+    if getattr(m, "needs_context", False):
+        return m.predict(df[KEYS + ["label_cycle"] + X_cols])
+    return m.predict(df[X_cols])
+
+
 def _fit_predict(name: str, params: dict, seed: int, tr: pd.DataFrame, X_cols: list[str], other: pd.DataFrame,
                  use_weights: bool) -> np.ndarray:
-    m = build_model(name, params, seed)
-    tr = thin_per_cell(tr)
-    w = cell_weights(tr) if use_weights else None
-    fit_model(m, tr[X_cols], tr["y"].to_numpy(float), w)
-    return m.predict(other[X_cols]) if len(other) else np.array([])
+    return _predict(_fit(name, params, seed, tr, X_cols, use_weights), other, X_cols)
 
 
 def run_one(df: pd.DataFrame, manifest: SplitManifest, fold: int, task: str, model: str, fset: str, seed: int,
@@ -145,17 +161,19 @@ def run_one(df: pd.DataFrame, manifest: SplitManifest, fold: int, task: str, mod
     params = grid[best]
     rec["selection_hash"] = guard.freeze({"task": task, "model": model, "feature_set": fset, "params": params})
     rec.update(search_budget=len(grid), val_mae_macro=scores[best], selected_params=json.dumps(params, sort_keys=True))
-    final = thin_per_cell(guard.train_final(df))
-    m = build_model(model, params, seed)
-    fit_model(m, final[X_cols], final["y"].to_numpy(float), cell_weights(final) if spec.cell_weights else None)
+    m = _fit(model, params, seed, guard.train_final(df), X_cols, spec.cell_weights)
     rec["fit_seconds"] = round(time.time() - t0, 2)
+    if hasattr(m, "info"):
+        info = m.info()
+        rec.update({k: info[k] for k in ("n_params", "best_epoch", "epochs_run", "device", "short_history_frac")})
+        rec["train_curve"] = json.dumps(info["curve"])
     te = guard.test(df)
     rec["n_test_cells"] = int(te.cell_key.nunique())
-    pred = te[KEYS + ["label_cycle"]].assign(y_true=te["y"].to_numpy(float), y_pred=m.predict(te[X_cols]) if len(te) else [])
+    pred = te[KEYS + ["label_cycle"]].assign(y_true=te["y"].to_numpy(float), y_pred=_predict(m, te, X_cols))
     rec.update(summarize(pred))
     rec["access_log"] = ",".join(guard.log)
     rec["status"] = "ok"
-    if model_dir is not None and spec.kind == "learned":
+    if model_dir is not None and spec.kind == "learned":  # sıralı modeller torch durumuyla ayrı kaydedilir (#19)
         path = model_dir / f"{manifest.name}__f{fold}__{task}__{model}__{fset}.joblib"
         save_model(path, m, X_cols, {k: rec[k] for k in ("scenario", "fold", "task", "model", "feature_set",
                                                           "selected_params", "selection_hash", "seed")})
@@ -177,19 +195,24 @@ def run_benchmark(store: Store, out: str | Path, families: tuple[str, ...] = DEF
                 for model, fset in EXPERIMENTS[task]:
                     if models and model not in models:
                         continue
-                    try:
-                        pred, rec = run_one(df, m, fold, task, model, fset, seed, quick,
-                                            out / "models" if save_models else None)
-                    except ImportError as e:  # ör. xgboost kurulu değil
-                        pred, rec = pd.DataFrame(), dict(scenario=m.name, family=m.family, fold=fold, task=task,
-                                                         model=model, feature_set=fset, status=f"atlandı: {e}")
-                    rec["split_source"] = split_source[m.name]
-                    rows.append(rec)
-                    if len(pred):
-                        pred.assign(scenario=m.name, fold=fold, task=task, model=model, feature_set=fset).to_csv(
-                            out / "predictions" / f"{m.name}__f{fold}__{task}__{model}__{fset}.csv.gz", index=False)
-                    print(f"[{task}] {m.name} f{fold} {model}/{fset}: {rec.get('status')} "
-                          f"MAE={rec.get('mae_macro', float('nan')):.3g}", flush=True)
+                    for s_i in range(SPECS[model].n_seeds):
+                        sd = seed + s_i
+                        try:
+                            pred, rec = run_one(df, m, fold, task, model, fset, sd, quick,
+                                                out / "models" if save_models and s_i == 0 else None)
+                        except ImportError as e:  # ör. xgboost veya torch kurulu değil
+                            pred, rec = pd.DataFrame(), dict(scenario=m.name, family=m.family, fold=fold, task=task,
+                                                             model=model, feature_set=fset, seed=sd, status=f"atlandı: {e}")
+                        rec["split_source"] = split_source[m.name]
+                        rows.append(rec)
+                        if len(pred):
+                            suffix = f"__s{sd}" if SPECS[model].n_seeds > 1 else ""
+                            pred.assign(scenario=m.name, fold=fold, task=task, model=model, feature_set=fset, seed=sd).to_csv(
+                                out / "predictions" / f"{m.name}__f{fold}__{task}__{model}__{fset}{suffix}.csv.gz", index=False)
+                        print(f"[{task}] {m.name} f{fold} {model}/{fset} s{sd}: {rec.get('status')} "
+                              f"MAE={rec.get('mae_macro', float('nan')):.3g}", flush=True)
+                        if str(rec.get("status", "")).startswith("atlandı"):
+                            break
     metrics = pd.DataFrame(rows)
     metrics.to_csv(out / "metrics.csv", index=False)
     (out / "run_info.json").write_text(json.dumps(run_info(seed, quick, families, split_source), ensure_ascii=False,
@@ -204,7 +227,7 @@ def run_info(seed: int, quick: bool, families, split_source: dict[str, str]) -> 
     import platform
 
     versions = {}
-    for mod in ("numpy", "pandas", "sklearn", "xgboost"):
+    for mod in ("numpy", "pandas", "sklearn", "xgboost", "torch"):
         try:
             versions[mod] = importlib.import_module(mod).__version__
         except ImportError:
@@ -224,7 +247,8 @@ def _fmt(v, digits=2):
 def aggregate(metrics: pd.DataFrame) -> pd.DataFrame:
     ok = metrics[metrics.status == "ok"]
     g = ok.groupby(["task", "family", "scenario", "sources", "target", "model", "feature_set", "model_kind"])
-    agg = g.agg(folds=("fold", "nunique"), n_test_cells=("n_test_cells", "sum"), coverage=("coverage", "mean"),
+    agg = g.agg(folds=("fold", "nunique"), seeds=("seed", "nunique"), n_test_cells=("n_test_cells", "sum"),
+                coverage=("coverage", "mean"),
                 mae_macro=("mae_macro", "mean"), mae_macro_std=("mae_macro", "std"), rmse_macro=("rmse_macro", "mean"),
                 bias_macro=("bias_macro", "mean"), mae_micro=("mae_micro", "mean")).reset_index()
     return agg
@@ -250,7 +274,7 @@ def write_summary(metrics: pd.DataFrame, store: Store, out: Path) -> None:
     agg.to_csv(out / "summary.csv", index=False)
     lines = ["# Benchmark özeti (#16)", "",
              "Makro MAE: önce hücre başına, sonra hücreler arası ortalama. SOH yüzde puan, RUL döngü. "
-             "Veri seti içi satırlar 5 katlamanın ortalamasıdır (± std). `soh_persistence_ref` T1 dışıdır "
+             "Veri seti içi satırlar 5 katlamanın, LSTM/Transformer satırları ayrıca 3 tohumun ortalamasıdır (± std). `soh_persistence_ref` T1 dışıdır "
              "(bir önceki döngünün ölçülen kapasitesini kullanır), yalnız ölçek için verilir.", ""]
     cl = store.cell_labels
     cens = cl.groupby("dataset_id").agg(cells=("cell_id", "size"), eol_observed=("eol_observed", "sum"),
@@ -262,12 +286,12 @@ def write_summary(metrics: pd.DataFrame, store: Store, out: Path) -> None:
             continue
         a["senaryo"] = a["sources"] + " → " + a["target"]
         a["model"] = a["model"] + " / " + a["feature_set"]
-        a["değer"] = a.apply(lambda r: _fmt(r.mae_macro) + (f" ± {_fmt(r.mae_macro_std)}" if r.folds > 1 else "")
+        a["değer"] = a.apply(lambda r: _fmt(r.mae_macro) + (f" ± {_fmt(r.mae_macro_std)}" if r.folds > 1 or r.seeds > 1 else "")
                              + ("" if r.coverage >= 0.999 else f" (kapsama {r.coverage:.0%})"), axis=1)
         piv = a.pivot_table(index="model", columns="senaryo", values="değer", aggfunc="first").reset_index()
         unit = "yüzde puan" if task == "soh" else "döngü"
         lines += [f"## {task.upper()}: makro MAE ({unit})", "", _md(piv), ""]
-        learned = a[a.model_kind == "learned"]
+        learned = a[a.model_kind.isin(["learned", "sequence"])]
         if len(learned):
             gap = learned.assign(kind=np.where(learned.family == "in_domain", "içi", "arası"))
             g = gap.groupby(["model", "kind"])["mae_macro"].mean().unstack()

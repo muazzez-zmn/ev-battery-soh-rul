@@ -10,8 +10,8 @@ on:
         default: "nasa calce"
         required: true
       stages:
-        description: "Aşamalar: report eda features benchmark"
-        default: "report eda features benchmark"
+        description: "Aşamalar: report eda features benchmark errors"
+        default: "report eda features benchmark errors"
         required: true
 
 permissions:
@@ -36,7 +36,9 @@ jobs:
           python-version-file: .python-version
           cache: pip
       - name: Bağımlılıkları kur
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
       - name: Disk alanı aç (Severson 8,3 GB)
         if: ${{ contains(inputs.datasets, 'severson') }}
         run: |
@@ -64,7 +66,7 @@ jobs:
         if: always()
         run: |
           cat reports/real/status.md >> "$GITHUB_STEP_SUMMARY" || true
-          for f in reports/benchmark/summary.md reports/eda/coverage/confounding.md; do
+          for f in reports/benchmark/summary.md reports/errors/findings.md reports/eda/coverage/confounding.md; do
             if [ -f "$f" ]; then { echo; echo "## $f"; cat "$f"; } >> "$GITHUB_STEP_SUMMARY"; fi
           done
       - name: Sonuçları results dalına yaz

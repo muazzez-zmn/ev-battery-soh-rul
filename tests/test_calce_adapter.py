@@ -333,3 +333,18 @@ def test_xls_extension_with_xlsx_content_and_unreadable_file_excluded(tmp_path):
     assert (bundle.cycles.cell_id == "CS2_33").sum() == 6
     reasons = {f["file"].split("/")[-1]: f["reason"] for f in ad.qc["CS2_33"].files_excluded}
     assert reasons["CS2_33_8_20_10.xlsx"].startswith("okunamadı")
+
+
+def test_cell_without_usable_files_is_excluded_not_fatal(tmp_path):
+    """Gerçek CALCE'de CS2_8/CS2_21 .txt dosyaları farklı biçimde; okunamayan hücre diğerlerini durdurmamalı."""
+    write_zip(tmp_path, "CS2_33", {"CS2_33_8_17_10.xlsx": xlsx_bytes(arbin_cycles(datetime(2010, 8, 17, 9), caps(5), i_dis=0.55))})
+    write_zip(tmp_path, "CS2_34", {"CS2_34_1_1_10.txt": b"Time,mV,mA\n0,4100,550\n"})
+    ad = adapter(tmp_path, ["CS2_33", "CS2_34"])
+    bundle = ad.load()
+    assert set(bundle.cells.cell_id) == {"CS2_33"}
+    assert "kullanılabilir veri dosyası yok" in ad.excluded_cells["CS2_34"]
+    assert "ilk satırlar" in ad.qc["CS2_34"].cell_excluded and "Time,mV,mA" in ad.qc["CS2_34"].cell_excluded
+    from src.analysis.eda import adapter_exclusions
+
+    ex = adapter_exclusions(ad)
+    assert ((ex.level == "cell") & (ex.record == "CS2_34")).any()
