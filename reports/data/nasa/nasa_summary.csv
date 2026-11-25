@@ -1,0 +1,5 @@
+cell_id,verified_scope,records,records_charge,records_discharge,records_impedance,cycles,capacity_first_Ah,capacity_last_Ah,capacity_min_Ah,invalid_capacity,capacity_outliers,recoveries,long_pauses,unpaired_charges,impedance_dropped,impedance_invalid,records_missing_fields,time_not_monotonic,repeated_timestamps,samples_dropped,cutoff_V_readme,min_discharge_voltage_V
+B0005,True,616,170,168,278,168,1.8565,1.3251,1.2875,0,0,7,4,3,0,0,0,0,0,1,2.7,2.4557
+B0006,True,616,170,168,278,168,2.0353,1.1857,1.1538,0,0,11,4,3,0,0,0,0,0,1,2.5,2.1207
+B0007,True,616,170,168,278,168,1.8911,1.4325,1.4005,0,0,7,4,3,0,0,0,0,0,1,2.2,1.737
+B0018,True,319,134,132,53,132,1.855,1.3411,1.3411,0,0,9,7,2,1,0,0,0,0,0,2.5,2.2786
