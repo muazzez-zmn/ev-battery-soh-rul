@@ -293,3 +293,5 @@ def test_numeric_barcode_field_is_not_decoded_as_characters():
     assert _chars(np.array([[69.0], [76.0], [48.0], [0.0]])) == "EL0"
     assert _chars(np.array([[3.9e12]])) == "3900000000000"
     assert _chars(np.array([], dtype=float)) is None
+    # Gerçek dosya: barkod MATLAB string nesnesi; [0xDD000000, 2, 1, 1, k, 1] başvurusu metin değildir
+    assert _chars(np.array([[3707764736.0], [2], [1], [1], [8], [1]])) is None

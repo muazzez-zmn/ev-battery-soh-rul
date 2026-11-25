@@ -21,6 +21,7 @@ def test_results_tables_are_generated_from_outputs(store, tmp_path):  # noqa: F8
                      models={"train_mean", "ridge", "slope_extrapolation"})
     run_errors(bench, feats, tmp_path / "e", n_boot=100, importance=False)
     text = build(feats, bench, tmp_path / "e", tmp_path / "results.md")
+    assert "Başlangıçta EOL altı" in text and "RUL etiketli hücre" in text
     for head in ("## 1. Veri", "## 2. SOH", "## 3. RUL", "## 4. Genelleme açığı"):
         assert head in text
     assert "içi: NASA" in text and "NASA → CALCE" in text
