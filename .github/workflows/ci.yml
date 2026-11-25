@@ -20,3 +20,5 @@ jobs:
         run: pytest -q
       - name: Smoke deneyi
         run: python -m src.cli run --config configs/smoke.yaml
+      - name: EDA smoke (sentetik)
+        run: python -m src.analysis.eda smoke --out reports/tmp/eda

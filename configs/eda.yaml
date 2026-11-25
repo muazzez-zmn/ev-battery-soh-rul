@@ -1,0 +1,39 @@
+# Keşifsel analiz (#10). Ayrıntı: docs/eda.md
+# Bu dosyadaki eşikler ve kararlar test verisine bakılmadan sabitlenmiştir.
+# Eşikler yalnız RAPORLAMA içindir: EDA hiçbir hücreyi veya döngüyü dışlamaz. Dışlamalar yalnız
+# adaptör (#5–#7) ve hedef (#8) katmanında, belgelenmiş kurallarla yapılır.
+
+exclusion_policy: report_only
+
+quality:                         # hücre başına uyarı eşikleri (aşılırsa uyarı yazılır, hücre kalır)
+  min_valid_cycles: 20           # etiket için geçerli döngü sayısı bunun altındaysa: "kısa kayıt"
+  max_missing_capacity_frac: 0.10
+  max_flagged_cycle_frac: 0.20   # quality_flag ≠ 0 olan döngülerin oranı
+  sampling_gap_factor: 10.0      # zaman serisinde medyan örnekleme aralığının bu katını aşan boşluklar sayılır
+
+# Analiz edilecek split aileleri. Etikete dayalı tüm dağılımlar yalnız bu senaryoların kaynak
+# eğitim + doğrulama hücrelerinden (fold 0) çizilir; test hücreleri DataAccessGuard ile kapalı kalır.
+families: [cross_domain_zero_shot, cross_domain_mit_source, author_reference]
+fold: 0
+
+# EDA'dan doğan kararlar. Her kararın dayanağı yazılır; izin verilen dayanaklar:
+#   source_development  → senaryonun kaynak eğitim/doğrulama hücreleri
+#   metadata            → etiketsiz kapsam bilgisi (sensör, örnekleme, sıcaklık, kimya, biçim)
+#   documentation       → kaynakların yayımlanmış açıklamaları
+# "test" veya "target_labels" dayanağı kabul edilmez; araç hata verir.
+decisions:
+  - id: EDA-001
+    date: 2026-11-24
+    decision: EDA aşamasında hiçbir hücre dışlanmaz; eşik ihlalleri uyarı olarak raporlanır.
+    rationale: "İyi sonuç için hücre eleme yapılmaması (#10); dışlamalar önceden yazılmış kurallarla yapılır."
+    based_on: documentation
+  - id: EDA-002
+    date: 2026-11-24
+    decision: Kapasite (charge/discharge_capacity_Ah) yalnız etiket kaynağıdır; kapsam tablolarında kullanılmaz.
+    rationale: "Hedef sızıntısını önlemek (#8, #11)."
+    based_on: documentation
+  - id: EDA-003
+    date: 2026-11-24
+    decision: Kimya, biçim, sıcaklık ve şarj/deşarj rejimi veri setiyle birlikte değiştiği için veri setleri arası farklar tek bir etkene atfedilmez.
+    rationale: Karışıklık tablosu (coverage/confounding.md) bu etkenlerin veri seti kimliğinden ayrıştırılamadığını gösterir.
+    based_on: metadata
