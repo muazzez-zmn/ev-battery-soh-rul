@@ -34,7 +34,9 @@ SPLITS_DIR = REPO_ROOT / "splits" / SPLIT_VERSION
 SCENARIOS_FILE = REPO_ROOT / "configs" / "scenarios.yaml"
 GROUPS_FILE = REPO_ROOT / "configs" / "cell_groups.yaml"
 
-FAMILIES = ("in_domain", "cross_domain_zero_shot", "cross_domain_mit_source")
+FAMILIES = ("in_domain", "cross_domain_zero_shot", "cross_domain_mit_source", "author_reference")
+# author_reference: makaledeki sabit ayrımın yeniden üretimi (ör. Severson eğitim / birincil test / ikincil test).
+# Karşılaştırma içindir; her hücrenin bir kez test edilmesi kuralı uygulanmaz, kesişim ve test kilidi uygulanır.
 
 
 class ProtocolError(RuntimeError):
@@ -111,7 +113,7 @@ class SplitManifest:
             all_cells = set(self.folds[0].train) | set(self.folds[0].validation) | set(self.folds[0].test)
             if set(tests) != all_cells:
                 raise ProtocolError(f"{self.name}: her hücre tam bir kez test edilmeli")
-        else:
+        elif self.family != "author_reference":
             if self.target in self.sources:
                 raise ProtocolError(f"{self.name}: hedef veri seti kaynaklar arasında olamaz")
 
