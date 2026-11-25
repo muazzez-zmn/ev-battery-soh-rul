@@ -245,7 +245,10 @@ def _check_column(df: pd.DataFrame, col: Column, table: str) -> ValidationReport
         num = vals.astype(float)
         if not np.isfinite(num).all():
             rep.errors.append(f"{where}: sonsuz değer var")
-        if num.isin(SENTINELS).any():
+        # süre (s) ve sayaç/sıra sütunları gerçek veride tam 9999 gibi değerler alabilir; sentinel denetimi
+        # yalnız ölçülen büyüklüklere uygulanır (gerçek NASA verisinde elapsed_time_s = 9999.0 görüldü)
+        countlike = col.unit == "s" or col.name.endswith("_index") or col.name in ("measurement_id",)
+        if not countlike and num.isin(SENTINELS).any():
             rep.errors.append(f"{where}: sentinel değer ({sorted(set(num[num.isin(SENTINELS)]))}); null kullanın")
         if col.min is not None and (num < col.min).any():
             rep.errors.append(f"{where}: {int((num < col.min).sum())} değer < {col.min} {col.unit or ''} (birim hatası?)")

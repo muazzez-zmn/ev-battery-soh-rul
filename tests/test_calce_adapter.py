@@ -87,10 +87,11 @@ def root(tmp_path: Path) -> Path:
     d1, d2 = datetime(2010, 8, 17, 9), datetime(2010, 8, 20, 9)
     f1 = arbin_cycles(d1, caps(6), i_dis=0.55)
     f2 = arbin_cycles(d2, caps(5, c0=1.12 - 0.004 * 6), i_dis=0.55)
+    b1 = xlsx_bytes(f1)  # aynı bayt dizisi: xlsx içindeki zip zaman damgası iki çağrıda farklı olabilir
     write_zip(tmp_path, "CS2_33", {
         "CS2_33_8_20_10.xlsx": xlsx_bytes(f2),  # arşivde sırası karışık
-        "CS2_33_8_17_10.xlsx": xlsx_bytes(f1),
-        "CS2_33_8_17_10 - Copy.xlsx": xlsx_bytes(f1),  # birebir kopya
+        "CS2_33_8_17_10.xlsx": b1,
+        "CS2_33_8_17_10 - Copy.xlsx": b1,  # birebir kopya
         "CS2_33_calibration_8_16_10.xlsx": xlsx_bytes(arbin_cycles(datetime(2010, 8, 16), caps(1))),
         "Thumbs.db": b"\x00\x01",
     })
@@ -318,3 +319,17 @@ def test_report(root, tmp_path):
     assert "Dışlanan dosyalar" in text and "calibration" in text
     s = pd.read_csv(tmp_path / "out/calce_summary.csv")
     assert list(s.cycles) == [11, 8] and list(s.full_cycles) == [11, 8]
+
+
+# --------------------------------------------------------------------------- gerçek veride görülen biçim sorunları
+
+
+def test_xls_extension_with_xlsx_content_and_unreadable_file_excluded(tmp_path):
+    """Gerçek CALCE arşivinde CS2_5_5_15_12.xls aslında xlsx (zip); bozuk tek dosya hücreyi durdurmamalı."""
+    good = arbin_cycles(datetime(2010, 8, 17, 9), caps(6), i_dis=0.55)
+    write_zip(tmp_path, "CS2_33", {"CS2_33_8_17_10.xls": xlsx_bytes(good), "CS2_33_8_20_10.xlsx": b"PK\x03\x04bozuk"})
+    ad = adapter(tmp_path, ["CS2_33"])
+    bundle = ad.load()
+    assert (bundle.cycles.cell_id == "CS2_33").sum() == 6
+    reasons = {f["file"].split("/")[-1]: f["reason"] for f in ad.qc["CS2_33"].files_excluded}
+    assert reasons["CS2_33_8_20_10.xlsx"].startswith("okunamadı")

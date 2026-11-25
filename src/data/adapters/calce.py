@@ -158,8 +158,12 @@ def file_date(name: str) -> datetime | None:
 def _read_table(name: str, raw: bytes) -> pd.DataFrame:
     suffix = Path(name).suffix.lower()
     try:
-        if suffix in (".xlsx", ".xls"):
-            sheets = pd.read_excel(io.BytesIO(raw), sheet_name=None, engine="openpyxl" if suffix == ".xlsx" else "xlrd")
+        # biçim uzantıdan değil içerikten: CALCE arşivinde .xls uzantılı xlsx (zip) dosyalar var (CS2_5_5_15_12.xls)
+        kind = "xlsx" if raw[:2] == b"PK" else "xls" if raw[:4] == b"\xd0\xcf\x11\xe0" else None
+        if kind is None and suffix in (".xlsx", ".xls") and raw.lstrip()[:1] != b"<" and b"\t" not in raw[:2000]:
+            kind = suffix.lstrip(".")
+        if kind:
+            sheets = pd.read_excel(io.BytesIO(raw), sheet_name=None, engine="openpyxl" if kind == "xlsx" else "xlrd")
             data = [df for s, df in sheets.items() if str(s).lower().startswith("channel")]
             if not data:
                 raise CalceFormatError(f"{name}: 'Channel' ile başlayan ölçüm sayfası yok; sayfalar {list(sheets)}")
@@ -372,7 +376,10 @@ class CalceAdapter(BaseAdapter):
                 qc.files_excluded.append({"file": name, "reason": f"{seen_hash[h]} ile birebir aynı içerik"})
                 continue
             seen_hash[h] = name
-            files.append(read_source_file(name, raw))
+            try:
+                files.append(read_source_file(name, raw))
+            except CalceFormatError as e:  # tek bir bozuk/tanınmayan dosya hücrenin geri kalanını durdurmaz
+                qc.files_excluded.append({"file": name, "reason": f"okunamadı: {e}"})
         # İçerik özdeşliği (biçim farklı, veri aynı)
         uniq, data_hash = [], {}
         for f in files:
