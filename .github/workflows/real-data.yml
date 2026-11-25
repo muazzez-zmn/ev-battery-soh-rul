@@ -10,8 +10,8 @@ on:
         default: "nasa calce"
         required: true
       stages:
-        description: "Aşamalar: report eda features benchmark errors"
-        default: "report eda features benchmark errors"
+        description: "Aşamalar: report eda features benchmark errors package"
+        default: "report eda features benchmark errors package"
         required: true
 
 permissions:

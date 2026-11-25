@@ -6,7 +6,7 @@
 set -uo pipefail
 
 DATASETS="${1:-nasa calce}"
-STAGES="${2:-report eda features benchmark errors}"
+STAGES="${2:-report eda features benchmark errors package}"
 ROOT="${3:-data/raw}"
 OUT=reports/real
 mkdir -p "$OUT"
@@ -48,6 +48,7 @@ has eda && run eda python -m src.analysis.eda run --datasets $DATASETS --data-ro
 has features && run features python -m src.features.build --datasets $DATASETS --data-root "$ROOT" --out reports/real/features
 has benchmark && run benchmark python -m src.benchmark run --features reports/real/features --out reports/benchmark --save-models
 has errors && run errors python -m src.analysis.errors --benchmark reports/benchmark --features reports/real/features --out reports/errors
+has package && run package python -m src.serve.package --features reports/real/features --out reports/package
 
 echo >>"$STATUS"
 exit 0

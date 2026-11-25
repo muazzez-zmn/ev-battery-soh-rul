@@ -18,6 +18,7 @@ jobs:
         run: |
           pip install -r requirements.txt
           pip install torch --index-url https://download.pytorch.org/whl/cpu  # LSTM/Transformer (#14, #15), yalnız CPU
+          pip install -r requirements-api.txt  # tahmin servisi testleri (#19)
       - name: Testler
         run: pytest -q
       - name: Smoke deneyi
