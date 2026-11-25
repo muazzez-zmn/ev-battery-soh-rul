@@ -4,4 +4,6 @@ pandas==3.0.5
 scipy==1.18.1
 scikit-learn==1.9.1
 pyyaml==6.0.3
+openpyxl==3.1.5  # CALCE .xlsx (#6)
+xlrd==2.0.2  # CALCE .xls (#6)
 pytest==9.1.1
