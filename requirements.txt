@@ -1,0 +1,7 @@
+# Çekirdek bağımlılıklar — Python 3.13 / CPU üzerinde test edilmiş sürümler.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+pyyaml==6.0.3
+pytest==9.1.1
