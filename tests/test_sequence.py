@@ -104,4 +104,7 @@ def test_sequence_models_in_benchmark_three_seeds(tmp_path):
                                models={"lstm"})
     ok = metrics[metrics.status == "ok"]
     assert set(ok.seed) == {2024, 2025, 2026} and (ok.n_params > 0).all()
+    for _, g in ok.groupby("scenario"):  # seçim yalnız ilk tohumda; diğerleri aynı parametreyi kullanır
+        assert g.sort_values("seed").selection_reused.tolist() == [False, True, True]
+        assert g.selected_params.nunique() == 1
     assert (ok.access_log == "train,validation,freeze,train_final,test").all()

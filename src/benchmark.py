@@ -134,7 +134,8 @@ def _fit_predict(name: str, params: dict, seed: int, tr: pd.DataFrame, X_cols: l
 
 
 def run_one(df: pd.DataFrame, manifest: SplitManifest, fold: int, task: str, model: str, fset: str, seed: int,
-            quick: bool = False, model_dir: Path | None = None) -> tuple[pd.DataFrame, dict[str, Any]]:
+            quick: bool = False, model_dir: Path | None = None,
+            fixed_params: dict | None = None) -> tuple[pd.DataFrame, dict[str, Any]]:
     spec = SPECS[model]
     X_cols = FEATURE_SETS[fset] if spec.kind == "reference" else feature_columns(fset, task)
     if spec.kind != "reference":
@@ -148,7 +149,8 @@ def run_one(df: pd.DataFrame, manifest: SplitManifest, fold: int, task: str, mod
     if tr.empty:
         rec["status"] = "atlandı: eğitim satırı yok"
         return pd.DataFrame(), rec
-    grid = spec.grid[:2] if quick else spec.grid
+    grid = [fixed_params] if fixed_params is not None else (spec.grid[:2] if quick else spec.grid)
+    rec["selection_reused"] = fixed_params is not None  # ek tohumlar ilk tohumun seçimini kullanır
     t0 = time.time()
     scores = []
     for params in grid:
@@ -183,7 +185,7 @@ def run_one(df: pd.DataFrame, manifest: SplitManifest, fold: int, task: str, mod
 
 def run_benchmark(store: Store, out: str | Path, families: tuple[str, ...] = DEFAULT_FAMILIES, seed: int = 2024,
                   quick: bool = False, tasks: tuple[str, ...] = ("soh", "rul"), models: set[str] | None = None,
-                  save_models: bool = False) -> pd.DataFrame:
+                  save_models: bool = False, sequence_families: tuple[str, ...] | None = None) -> pd.DataFrame:
     out = Path(out)
     (out / "predictions").mkdir(parents=True, exist_ok=True)
     manifests, split_source = scenario_manifests(store, families)
@@ -195,18 +197,28 @@ def run_benchmark(store: Store, out: str | Path, families: tuple[str, ...] = DEF
                 for model, fset in EXPERIMENTS[task]:
                     if models and model not in models:
                         continue
-                    for s_i in range(SPECS[model].n_seeds):
+                    if SPECS[model].kind == "sequence" and sequence_families and m.family not in sequence_families:
+                        rows.append(dict(scenario=m.name, family=m.family, fold=fold, task=task, model=model, feature_set=fset,
+                                         status="atlandı: hesaplama bütçesi (--sequence-families)",
+                                         split_source=split_source[m.name]))
+                        continue
+                    # sıralı modeller: çapraz senaryolarda 3 tohum; veri seti içinde 5 katlama zaten varyans verir
+                    n_seeds = SPECS[model].n_seeds if m.family != "in_domain" else 1
+                    chosen = None
+                    for s_i in range(n_seeds):
                         sd = seed + s_i
                         try:
                             pred, rec = run_one(df, m, fold, task, model, fset, sd, quick,
-                                                out / "models" if save_models and s_i == 0 else None)
+                                                out / "models" if save_models and s_i == 0 else None, chosen)
+                            if s_i == 0 and rec.get("status") == "ok":
+                                chosen = json.loads(rec["selected_params"])
                         except ImportError as e:  # ör. xgboost veya torch kurulu değil
                             pred, rec = pd.DataFrame(), dict(scenario=m.name, family=m.family, fold=fold, task=task,
                                                              model=model, feature_set=fset, seed=sd, status=f"atlandı: {e}")
                         rec["split_source"] = split_source[m.name]
                         rows.append(rec)
                         if len(pred):
-                            suffix = f"__s{sd}" if SPECS[model].n_seeds > 1 else ""
+                            suffix = f"__s{sd}" if n_seeds > 1 else ""
                             pred.assign(scenario=m.name, fold=fold, task=task, model=model, feature_set=fset, seed=sd).to_csv(
                                 out / "predictions" / f"{m.name}__f{fold}__{task}__{model}__{fset}{suffix}.csv.gz", index=False)
                         print(f"[{task}] {m.name} f{fold} {model}/{fset} s{sd}: {rec.get('status')} "
@@ -274,7 +286,8 @@ def write_summary(metrics: pd.DataFrame, store: Store, out: Path) -> None:
     agg.to_csv(out / "summary.csv", index=False)
     lines = ["# Benchmark özeti (#16)", "",
              "Makro MAE: önce hücre başına, sonra hücreler arası ortalama. SOH yüzde puan, RUL döngü. "
-             "Veri seti içi satırlar 5 katlamanın, LSTM/Transformer satırları ayrıca 3 tohumun ortalamasıdır (± std). `soh_persistence_ref` T1 dışıdır "
+             "Veri seti içi satırlar 5 katlamanın ortalamasıdır; LSTM/Transformer veri setleri arası satırları 3 tohumun "
+             "ortalamasıdır (± std). `soh_persistence_ref` T1 dışıdır "
              "(bir önceki döngünün ölçülen kapasitesini kullanır), yalnız ölçek için verilir.", ""]
     cl = store.cell_labels
     cens = cl.groupby("dataset_id").agg(cells=("cell_id", "size"), eol_observed=("eol_observed", "sum"),
@@ -356,9 +369,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--seed", type=int, default=2024)
     p.add_argument("--quick", action="store_true", help="her modelde en çok 2 yapılandırma (hızlı deneme)")
     p.add_argument("--save-models", action="store_true")
+    p.add_argument("--sequence-families", nargs="*", default=None,
+                   help="LSTM/Transformer yalnız bu ailelerde çalışır (hesaplama bütçesi; diğerleri 'atlandı' olarak kaydedilir)")
     a = p.parse_args(argv)
     m = run_benchmark(Store.load(a.features), a.out, tuple(a.families), a.seed, a.quick, tuple(a.tasks),
-                      set(a.models) if a.models else None, a.save_models)
+                      set(a.models) if a.models else None, a.save_models,
+                      tuple(a.sequence_families) if a.sequence_families else None)
     print(f"{int((m.status == 'ok').sum())}/{len(m)} çalıştırma tamam → {a.out}")
     return 0
 

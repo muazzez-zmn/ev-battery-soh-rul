@@ -96,3 +96,11 @@ def test_thin_per_cell_keeps_endpoints_and_caps_rows():
     assert (t.cell_id == "a").sum() == 200 and (t.cell_id == "b").sum() == 50
     a = t[t.cell_id == "a"].label_cycle
     assert a.min() == 0 and a.max() == 999
+
+
+def test_fixed_params_skip_search_and_are_recorded(store):
+    m = _cross(store)
+    df = bm.task_frame(store, "soh")
+    _, rec = bm.run_one(df, m, 0, "soh", "ridge", "common", 0, fixed_params={"alpha": 10.0})
+    assert rec["selection_reused"] and rec["search_budget"] == 1 and rec["selected_params"] == '{"alpha": 10.0}'
+    assert rec["access_log"].split(",") == ["train", "validation", "freeze", "train_final", "test"]
