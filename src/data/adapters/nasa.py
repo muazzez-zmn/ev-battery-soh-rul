@@ -283,6 +283,7 @@ class NasaAdapter(BaseAdapter):
         allow_unverified: bool = False,
         verify_checksums: bool = True,
         manifest: str | Path | None = None,
+        allow_partial: bool = False,
     ):
         from src.data.acquire import DEFAULT_DATA_ROOT, DEFAULT_MANIFEST, read_manifest
 
@@ -295,6 +296,7 @@ class NasaAdapter(BaseAdapter):
                 "Bu hücreler için allow_unverified=True verin; protokolleri veriden çıkarılır."
             )
         self.verify_checksums = verify_checksums
+        self.allow_partial = allow_partial  # True: okunamayan hücre gerekçesiyle dışlanır (analiz akışı)
         self._manifest = {e.file_id: e for e in read_manifest(manifest or DEFAULT_MANIFEST) if e.dataset == "nasa"}
         self.qc: dict[str, NasaQC] = {}
 
@@ -555,14 +557,23 @@ class NasaAdapter(BaseAdapter):
 
     def _read(self, include_timeseries: bool) -> CellBundle:
         cells, cycles, res, ts = [], [], [], []
+        self.excluded_cells: dict[str, str] = {}
         for cell in self.cells:
-            c, cy, r, t, qc = self.convert_cell(cell, include_timeseries)
+            try:
+                c, cy, r, t, qc = self.convert_cell(cell, include_timeseries)
+            except (NasaFormatError, KeyError, ValueError) as e:  # tek hücre veri setinin geri kalanını durdurmaz
+                if not self.allow_partial:
+                    raise
+                self.excluded_cells[cell] = f"{type(e).__name__}: {str(e)[:300]}"
+                continue
             cells.append(c)
             cycles.append(cy)
             res.append(r)
             if t is not None:
                 ts.append(t)
             self.qc[cell] = qc
+        if not cells:
+            raise NasaFormatError(f"hiçbir NASA hücresi okunamadı: {self.excluded_cells}")
         return CellBundle(
             cells=pd.DataFrame(cells),
             cycles=pd.concat(cycles, ignore_index=True),
@@ -668,7 +679,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out", default="reports/data/nasa")
     p.add_argument("--no-verify", action="store_true", help="SHA-256 manifest kontrolünü atla (yalnız hata ayıklama)")
     a = p.parse_args(argv)
-    ad = NasaAdapter(a.data_root, a.cells, allow_unverified=a.allow_unverified, verify_checksums=not a.no_verify)
+    ad = NasaAdapter(a.data_root, a.cells, allow_unverified=a.allow_unverified, verify_checksums=not a.no_verify,
+                     allow_partial=a.allow_unverified)
     bundle = ad.load(include_timeseries=True)
     out = Path(a.out)
     if a.command == "convert":
