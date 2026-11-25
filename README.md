@@ -10,7 +10,7 @@ Bilgisayar mühendisliği tasarım çalışması. Laboratuvar yaşlandırma veri
 | **Veri** | NASA PCoE (34 hücre), CALCE CS2 (15 hücre), MIT-Stanford/Severson (124 hücre) |
 | **Modeller** | Referanslar (ortalama, ortalama ömür − yaş, eğim ekstrapolasyonu, ridge), Random Forest, XGBoost, LSTM, kompakt Transformer |
 | **Protokol** | Hücre bazlı ayrım; kaynakta seçim, test hücreleri tek sefer ve kilitli (`DataAccessGuard`); hedefte hiçbir şey fit edilmez |
-| **Sonuçlar** | [`reports/results.md`](https://github.com/muazzez-zmn/ev-battery-soh-rul/blob/results-full/reports/results.md) (`results-full` dalı; deney çıktılarından otomatik üretilir) |
+| **Sonuçlar** | [`reports/results.md`](https://github.com/muazzez-zmn/ev-battery-soh-rul/blob/sonuclar-tam/reports/results.md) (`sonuclar-tam` dalı; deney çıktılarından otomatik üretilir) |
 
 ## Proje yapısı
 
@@ -42,7 +42,7 @@ GitHub'da **Actions → real-data → Run workflow** seçilir:
 
 1. **Veri:** NASA, CALCE ve isteğe bağlı olarak Severson GitHub'ın çalıştırıcısına indirilir ve SHA-256 ile doğrulanır.
 2. **Akış:** Adaptör raporları → EDA → öznitelikler → benchmark → hata analizi → model paketi → sonuç tabloları.
-3. **Sonuçlar:** Küçük çıktılar (Markdown, CSV, PNG) seçilen dala yazılır (`results` veya `results-full`).
+3. **Sonuçlar:** Küçük çıktılar (Markdown, CSV, PNG) yalnız `reports/` içeren bir dala yazılır (`sonuclar` veya `sonuclar-tam`).
 
 ### Yerelde
 
