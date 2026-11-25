@@ -518,7 +518,8 @@ class CalceAdapter(BaseAdapter):
         res = pd.DataFrame(res_rows, columns=["dataset_id", "cell_id", "cycle_index", "measurement_id", "method", "value_Ohm",
                                               "frequency_Hz", "soc_pct", "pulse_width_s", "measured_at_utc"])
         res["measured_at_utc"] = pd.Series(pd.NaT, index=res.index, dtype="datetime64[ns, UTC]")
-        res = res.astype({"cycle_index": "int64", "measurement_id": "int64"})
+        res = res.astype({"cycle_index": "int64", "measurement_id": "int64", "value_Ohm": "float64", "frequency_Hz": "float64",
+                          "soc_pct": "float64", "pulse_width_s": "float64"})  # direnç olmayan hücrede boş tablo object kalmasın
         entry = self._manifest.get(f"calce_{cell}")
         cell_row = {
             "dataset_id": "calce", "cell_id": cell, "chemistry": CHEMISTRY, "nominal_capacity_Ah": NOMINAL_CAPACITY_AH,
