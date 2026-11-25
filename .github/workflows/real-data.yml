@@ -1,0 +1,74 @@
+name: real-data
+
+# Gerçek veriyle uçtan uca çalıştırma. Veri GitHub'ın çalıştırıcısına indirilir (kişisel bilgisayara değil);
+# küçük çıktı dosyaları (Markdown, CSV, PNG) `results` dalına yazılır. Ham veri asla depoya girmez.
+on:
+  workflow_dispatch:
+    inputs:
+      datasets:
+        description: "Veri setleri (boşlukla): nasa calce severson"
+        default: "nasa calce"
+        required: true
+      stages:
+        description: "Aşamalar: report eda features benchmark"
+        default: "report eda features benchmark"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: real-data
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      DATA_ROOT: /mnt/battery-data
+      DATASETS: ${{ inputs.datasets }}
+      STAGES: ${{ inputs.stages }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          cache: pip
+      - name: Bağımlılıkları kur
+        run: pip install -r requirements.txt
+      - name: Veri klasörü
+        run: |
+          sudo mkdir -p "$DATA_ROOT" && sudo chown "$USER" "$DATA_ROOT"
+          df -h /mnt
+      - name: Ham veri önbelleği (NASA + CALCE)
+        if: ${{ !contains(inputs.datasets, 'severson') }}
+        uses: actions/cache@v4
+        with:
+          path: /mnt/battery-data
+          key: raw-${{ inputs.datasets }}-${{ hashFiles('data_manifest.csv') }}
+      - name: İndir, aç, doğrula
+        run: |
+          python -m src.data.acquire download --dataset $DATASETS --data-root "$DATA_ROOT"
+          python -m src.data.acquire extract --dataset $DATASETS --data-root "$DATA_ROOT"
+          python -m src.data.acquire verify --dataset $DATASETS --data-root "$DATA_ROOT" || true
+          du -sh "$DATA_ROOT"/* || true
+      - name: Akış
+        run: bash scripts/real_data.sh "$DATASETS" "$STAGES" "$DATA_ROOT"
+      - name: Özet
+        if: always()
+        run: |
+          cat reports/real/status.md >> "$GITHUB_STEP_SUMMARY" || true
+          for f in reports/benchmark/summary.md reports/eda/coverage/confounding.md; do
+            [ -f "$f" ] && { echo; echo "## $f"; cat "$f"; } >> "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Sonuçları results dalına yaz
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B results
+          find reports -type f -size +5M -print -delete
+          git add -f reports
+          git commit -q -m "results: $DATASETS / $STAGES (${GITHUB_SHA::7})" || echo "değişiklik yok"
+          git push -f origin results
