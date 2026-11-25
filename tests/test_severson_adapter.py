@@ -284,3 +284,12 @@ def test_hdf5_reader_errors(tmp_path):
     other.write_bytes(b"x")
     with pytest.raises(SeversonFormatError, match="batch tarihi"):
         read_batch(other)
+
+
+def test_numeric_barcode_field_is_not_decoded_as_characters():
+    """Gerçek dosyada barcode alanı karakter kodu değil büyük bir sayıydı: chr() hatası veriyordu."""
+    from src.data.adapters.severson import _chars
+
+    assert _chars(np.array([[69.0], [76.0], [48.0], [0.0]])) == "EL0"
+    assert _chars(np.array([[3.9e12]])) == "3900000000000"
+    assert _chars(np.array([], dtype=float)) is None

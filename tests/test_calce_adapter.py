@@ -348,3 +348,21 @@ def test_cell_without_usable_files_is_excluded_not_fatal(tmp_path):
 
     ex = adapter_exclusions(ad)
     assert ((ex.level == "cell") & (ex.record == "CS2_34")).any()
+
+
+def test_several_charge_discharge_pairs_in_one_cycle_index_are_split(tmp_path):
+    """Gerçek CS2_3/CS2_9: tek Cycle_Index'te birden çok şarj–deşarj → ~6 Ah'lık 'tek döngü' (SOH %565) üretiyordu."""
+    df = arbin_cycles(datetime(2011, 9, 12), caps(4), i_dis=0.55)
+    df["Cycle_Index"] = 1  # dört çift aynı döngü numarasında
+    write_zip(tmp_path, "CS2_3", {"CS2_3_9_12_11.xlsx": xlsx_bytes(df)})
+    ad = adapter(tmp_path, ["CS2_3"])
+    c = ad.load().cycles
+    assert len(c) == 4
+    np.testing.assert_allclose(c.discharge_capacity_Ah, caps(4), atol=2e-3)
+    assert list(c.source_cycle_id) == [f"CS2_3_9_12_11:c1s{k}" for k in range(1, 5)]
+    assert any("akım segmentlerine bölündü" in n for n in ad.qc["CS2_3"].unit_notes)
+
+
+def test_single_discharge_per_cycle_index_keeps_cycle_ids(root):
+    c = adapter(root, ["CS2_35"]).load().cycles
+    assert c.source_cycle_id.iloc[0] == "CS2_35_1_10_11:c1" and len(c) == 8
