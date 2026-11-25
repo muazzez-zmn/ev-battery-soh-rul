@@ -224,3 +224,25 @@ def test_conform_types_fully_empty_numeric_columns():
     df = conform(pd.concat([empty, empty], ignore_index=True), RESISTANCE)
     assert df["value_Ohm"].dtype == "float64"
     assert not validate_table(df, RESISTANCE).errors
+
+
+def test_conform_types_numeric_columns_after_empty_and_filled_concat():
+    """Direnci olmayan (boş, object) ve olan (float) hücre tablolarının birleşimi doğrulamadan geçmeli."""
+    import warnings
+
+    from src.data.schema import RESISTANCE, conform, validate_table
+
+    empty = pd.DataFrame(columns=[c.name for c in RESISTANCE.columns])
+    filled = pd.DataFrame([{"dataset_id": "calce", "cell_id": "CS2_33", "cycle_index": 1, "measurement_id": 0, "method": "dc_pulse",
+                            "value_Ohm": 0.08, "frequency_Hz": np.nan, "soc_pct": np.nan, "pulse_width_s": np.nan,
+                            "measured_at_utc": pd.NaT}])
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", FutureWarning)
+        both = pd.concat([empty, filled], ignore_index=True)
+    df = conform(both, RESISTANCE)
+    assert df["value_Ohm"].dtype == "float64" and df["cycle_index"].dtype == "int64"
+    assert not validate_table(df, RESISTANCE).errors
+    bad = both.copy()
+    bad["value_Ohm"] = ["yok"]
+    bad["value_Ohm"] = bad["value_Ohm"].astype(object)
+    assert conform(bad, RESISTANCE)["value_Ohm"].dtype != "float64"  # metin sessizce sayıya çevrilmez
