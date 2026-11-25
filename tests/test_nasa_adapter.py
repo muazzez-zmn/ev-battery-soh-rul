@@ -330,3 +330,18 @@ def test_report_and_raw_comparison(root, tmp_path):
     assert "Ham kayıt – çıktı karşılaştırması: B0005" in text and "B0006" in text
     s = pd.read_csv(tmp_path / "out/nasa_summary.csv")
     assert list(s.cycles) == [20, 16] and (s.impedance_dropped == 1).all()
+
+
+def test_all_cells_with_partial_loading_excludes_unreadable_cell(tmp_path):
+    """Analiz akışı 34 hücrenin tümünü kullanır; okunamayan hücre gerekçesiyle dışlanır, diğerleri yüklenir."""
+    write_mat(tmp_path, "B0005", records())
+    write_mat(tmp_path, "B0025", records(cutoff=2.0))
+    bad = tmp_path / "nasa" / "cells" / "B0026.mat"
+    bad.write_bytes(b"MATLAB bozuk")
+    ad = NasaAdapter(tmp_path, cells=["B0005", "B0025", "B0026"], allow_unverified=True, verify_checksums=False,
+                     allow_partial=True)
+    bundle = ad.load()
+    assert set(bundle.cells.cell_id) == {"B0005", "B0025"} and "B0026" in ad.excluded_cells
+    assert "Doğrulanmamış" in bundle.cells.set_index("cell_id").loc["B0025", "notes"]
+    with pytest.raises(Exception):
+        NasaAdapter(tmp_path, cells=["B0005", "B0026"], allow_unverified=True, verify_checksums=False).load()
