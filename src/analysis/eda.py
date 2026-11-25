@@ -412,6 +412,8 @@ def adapter_exclusions(adapter: Any) -> pd.DataFrame:
     if isinstance(manifest, pd.DataFrame) and "status" in manifest:
         for r in manifest[manifest["status"] == "excluded"].itertuples():
             add("cell", f"{r.canonical_cell_id} ({r.segments})", r.reason, "hücre analize alınmadı")
+    for cell, why in (getattr(adapter, "excluded_cells", None) or {}).items():
+        add("cell", cell, why, "hücre okunamadı; analize alınmadı")
     qc = getattr(adapter, "qc", None)
     items = qc.items() if isinstance(qc, dict) else []
     for cell, q in items:
