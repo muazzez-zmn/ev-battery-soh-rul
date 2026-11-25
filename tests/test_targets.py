@@ -173,3 +173,23 @@ def test_leakage_checklist_and_separate_label_files(tmp_path):
 
     write_labels(cl, yl, tmp_path / "labels", TargetConfig())
     assert {p.name for p in (tmp_path / "labels").iterdir()} == {"cell_labels.csv", "cycle_labels.csv", "target_config.yaml"}
+
+
+# ----------------------------------------------------------------- olanaksız ölçümler
+
+
+def test_implausible_capacities_are_not_labelled():
+    """Gerçek NASA'da %2–6 (yarıda kesilmiş deşarj) ve %120–130 (kayıt hatası) SOH değerleri vardı."""
+    caps = {"A": [0.03, 0.95, 0.94, 0.30, 0.93, 0.92, 1.30, 0.91, 0.90, 0.89]}
+    cl, yl = build_labels(_bundle(caps))
+    assert _cell(cl, "A").n_implausible == 3
+    assert list(yl.cycle_index) == [2, 3, 5, 6, 8, 9, 10]
+    assert yl.soh_pct.between(85, 96).all()
+
+
+def test_knee_and_small_recovery_are_kept():
+    knee = [1.0 - 0.002 * k for k in range(30)] + [0.94 - 0.05 * k for k in range(1, 10)]
+    recov = [1.0, 0.95, 0.90, 0.85, 0.80, 0.86, 0.79, 0.78, 0.77]
+    cl, yl = build_labels(_bundle({"K": knee, "R": recov}))
+    assert (cl.n_implausible == 0).all()
+    assert len(yl[yl.cell_id == "K"]) == len(knee)

@@ -426,8 +426,19 @@ class CalceAdapter(BaseAdapter):
                 starts = pd.Series(cyc_vals).groupby(runs).first().to_numpy()
                 if (np.diff(starts) < 0).any():
                     qc.cycle_resets_within_file.append(f.name)
-                labels = runs
-                src_label = lambda r: f"c{int(starts[r])}"  # noqa: E731
+                # Bazı dosyalarda (ör. çok seviyeli deşarj) tek Cycle_Index birden çok şarj–deşarj çifti içerir;
+                # böyle bir koşu akım segmentlerine bölünür. Tek deşarj segmentli koşular olduğu gibi kalır.
+                seg = segment_cycles(d["current"].to_numpy())
+                has_dis = pd.Series(d["current"].to_numpy() < -CURRENT_TOL_A)
+                n_dis = has_dis.groupby([runs, seg]).any().groupby(level=0).sum()
+                split = np.isin(runs, n_dis.index[n_dis > 1])
+                sub = np.where(split, seg, -1)
+                keys = pd.MultiIndex.from_arrays([runs, sub])
+                labels, uniq = pd.factorize(keys)
+                rank = pd.Series(uniq.get_level_values(1)).groupby(uniq.get_level_values(0)).rank(method="dense").astype(int).to_numpy()
+                if split.any():
+                    qc.unit_notes.append(f"{f.name}: {int((n_dis > 1).sum())} Cycle_Index koşusu birden çok deşarj içeriyordu; akım segmentlerine bölündü")
+                src_label = lambda r: (f"c{int(starts[uniq[r][0]])}" + (f"s{rank[r]}" if uniq[r][1] >= 0 else ""))  # noqa: E731
             else:
                 labels = segment_cycles(d["current"].to_numpy()) - 1
                 src_label = lambda r: f"seg{int(r) + 1}"  # noqa: E731

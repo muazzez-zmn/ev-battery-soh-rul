@@ -103,7 +103,12 @@ def _chars(arr) -> str | None:
     if a.dtype.kind in "SO":
         s = b"".join(x if isinstance(x, bytes) else bytes(str(x), "utf-8") for x in a).decode("utf-8", "replace")
     else:
-        s = "".join(chr(int(x)) for x in a if int(x) != 0)
+        v = a.astype(float)
+        v = v[np.isfinite(v)]
+        if v.size and (v >= 0).all() and (v < 0x110000).all() and (v == np.round(v)).all():
+            s = "".join(chr(int(x)) for x in v if int(x) != 0)
+        else:  # bazı dosyalarda alan (ör. barcode) karakter dizisi değil sayı olarak saklanmış
+            s = " ".join(f"{x:.0f}" if float(x).is_integer() else f"{x:g}" for x in v)
     s = s.strip()
     return s or None
 
