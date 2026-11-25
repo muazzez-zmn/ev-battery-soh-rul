@@ -1,0 +1,5 @@
+dataset_id,cell_id,cycle_index,source_cycle_id,cycle_type,start_time_utc,test_time_s,charge_capacity_Ah,discharge_capacity_Ah,charge_time_s,discharge_time_s,discharge_current_A,temperature_mean_C,temperature_max_C,ambient_temperature_C,quality_flag
+calce,CS2_35,1,CS2_35_8_17_10.xlsx:Cycle_Index=1,cycle,,0.0,1.127,1.126,4480.0,3650.0,-1.1,,,,16
+nasa,B0005,1,discharge#1,discharge,2008-04-02 13:08:17+00:00,,,1.856,,3690.0,-2.0,32.6,38.9,,0
+nasa,B0005,2,discharge#2,discharge,2008-04-02 17:08:17+00:00,,,1.846,,3672.0,-2.0,32.4,39.0,,0
+severson,EXAMPLE_BARCODE_01,1,2,cycle,,0.0,1.071,1.069,600.0,880.0,-4.4,31.5,35.2,30.0,0

@@ -1,0 +1,4 @@
+dataset_id,cell_id,cycle_index,measurement_id,method,value_Ohm,frequency_Hz,soc_pct,pulse_width_s,measured_at_utc
+nasa,B0005,1,0,eis_rct,0.0697,,,,2008-04-02 12:08:17+00:00
+nasa,B0005,1,0,eis_re,0.0446,,,,2008-04-02 12:08:17+00:00
+severson,EXAMPLE_BARCODE_01,1,0,dc_pulse,0.0168,,80.0,0.03,
