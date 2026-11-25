@@ -96,6 +96,9 @@ class RawCell:
 # --------------------------------------------------------------------------- HDF5 okuma
 
 
+MATLAB_OPAQUE_HEADER = 0xDD000000  # v7.3 dosyalarında MATLAB nesne başvurusunun ilk sözcüğü (ör. string barkod)
+
+
 def _chars(arr) -> str | None:
     a = np.asarray(arr).ravel()
     if a.size == 0:
@@ -105,6 +108,8 @@ def _chars(arr) -> str | None:
     else:
         v = a.astype(float)
         v = v[np.isfinite(v)]
+        if v.size and v[0] == MATLAB_OPAQUE_HEADER:  # MATLAB string nesnesi (MCOS): içerik MATLAB olmadan çözülemez
+            return None
         if v.size and (v >= 0).all() and (v < 0x110000).all() and (v == np.round(v)).all():
             s = "".join(chr(int(x)) for x in v if int(x) != 0)
         else:  # bazı dosyalarda alan (ör. barcode) karakter dizisi değil sayı olarak saklanmış

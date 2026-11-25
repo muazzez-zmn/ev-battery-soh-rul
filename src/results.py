@@ -50,7 +50,10 @@ def _md(df: pd.DataFrame) -> str:
 def data_table(fdir: Path) -> pd.DataFrame:
     cells = pd.read_csv(fdir / "cells.csv")
     cl = pd.read_csv(fdir / "cell_labels.csv")
-    lab = pd.read_csv(fdir / "cycle_labels.csv.gz", usecols=["dataset_id", "cell_id"])
+    lab = pd.read_csv(fdir / "cycle_labels.csv.gz", usecols=["dataset_id", "cell_id", "label_cycle", "soh_pct", "rul_cycles"])
+    first = lab[lab.label_cycle == 1].merge(cl[["dataset_id", "cell_id", "eol_threshold_pct"]], on=["dataset_id", "cell_id"])
+    below0 = first[first.soh_pct < first.eol_threshold_pct]  # nominal referansla ilk geçerli döngüde zaten EOL altında
+    with_rul = lab[lab.rul_cycles.notna()].drop_duplicates(["dataset_id", "cell_id"])
     rows = []
     for ds, g in cells.groupby("dataset_id"):
         c = cl[cl.dataset_id == ds]
@@ -60,7 +63,9 @@ def data_table(fdir: Path) -> pd.DataFrame:
                      "Nominal (Ah)": ";".join(f"{x:g}" for x in sorted(g.nominal_capacity_Ah.dropna().unique())),
                      "EOL gözlenen": int(c.eol_observed.sum()), "Sansürlü": int(c.censored.sum()),
                      "EOL medyan (döngü)": _f(float(eol.median()), 0) if len(eol) else "—",
-                     "EOL aralığı": f"{int(eol.min())}–{int(eol.max())}" if len(eol) else "—"})
+                     "EOL aralığı": f"{int(eol.min())}–{int(eol.max())}" if len(eol) else "—",
+                     "Başlangıçta EOL altı": int((below0.dataset_id == ds).sum()),
+                     "RUL etiketli hücre": int((with_rul.dataset_id == ds).sum())})
     return pd.DataFrame(rows)
 
 
@@ -134,7 +139,9 @@ def build(fdir: str | Path, bench: str | Path, errors: str | Path | None, out: s
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     src = f"_Kaynak: `{bench}`, `{fdir}`" + (f", `{errors}`" if errors else "") + f"; commit `{(info.get('commit') or 'yerel')[:7]}`; üretim {now}._"
     lines = ["# Sonuçlar", "", "> Bu dosya `python -m src.results` ile deney çıktılarından otomatik üretilir; elle düzenlenmez.", ""]
-    lines += ["## 1. Veri", "", _md(data_table(fdir)), "", src, ""]
+    lines += ["## 1. Veri", "", _md(data_table(fdir)), "",
+              "EOL, nominal kapasitenin %80'idir. \"Başlangıçta EOL altı\" hücreler ilk geçerli döngüde bu eşiğin altındadır "
+              "(ör. NASA'nın 4 °C hücreleri). Bu hücrelerde RUL tanımsızdır; SOH görevinde kullanılırlar.", "", src, ""]
     for i, task in enumerate(("soh", "rul"), start=2):
         unit = "yüzde puan" if task == "soh" else "döngü"
         lines += [f"## {i}. {task.upper()}: makro MAE ({unit})", "",
