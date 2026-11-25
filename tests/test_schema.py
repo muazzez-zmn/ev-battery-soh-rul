@@ -201,3 +201,16 @@ def test_every_adapter_goes_through_the_same_validator():
     adapter = _BrokenAdapter()
     adapter.load(strict=False)
     assert adapter.report is not None and not adapter.report.ok
+
+
+def test_sentinel_check_skips_time_and_counter_columns():
+    """Gerçek NASA verisinde elapsed_time_s = 9999.0 geçerli bir ölçüm; süre ve sayaç sütunları sentinel sayılmaz."""
+    from src.data.schema import TIMESERIES, conform, validate_table
+
+    row = dict(dataset_id="nasa", cell_id="B0005", cycle_index=1, sample_index=9999, elapsed_time_s=9999.0,
+               voltage_V=3.9, current_A=-2.0, step_type="discharge")
+    df = conform(pd.DataFrame([row]), TIMESERIES)
+    rep = validate_table(df, TIMESERIES)
+    assert not [e for e in rep.errors if "sentinel" in e]
+    df.loc[0, "voltage_V"] = 9999.0
+    assert [e for e in validate_table(df, TIMESERIES).errors if "sentinel" in e]

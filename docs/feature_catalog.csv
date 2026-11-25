@@ -1,0 +1,20 @@
+name,unit,sensor,group,cost,leakage_risk,description,available_at
+age__cycles,döngü,döngü sayacı,common,yok,düşük,o ana kadarki geçerli döngü sayısı,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+charge_time_s__rel,oran,zaman,common,düşük,düşük,şarj süresi / hücrenin ilk 5 döngü medyanı,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+charge_time_s__rel_mean10,oran,zaman,common,düşük,düşük,son 10 döngü ortalaması,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+charge_time_s__rel_slope20,oran/100 döngü,zaman,common,düşük,düşük,son 20 döngü eğimi,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+charge_time_s__rel_delta20,oran,zaman,common,düşük,düşük,10 döngü ortalamasının 20 döngü önceye göre farkı,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+charge_time_s__missing,0/1,zaman,common,yok,düşük,şarj süresi eksik,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+temperature_mean_C__delta,°C,hücre sıcaklığı,extended,orta,düşük,ortalama sıcaklık − başlangıç,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+temperature_mean_C__delta_mean10,°C,hücre sıcaklığı,extended,orta,düşük,son 10 döngü ortalaması,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+temperature_max_C__delta,°C,hücre sıcaklığı,extended,orta,düşük,en yüksek sıcaklık − başlangıç,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+temperature_max_C__delta_mean10,°C,hücre sıcaklığı,extended,orta,düşük,son 10 döngü ortalaması,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+resistance_dc_pulse__rel,oran,DC darbe direnci,extended,orta,düşük,son ölçüm / başlangıç (yalnız ileri doldurma),tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+resistance_eis_re__rel,oran,EIS,extended,yüksek,düşük,EIS Re son ölçüm / başlangıç,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+resistance_eis_rct__rel,oran,EIS,extended,yüksek,düşük,EIS Rct son ölçüm / başlangıç,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+discharge_capacity_Ah__soh,%,tam deşarj kapasitesi,history,yüksek,T1'de yasak,tahmin anındaki ölçülen SOH,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+discharge_capacity_Ah__soh_lag1,%,tam deşarj kapasitesi,history,yüksek,T1'de yasak,bir önceki döngünün SOH'u,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+discharge_capacity_Ah__soh_mean10,%,tam deşarj kapasitesi,history,yüksek,T1'de yasak,son 10 döngü ortalama SOH,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+discharge_capacity_Ah__slope20,%/100 döngü,tam deşarj kapasitesi,history,yüksek,T1'de yasak,son 20 döngü SOH eğimi,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+discharge_capacity_Ah__slope50,%/100 döngü,tam deşarj kapasitesi,history,yüksek,T1'de yasak,son 50 döngü SOH eğimi,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri
+discharge_capacity_Ah__drop,% puan,tam deşarj kapasitesi,history,yüksek,T1'de yasak,başlangıçtan bu yana SOH düşüşü,tahmin döngüsü k'nin sonunda; yalnız ≤ k döngüleri

@@ -60,7 +60,7 @@ jobs:
         run: |
           cat reports/real/status.md >> "$GITHUB_STEP_SUMMARY" || true
           for f in reports/benchmark/summary.md reports/eda/coverage/confounding.md; do
-            [ -f "$f" ] && { echo; echo "## $f"; cat "$f"; } >> "$GITHUB_STEP_SUMMARY"
+            if [ -f "$f" ]; then { echo; echo "## $f"; cat "$f"; } >> "$GITHUB_STEP_SUMMARY"; fi
           done
       - name: Sonuçları results dalına yaz
         if: always()

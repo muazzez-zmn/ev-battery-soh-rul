@@ -1,1 +1,3 @@
-Ortak ve veri setine özgü öznitelik çıkarımı #11 kapsamında bu pakete eklenecektir.
+# src/features
+
+Ortak ve genişletilmiş öznitelikler: `build.py`. Kurallar, kümeler ve katalog `docs/features.md` dosyasında.
