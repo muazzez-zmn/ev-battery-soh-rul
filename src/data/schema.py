@@ -397,6 +397,9 @@ def conform(df: pd.DataFrame, schema: TableSchema) -> pd.DataFrame:
             if c.dtype == "string":
                 out[c.name] = out[c.name].astype(object)
     out = out[schema.column_names]
+    for c in schema.columns:  # tümüyle boş sayısal sütunlar (ör. boş tabloların birleşimi) object kalmasın
+        if c.dtype in ("float", "int") and out[c.name].dtype == object and out[c.name].isna().all():
+            out[c.name] = out[c.name].astype("float64" if c.dtype == "float" else "int64")
     if schema.order_by:
         out = out.sort_values(list(schema.order_by), kind="stable").reset_index(drop=True)
     return out
