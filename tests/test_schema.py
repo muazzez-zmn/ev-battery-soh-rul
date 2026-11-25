@@ -214,3 +214,13 @@ def test_sentinel_check_skips_time_and_counter_columns():
     assert not [e for e in rep.errors if "sentinel" in e]
     df.loc[0, "voltage_V"] = 9999.0
     assert [e for e in validate_table(df, TIMESERIES).errors if "sentinel" in e]
+
+
+def test_conform_types_fully_empty_numeric_columns():
+    """Gerçek CALCE'de tüm hücrelerin direnç tablosu boşken value_Ohm 'object' kalıyor ve doğrulama düşüyordu."""
+    from src.data.schema import RESISTANCE, conform, validate_table
+
+    empty = pd.DataFrame(columns=[c.name for c in RESISTANCE.columns])
+    df = conform(pd.concat([empty, empty], ignore_index=True), RESISTANCE)
+    assert df["value_Ohm"].dtype == "float64"
+    assert not validate_table(df, RESISTANCE).errors

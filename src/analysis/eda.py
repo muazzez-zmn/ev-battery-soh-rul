@@ -721,7 +721,12 @@ def load_available(data_root: str | Path | None, datasets: list[str], include_ti
     classes = {"nasa": NasaAdapter, "calce": CalceAdapter, "severson": SeversonAdapter}
     bundles, excl, notes = [], [], []
     for ds in datasets:
-        ad = classes[ds](data_root)
+        if ds == "nasa":  # analiz tüm 34 hücreyi kullanır; README dışı protokoller veriden çıkarılır ve not edilir
+            from src.splits import cells_from_manifest
+
+            ad = classes[ds](data_root, cells=cells_from_manifest()["nasa"], allow_unverified=True, allow_partial=True)
+        else:
+            ad = classes[ds](data_root)
         try:
             bundles.append(ad.load(include_timeseries=include_timeseries))
         except (FileNotFoundError, OSError) as e:

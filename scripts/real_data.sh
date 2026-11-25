@@ -41,6 +41,10 @@ if has report; then
   for ds in $DATASETS; do
     extra=()
     [[ "$ds" == "severson" ]] && extra=(--no-verify)  # Severson dosyalarının SHA-256 değeri manifestte henüz yok
+    if [[ "$ds" == "nasa" ]]; then  # tüm 34 hücre; README dışı protokoller veriden çıkarılır
+      read -r -a nasa_cells <<<"$(python -c "from src.splits import cells_from_manifest as c; print(' '.join(c()['nasa']))")"
+      extra=(--allow-unverified --cells "${nasa_cells[@]}" --compare B0005 B0006)
+    fi
     run "report_$ds" python -m src.data.adapters."$ds" report --data-root "$ROOT" --out "reports/data/$ds" "${extra[@]}"
   done
 fi
