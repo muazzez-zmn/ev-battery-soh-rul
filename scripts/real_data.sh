@@ -6,7 +6,7 @@
 set -uo pipefail
 
 DATASETS="${1:-nasa calce}"
-STAGES="${2:-report eda features benchmark errors package summary}"
+STAGES="${2:-report eda features benchmark errors adaptation package summary}"
 ROOT="${3:-data/raw}"
 OUT=reports/real
 mkdir -p "$OUT"
@@ -49,6 +49,7 @@ has features && run features python -m src.features.build --datasets $DATASETS -
 # BENCH_ARGS: isteğe bağlı ek benchmark argümanları (ör. --sequence-families cross_domain_zero_shot)
 has benchmark && run benchmark python -m src.benchmark run --features reports/real/features --out reports/benchmark --save-models ${BENCH_ARGS:-}
 has errors && run errors python -m src.analysis.errors --benchmark reports/benchmark --features reports/real/features --out reports/errors
+has adaptation && run adaptation python -m src.adaptation --features reports/real/features --out reports/adaptation
 has package && run package python -m src.serve.package --features reports/real/features --out reports/package
 has summary && run summary python -m src.results --features reports/real/features --benchmark reports/benchmark --errors reports/errors --out reports/results.md
 

@@ -10,8 +10,8 @@ on:
         default: "nasa calce"
         required: true
       stages:
-        description: "Aşamalar: report eda features benchmark errors package summary"
-        default: "report eda features benchmark errors package summary"
+        description: "Aşamalar: report eda features benchmark errors adaptation package summary"
+        default: "report eda features benchmark errors adaptation package summary"
         required: true
       bench_args:
         description: "Ek benchmark argümanları (ör. --sequence-families cross_domain_zero_shot)"
