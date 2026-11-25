@@ -1,77 +1,101 @@
-# Elektrikli Araç Bataryalarında SOH ve RUL Tahmini
+# Elektrikli Araç Bataryalarında SOH ve RUL Tahmini: Veri Setleri Arası Genelleme
 
-Makine öğrenmesi ve derin öğrenme modellerinin farklı veri setlerinde genelleme başarısını inceleyen bilgisayar mühendisliği tasarım çalışması.
+Bilgisayar mühendisliği tasarım çalışması. Laboratuvar yaşlandırma verileriyle eğitilen modellerin, **başka bir laboratuvarın, kimyanın ve protokolün** hücrelerinde ne kadar iyi çalıştığını ölçer:
 
-> Durum: Araştırma ve geliştirme planı hazırdır. Henüz model eğitimi veya deney sonucu bulunmamaktadır.
+- **SOH:** sağlık durumu, nominal kapasiteye göre %.
+- **RUL:** %80 SOH eşiğine kalan döngü sayısı.
 
-## Amaç
+| | |
+|---|---|
+| **Veri** | NASA PCoE (34 hücre), CALCE CS2 (15 hücre), MIT-Stanford/Severson (124 hücre) |
+| **Modeller** | Referanslar (ortalama, ortalama ömür − yaş, eğim ekstrapolasyonu, ridge), Random Forest, XGBoost, LSTM, kompakt Transformer |
+| **Protokol** | Hücre bazlı ayrım; kaynakta seçim, test hücreleri tek sefer ve kilitli (`DataAccessGuard`); hedefte hiçbir şey fit edilmez |
+| **Sonuçlar** | [`reports/results.md`](https://github.com/muazzez-zmn/ev-battery-soh-rul/blob/results-full/reports/results.md) (`results-full` dalı; deney çıktılarından otomatik üretilir) |
 
-Random Forest, XGBoost, LSTM ve Transformer modellerini NASA PCoE, CALCE CS2 ve MIT-Stanford/Severson verilerinde karşılaştırmak; hücre bazlı doğrulama ve veri setleri arası transfer deneyleriyle SOH/RUL başarısını ölçmek.
+## Proje yapısı
 
-## İş planı
+```
+src/
+  data/            # edinme (acquire), ortak şema (schema), adaptörler: nasa, calce, severson
+  targets.py       # SOH / EOL / RUL tanımları, sansür politikası, sızıntı denetimleri (#8)
+  splits.py        # hücre bazlı split'ler ve test kilidi (#9)
+  analysis/        # keşifsel analiz (eda, #10) ve hata analizi (errors, #18)
+  features/        # yalnız geçmişe bakan öznitelikler ve katalog (#11)
+  models/          # referanslar, RF, XGBoost (registry); LSTM ve Transformer (sequence) (#12–#15)
+  evaluation/      # makro/mikro metrikler, kapsama (#12)
+  benchmark.py     # veri seti içi ve veri setleri arası benchmark (#16)
+  serve/           # model paketi ve girdi sözleşmesi (#19)
+  results.py       # rapor tabloları (#21)
+app/api.py         # FastAPI tahmin servisi (#19)
+web/               # Next.js web uygulaması (#20)
+configs/           # senaryolar, hedefler, EDA kararları, hücre grupları
+splits/v1/         # dondurulmuş split dosyaları
+docs/              # yöntem belgeleri (aşağıda)
+tests/             # ~200 test (CI'da her PR'da)
+```
 
-Her issue amaç, yapılacaklar, kabul kriterleri, bağımlılıklar ve kaynaklar içerir.
-Başlıklardaki **P0** temel/öncelikli işi, **P1** sonraki aşamayı, **P2** isteğe bağlı genişletmeyi belirtir. P1 işleri de hedeflenen tam teslimin parçasıdır.
+## Yeniden üretim
 
-| Aşama | İşler | Beklenen çıktı |
-|---|---|---|
-| Araştırma ve altyapı | #1–#3 | Kapsam, literatür matrisi, ortam ve kaynak manifesti |
-| Veri hazırlama | #4–#7 | Ortak şema ve üç veri adaptörü |
-| Deney tasarımı | #8–#12 | Hedef tanımları, sızıntısız split, öznitelikler ve baseline |
-| Modelleme | #13–#15 | RF, XGBoost, LSTM ve Transformer |
-| Genelleme ve analiz | #16–#18 | Transfer matrisi, ablasyon ve hata analizi |
-| Demo ve rapor | #19–#21 | FastAPI, Streamlit ve bilimsel rapor |
+### Gerçek veriyle, bilgisayara veri indirmeden (önerilen)
 
-### Ayrıntılı görevler
+GitHub'da **Actions → real-data → Run workflow** seçilir:
 
-- [ ] [#1 [P0][Araştırma] Araştırma soruları, kapsam ve literatür karşılaştırma matrisi](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/1)
-- [ ] [#2 [P0][Altyapı] Tekrarlanabilir Python proje yapısı ve deney kayıt altyapısı](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/2)
-- [ ] [#3 [P0][Veri] Veri edinme, kaynak doğrulama ve kullanım koşulları envanteri](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/3)
-- [ ] [#4 [P0][Veri] Ortak batarya veri şeması ve birim sözleşmesi](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/4)
-- [ ] [#5 [P0][Veri] NASA Battery Aging veri adaptörü ve kalite kontrolleri](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/5)
-- [ ] [#6 [P0][Veri] CALCE CS2 veri adaptörü ve protokol gruplaması](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/6)
-- [ ] [#7 [P0][Veri] MIT-Stanford/Severson adaptörü, batch ve hücre kimliği doğrulaması](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/7)
-- [ ] [#8 [P0][Yöntem] SOH, EOL ve RUL hedefleri ile sansürleme politikasını tanımla](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/8)
-- [ ] [#9 [P0][Yöntem] Hücre bazlı ayrım ve sızıntısız deney protokolü](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/9)
-- [ ] [#10 [P1][Analiz] Keşifsel analiz ve veri setleri arasındaki dağılım farkları](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/10)
-- [ ] [#11 [P0][Öznitelik] Ortak ve veri setine özgü öznitelik çıkarımı](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/11)
-- [ ] [#12 [P0][Model] Basit referans modelleri ve ortak değerlendirme fonksiyonları](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/12)
-- [ ] [#13 [P0][Model] Random Forest ve XGBoost SOH/RUL modelleri](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/13)
-- [ ] [#14 [P0][Derin öğrenme] LSTM için geçmiş döngü pencereleri ve eğitim akışı](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/14)
-- [ ] [#15 [P1][Derin öğrenme] Kompakt Transformer modeli ve LSTM ile adil karşılaştırma](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/15)
-- [ ] [#16 [P0][Deney] Veri setleri arası sıfır uyarlamalı genelleme benchmark'ı](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/16)
-- [ ] [#17 [P2][Genişletme] Az hedef verisiyle uyarlama ve ablasyon deneyleri](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/17)
-- [ ] [#18 [P1][Analiz] Hata analizi, güven aralıkları ve model açıklanabilirliği](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/18)
-- [ ] [#19 [P1][Uygulama] Model paketi ve FastAPI tahmin servisi](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/19)
-- [ ] [#20 [P1][Uygulama] Streamlit web demosu ve kullanıcı senaryoları](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/20)
-- [ ] [#21 [P0][Rapor] Bilimsel rapor, SKA değerlendirmesi ve teslim paketi](https://github.com/muazzez-zmn/ev-battery-soh-rul/issues/21)
+1. **Veri:** NASA, CALCE ve isteğe bağlı olarak Severson GitHub'ın çalıştırıcısına indirilir ve SHA-256 ile doğrulanır.
+2. **Akış:** Adaptör raporları → EDA → öznitelikler → benchmark → hata analizi → model paketi → sonuç tabloları.
+3. **Sonuçlar:** Küçük çıktılar (Markdown, CSV, PNG) seçilen dala yazılır (`results` veya `results-full`).
 
-## Bilimsel tasarım ilkeleri
+### Yerelde
 
-- Aynı fiziksel hücrenin pencereleri eğitim ve test arasında bölünmez.
-- Ön işleme yalnız eğitim verisine fit edilir; hedef test model seçimine katılmaz.
-- SOH için kullanılan kapasite etiketi doğrudan model girdisine verilmez.
-- Ortak EOL eşiği, Q_ref tanımı ve sansürlü hücre politikası deney öncesi sabitlenir.
-- Sıfır uyarlama ile hedef verisi kullanan uyarlama ayrı raporlanır.
-- Kimya, protokol ve laboratuvar farkları birlikte değiştiğinden saf kimya etkisi iddia edilmez.
-- Laboratuvar hücrelerinden elde edilen sonuçlar gerçek EV paketlerinde doğrulanmış güvenlik veya ikinci ömür onayı değildir.
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pip install torch --index-url https://download.pytorch.org/whl/cpu   # LSTM/Transformer için
+pip install -r requirements-api.txt                                  # servis için
 
-## Sürdürülebilir Kalkınma Amaçları
+python -m src.data.acquire download --dataset nasa calce severson   # ~10 GB (Severson 8,3 GB)
+python -m src.data.acquire extract  --dataset nasa calce
+bash scripts/real_data.sh "nasa calce severson" "report eda features benchmark errors package summary" data/raw
+```
 
-**Ana amaç: SKA 7 — Erişilebilir ve Temiz Enerji.** İlişkili amaçlar: SKA 9, 11, 12 ve 13.
-Batarya verimliliği, kestirimci bakım ve atık azaltımına olası katkılar tartışılacak; doğrudan ölçülmeyen karbon/atık kazanımları elde edilmiş sonuç gibi sunulmayacaktır.
+Veri olmadan hızlı deneme:
 
-## Kaynaklar
+```bash
+pytest -q
+python -m src.analysis.eda smoke --out reports/tmp/eda
+```
 
-- [NASA PCoE veri deposu](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/)
-- [CALCE veri açıklamaları ve atıf koşulları](https://web.calce.umd.edu/batteries/data/)
-- [Severson ve ark. (2019)](https://doi.org/10.1038/s41560-019-0356-8)
-- [Yazarların veri işleme kodu](https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation)
-- [scikit-learn: veri sızıntısı](https://scikit-learn.org/stable/common_pitfalls.html)
-- [GroupKFold](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupKFold.html)
-- [XGBoost parametreleri](https://xgboost.readthedocs.io/en/stable/parameter.html)
-- [PyTorch LSTM](https://docs.pytorch.org/docs/stable/generated/torch.nn.LSTM.html)
-- [PyTorch TransformerEncoder](https://docs.pytorch.org/docs/stable/generated/torch.nn.TransformerEncoder.html)
-- [Birleşmiş Milletler SKA](https://sdgs.un.org/goals)
+### Tahmin servisi
 
-Veri ve kod kullanım koşulları ayrı değerlendirilir. Ham veri bu depoya eklenmez. CALCE atıf koşulları ve Severson modelleme kodunun lisans notu #3 kapsamında belgelenir.
+```bash
+python -m src.serve.package --features reports/real/features --out models/package
+MODEL_DIR=models/package uvicorn app.api:app --port 8000
+```
+
+Girdi sözleşmesi ve örnekler için [`docs/api.md`](docs/api.md).
+
+## Yöntem belgeleri
+
+| Konu | Belge |
+|---|---|
+| Araştırma soruları ve kapsam | [`docs/research_scope.md`](docs/research_scope.md) |
+| Veri kaynakları, lisans ve atıf | [`docs/data_sources.md`](docs/data_sources.md) |
+| Ortak şema ve birimler | [`docs/data_dictionary.md`](docs/data_dictionary.md) |
+| Adaptörler | [`docs/adapters/`](docs/adapters) |
+| Hedef tanımları ve sansür | [`docs/target_protocol.md`](docs/target_protocol.md) |
+| Deney protokolü ve split'ler | [`docs/experiment_protocol.md`](docs/experiment_protocol.md) |
+| Keşifsel analiz ve karışık etkenler | [`docs/eda.md`](docs/eda.md) |
+| Öznitelikler ve katalog | [`docs/features.md`](docs/features.md) |
+| Benchmark, modeller, metrikler, hata analizi | [`docs/benchmark.md`](docs/benchmark.md) |
+| Tahmin servisi | [`docs/api.md`](docs/api.md) |
+
+## Bilinen sınırlar
+
+- **Karışık etkenler:** Kimya, hücre biçimi, sıcaklık ve şarj/deşarj rejimi veri setiyle birlikte değişir. Bu yüzden veri setleri arası hata farkı tek bir etkene (ör. "kimya etkisi") atfedilemez ([`docs/eda.md`](docs/eda.md)).
+- **Küçük örneklem:** NASA ve CALCE'de hücre sayısı az, birçok hücre sansürlü (EOL'e ulaşmadan bitmiş). Hücre bazlı güven aralıkları bu yüzden geniştir.
+- **Laboratuvar hücresi ≠ araç paketi:** Sonuçlar tek hücre laboratuvar testlerinden gelir. Araç paketine doğrudan genellenemez.
+- **Belirsizlik:** Model tahmin aralığı üretmez. Servis ve arayüz uydurma güven yüzdesi göstermez.
+- **İkinci ömür ve güvenlik:** İkinci ömür veya güvenlik kararları bu modellere dayandırılamaz; ek testler gerekir.
+
+## Lisans ve atıf
+
+Veri setleri kendi lisans ve atıf koşullarıyla kullanılır ([`docs/data_sources.md`](docs/data_sources.md)). Ham veri depoya eklenmez.
