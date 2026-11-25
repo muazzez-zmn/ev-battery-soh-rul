@@ -1,0 +1,21 @@
+# Deney senaryoları (#9). Ayrıntı: docs/experiment_protocol.md
+# Split dosyaları: python -m src.splits make   → splits/v1/
+seed: 2024
+n_splits: 5          # veri seti içi, hücre sayısı > 12 ise hücre gruplu K-fold
+val_fraction: 0.2    # eğitim havuzundan model seçimi için ayrılan hücre oranı
+
+in_domain: [nasa, calce, severson]
+
+cross_domain:
+  # --- Ana dış test ailesi: MIT (Severson) hedef; model ve hiperparametreler kaynakta dondurulur
+  - {sources: [nasa],          target: severson}
+  - {sources: [calce],         target: severson}
+  - {sources: [nasa, calce],   target: severson}
+  # --- NASA ↔ CALCE
+  - {sources: [nasa],          target: calce}
+  - {sources: [calce],         target: nasa}
+  # --- MIT kaynak olarak (ayrı protokol ailesi olarak raporlanır)
+  - {sources: [severson],        target: nasa}
+  - {sources: [severson],        target: calce}
+  - {sources: [nasa, severson],  target: calce}
+  - {sources: [calce, severson], target: nasa}

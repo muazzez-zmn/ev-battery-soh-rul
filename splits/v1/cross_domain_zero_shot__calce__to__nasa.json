@@ -1,0 +1,77 @@
+{
+  "name": "cross_domain_zero_shot__calce__to__nasa",
+  "family": "cross_domain_zero_shot",
+  "sources": [
+    "calce"
+  ],
+  "target": "nasa",
+  "strategy": "source_holdout_validation",
+  "seed": 2024,
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "calce/CS2_21",
+        "calce/CS2_25",
+        "calce/CS2_33",
+        "calce/CS2_34",
+        "calce/CS2_35",
+        "calce/CS2_36",
+        "calce/CS2_37",
+        "calce/CS2_5",
+        "calce/CS2_6",
+        "calce/CS2_7",
+        "calce/CS2_8",
+        "calce/CS2_9"
+      ],
+      "validation": [
+        "calce/CS2_24",
+        "calce/CS2_3",
+        "calce/CS2_38"
+      ],
+      "test": [
+        "nasa/B0005",
+        "nasa/B0006",
+        "nasa/B0007",
+        "nasa/B0018",
+        "nasa/B0025",
+        "nasa/B0026",
+        "nasa/B0027",
+        "nasa/B0028",
+        "nasa/B0029",
+        "nasa/B0030",
+        "nasa/B0031",
+        "nasa/B0032",
+        "nasa/B0033",
+        "nasa/B0034",
+        "nasa/B0036",
+        "nasa/B0038",
+        "nasa/B0039",
+        "nasa/B0040",
+        "nasa/B0041",
+        "nasa/B0042",
+        "nasa/B0043",
+        "nasa/B0044",
+        "nasa/B0045",
+        "nasa/B0046",
+        "nasa/B0047",
+        "nasa/B0048",
+        "nasa/B0049",
+        "nasa/B0050",
+        "nasa/B0051",
+        "nasa/B0052",
+        "nasa/B0053",
+        "nasa/B0054",
+        "nasa/B0055",
+        "nasa/B0056"
+      ]
+    }
+  ],
+  "version": "v1",
+  "access_rules": {
+    "train": "Yalnız kaynak veri setlerinin hücreleri.",
+    "validation": "Kaynak veri setlerinden ayrılmış hücreler; hedef veri setinden hiçbir bilgi yok.",
+    "test": "Hedef veri setinin tüm hücreleri. Hedefin girdileri de ölçekleyici/imputer fit'ine girmez (transdüktif uyarlama yok). Yalnız dondurulmuş model ile değerlendirilir."
+  },
+  "split_id": "e01554c6fa43d54d"
+}

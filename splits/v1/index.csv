@@ -1,0 +1,13 @@
+name,family,sources,target,strategy,n_folds,split_id,status
+in_domain__nasa,in_domain,nasa,nasa,stratified_group_kfold_5,5,16a749c38cc900b9,ready
+in_domain__calce,in_domain,calce,calce,stratified_group_kfold_5,5,83d915a132fe3955,ready
+cross_domain_zero_shot__nasa__to__calce,cross_domain_zero_shot,nasa,calce,source_holdout_validation,1,7f6ef17673d5b07f,ready
+cross_domain_zero_shot__calce__to__nasa,cross_domain_zero_shot,calce,nasa,source_holdout_validation,1,e01554c6fa43d54d,ready
+in_domain__severson,in_domain,,,,0,,pending: severson
+cross_domain_zero_shot__nasa__to__severson,cross_domain_zero_shot,,,,0,,pending: severson
+cross_domain_zero_shot__calce__to__severson,cross_domain_zero_shot,,,,0,,pending: severson
+cross_domain_zero_shot__calce+nasa__to__severson,cross_domain_zero_shot,,,,0,,pending: severson
+cross_domain_mit_source__severson__to__nasa,cross_domain_mit_source,,,,0,,pending: severson
+cross_domain_mit_source__severson__to__calce,cross_domain_mit_source,,,,0,,pending: severson
+cross_domain_mit_source__nasa+severson__to__calce,cross_domain_mit_source,,,,0,,pending: severson
+cross_domain_mit_source__calce+severson__to__nasa,cross_domain_mit_source,,,,0,,pending: severson
