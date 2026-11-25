@@ -46,7 +46,8 @@ if has report; then
 fi
 has eda && run eda python -m src.analysis.eda run --datasets $DATASETS --data-root "$ROOT"
 has features && run features python -m src.features.build --datasets $DATASETS --data-root "$ROOT" --out reports/real/features
-has benchmark && run benchmark python -m src.benchmark run --features reports/real/features --out reports/benchmark --save-models
+# BENCH_ARGS: isteğe bağlı ek benchmark argümanları (ör. --sequence-families cross_domain_zero_shot)
+has benchmark && run benchmark python -m src.benchmark run --features reports/real/features --out reports/benchmark --save-models ${BENCH_ARGS:-}
 has errors && run errors python -m src.analysis.errors --benchmark reports/benchmark --features reports/real/features --out reports/errors
 has package && run package python -m src.serve.package --features reports/real/features --out reports/package
 

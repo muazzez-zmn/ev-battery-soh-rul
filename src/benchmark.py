@@ -185,7 +185,7 @@ def run_one(df: pd.DataFrame, manifest: SplitManifest, fold: int, task: str, mod
 
 def run_benchmark(store: Store, out: str | Path, families: tuple[str, ...] = DEFAULT_FAMILIES, seed: int = 2024,
                   quick: bool = False, tasks: tuple[str, ...] = ("soh", "rul"), models: set[str] | None = None,
-                  save_models: bool = False) -> pd.DataFrame:
+                  save_models: bool = False, sequence_families: tuple[str, ...] | None = None) -> pd.DataFrame:
     out = Path(out)
     (out / "predictions").mkdir(parents=True, exist_ok=True)
     manifests, split_source = scenario_manifests(store, families)
@@ -196,6 +196,11 @@ def run_benchmark(store: Store, out: str | Path, families: tuple[str, ...] = DEF
             for fold in [f.fold for f in m.folds]:
                 for model, fset in EXPERIMENTS[task]:
                     if models and model not in models:
+                        continue
+                    if SPECS[model].kind == "sequence" and sequence_families and m.family not in sequence_families:
+                        rows.append(dict(scenario=m.name, family=m.family, fold=fold, task=task, model=model, feature_set=fset,
+                                         status="atlandı: hesaplama bütçesi (--sequence-families)",
+                                         split_source=split_source[m.name]))
                         continue
                     # sıralı modeller: çapraz senaryolarda 3 tohum; veri seti içinde 5 katlama zaten varyans verir
                     n_seeds = SPECS[model].n_seeds if m.family != "in_domain" else 1
@@ -364,9 +369,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--seed", type=int, default=2024)
     p.add_argument("--quick", action="store_true", help="her modelde en çok 2 yapılandırma (hızlı deneme)")
     p.add_argument("--save-models", action="store_true")
+    p.add_argument("--sequence-families", nargs="*", default=None,
+                   help="LSTM/Transformer yalnız bu ailelerde çalışır (hesaplama bütçesi; diğerleri 'atlandı' olarak kaydedilir)")
     a = p.parse_args(argv)
     m = run_benchmark(Store.load(a.features), a.out, tuple(a.families), a.seed, a.quick, tuple(a.tasks),
-                      set(a.models) if a.models else None, a.save_models)
+                      set(a.models) if a.models else None, a.save_models,
+                      tuple(a.sequence_families) if a.sequence_families else None)
     print(f"{int((m.status == 'ok').sum())}/{len(m)} çalıştırma tamam → {a.out}")
     return 0
 

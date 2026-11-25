@@ -13,12 +13,20 @@ on:
         description: "Aşamalar: report eda features benchmark errors package"
         default: "report eda features benchmark errors package"
         required: true
+      bench_args:
+        description: "Ek benchmark argümanları (ör. --sequence-families cross_domain_zero_shot)"
+        default: ""
+        required: false
+      results_branch:
+        description: "Sonuçların yazılacağı dal (paralel çalıştırmalar için farklı ad verin)"
+        default: "results"
+        required: true
 
 permissions:
   contents: write
 
 concurrency:
-  group: real-data
+  group: real-data-${{ inputs.results_branch }}
   cancel-in-progress: false
 
 jobs:
@@ -29,6 +37,8 @@ jobs:
       DATA_ROOT: /mnt/battery-data
       DATASETS: ${{ inputs.datasets }}
       STAGES: ${{ inputs.stages }}
+      BENCH_ARGS: ${{ inputs.bench_args }}
+      RESULTS_BRANCH: ${{ inputs.results_branch }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -74,8 +84,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B results
+          git checkout -B "$RESULTS_BRANCH"
           find reports -type f -size +5M -print -delete
           git add -f reports
           git commit -q -m "results: $DATASETS / $STAGES (${GITHUB_SHA::7})" || echo "değişiklik yok"
-          git push -f origin results
+          git push -f origin "$RESULTS_BRANCH"
