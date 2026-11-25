@@ -108,7 +108,7 @@ class SequenceRegressor:
 
     def __init__(self, kind: str = "lstm", feature_cols: list[str] | None = None, window: int = 20, hidden: int = 32,
                  layers: int = 1, dropout: float = 0.1, heads: int = 2, lr: float = 1e-3, batch_size: int = 256,
-                 max_epochs: int = 40, patience: int = 6, max_rows_per_cell: int = 200, seed: int = 0):
+                 max_epochs: int = 30, patience: int = 5, max_rows_per_cell: int = 200, seed: int = 0):
         self.kind, self.feature_cols, self.window, self.hidden, self.layers = kind, feature_cols, window, hidden, layers
         self.dropout, self.heads, self.lr, self.batch_size = dropout, heads, lr, batch_size
         self.max_epochs, self.patience, self.max_rows_per_cell, self.seed = max_epochs, patience, max_rows_per_cell, seed

@@ -33,8 +33,8 @@ Erişim günlüğü her satırda tam olarak `train, validation, freeze, train_fi
 | `ridge` | referans | SOH, RUL | alpha ∈ {0,1; 1; 10} |
 | `random_forest` | öğrenilen | SOH, RUL | 300 ağaç; max_depth ∈ {∞, 12} × min_samples_leaf ∈ {5, 20} × max_features ∈ {1, 0,5} (8) |
 | `xgboost` | öğrenilen | SOH, RUL | 400 ağaç; max_depth ∈ {3, 6} × learning_rate ∈ {0,05; 0,1} × reg_lambda ∈ {1, 10} (8); subsample = colsample = 0,8 |
-| `lstm` | sıralı | SOH, RUL | 1 katman, 32 gizli birim; pencere ∈ {10, 30} (kaynak doğrulamada seçilir); 3 tohum |
-| `transformer` | sıralı | SOH, RUL | 2 katman, 2 başlık, d = 32, öğrenilen konum gömmesi; pencere ∈ {10, 30}; 3 tohum |
+| `lstm` | sıralı | SOH, RUL | 1 katman, 32 gizli birim; pencere ∈ {10, 30} (kaynak doğrulamada seçilir); veri setleri arası 3 tohum |
+| `transformer` | sıralı | SOH, RUL | 2 katman, 2 başlık, d = 32, öğrenilen konum gömmesi; pencere ∈ {10, 30}; veri setleri arası 3 tohum |
 | `soh_persistence_ref` | yalnız ölçek | SOH | Bir önceki döngünün ölçülen SOH'u. T1 kuralı dışında olduğu için ana karşılaştırmaya girmez. |
 
 Seçilen parametreler, arama bütçesi, tohum ve eğitim süresi `metrics.csv` dosyasında; ızgaralar ve paket sürümleri `run_info.json` dosyasındadır. `--save-models` ile modeller öznitelik sırası ve meta veriyle birlikte `models/*.joblib` olarak kaydedilir. Yeniden yükleme testi aynı tahmini verir.
@@ -45,9 +45,9 @@ Kod: `src/models/sequence.py`.
 
 - **Girdi:** Tabular modellerle aynı öznitelik kümesi (SOH: `common`, RUL: `history`), ama tek satır yerine `k` ile biten son L döngünün dizisi. Böylece kıyas adil olur: aynı bilgi, farklı model.
 - **Kısa geçmiş:** Pencere soldan dolgulanır ve maskelenir. LSTM pack edilmiş diziyle çalışır; Transformer dolguyu `src_key_padding_mask` ile görmez. Yalnız son adım tahmin edildiği için ek bir causal maske gerekmez.
-- **Eğitim:** Erken durdurma ve checkpoint, eğitim hücrelerinin %15'iyle (hücre bazlı) yapılır. Gradient kırpma (1.0) ve NaN denetimi var. Kayıp smooth L1, iyileştirici Adam (lr 1e-3, weight decay 1e-5). En çok 40 epoch, sabır 6.
+- **Eğitim:** Erken durdurma ve checkpoint, eğitim hücrelerinin %15'iyle (hücre bazlı) yapılır. Gradient kırpma (1.0) ve NaN denetimi var. Kayıp smooth L1, iyileştirici Adam (lr 1e-3, weight decay 1e-5). En çok 30 epoch, sabır 5.
 - **Kayıt:** Parametre sayısı, en iyi epoch, çalışılan epoch, süre, cihaz (CPU), kısa geçmişli satır oranı ve eğitim eğrisi (`train_curve`) `metrics.csv` dosyasında.
-- **Tohumlar:** Her model 3 tohumla (2024–2026) çalışır; özet satırları tohumların ortalamasıdır.
+- **Tohumlar:** Veri setleri arası senaryolarda 3 tohum (2024–2026) kullanılır; özet satırları tohumların ortalamasıdır. Veri seti içinde 5 katlama zaten varyans verdiği için tek tohum kullanılır. Hiperparametre seçimi ilk tohumda yapılır, diğer tohumlar aynı dondurulmuş seçimi kullanır (`selection_reused`).
 - **Testler:**
   - Gelecek döngüler bozulduğunda geçmiş tahminler değişmiyor.
   - Dolgu bölgesinin içeriği tahmini değiştirmiyor.
