@@ -727,6 +727,9 @@ def load_available(data_root: str | Path | None, datasets: list[str], include_ti
         except (FileNotFoundError, OSError) as e:
             notes.append(f"{ds}: yüklenemedi ({e}); önce `python -m src.data.acquire download --dataset {ds}`")
             continue
+        except Exception as e:  # bir veri setindeki biçim hatası diğerlerinin analizini durdurmaz; gerekçe günlükte
+            notes.append(f"{ds}: okunamadı ({type(e).__name__}: {str(e)[:500]})")
+            continue
         excl.append(adapter_exclusions(ad))
     if not bundles:
         raise EdaError("hiçbir veri seti yüklenemedi:\n" + "\n".join(notes))
