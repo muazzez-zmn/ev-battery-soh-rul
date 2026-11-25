@@ -37,6 +37,11 @@ jobs:
           cache: pip
       - name: Bağımlılıkları kur
         run: pip install -r requirements.txt
+      - name: Disk alanı aç (Severson 8,3 GB)
+        if: ${{ contains(inputs.datasets, 'severson') }}
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h /
       - name: Veri klasörü
         run: |
           sudo mkdir -p "$DATA_ROOT" && sudo chown "$USER" "$DATA_ROOT"
