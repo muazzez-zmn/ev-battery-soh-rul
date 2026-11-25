@@ -1,0 +1,3 @@
+dataset_id,role,cells,eol_observed,censored,label_excluded,eol_median,eol_q1,eol_q3,eol_min,eol_max,valid_cycles_median,initial_soh_pct_median,protocols
+nasa,train,27,22,5,0,2.0,1.0,14.5,1.0,184.0,47.0,82.80353048087701,26
+nasa,validation,7,5,2,0,1.0,1.0,35.0,1.0,86.0,67.0,83.33375971262886,7

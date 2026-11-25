@@ -1,0 +1,3 @@
+/home/runner/work/ev-battery-soh-rul/ev-battery-soh-rul/src/data/adapters/nasa.py:662: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations.
+  fig.tight_layout()
+Rapor: reports/data/nasa/nasa_qc.md

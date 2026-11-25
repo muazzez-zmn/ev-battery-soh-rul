@@ -1,0 +1,1561 @@
+scenario,task,model,feature_set,by,bin,n_cells,mae,small_group
+cross_domain_mit_source__calce+severson__to__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",14,382.0390749601278,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",5,339.6643882433357,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",1,272.36363636363643,True
+cross_domain_mit_source__calce+severson__to__nasa,rul,random_forest,common,yaş (döngü),"[0, 50)",14,280.7001235078398,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,random_forest,common,yaş (döngü),"[50, 100)",5,232.95394987078922,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,random_forest,common,yaş (döngü),"[100, 200)",1,297.6849870344946,True
+cross_domain_mit_source__calce+severson__to__nasa,rul,random_forest,history,yaş (döngü),"[0, 50)",14,131.64639001262873,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,random_forest,history,yaş (döngü),"[50, 100)",5,99.6271165474328,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,random_forest,history,yaş (döngü),"[100, 200)",1,194.2434893617252,True
+cross_domain_mit_source__calce+severson__to__nasa,rul,ridge,history,yaş (döngü),"[0, 50)",14,208.28566785299338,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,ridge,history,yaş (döngü),"[50, 100)",5,189.76279594793624,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,ridge,history,yaş (döngü),"[100, 200)",1,172.22533687991321,True
+cross_domain_mit_source__calce+severson__to__nasa,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",14,60.820614616818865,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",5,42.12571438993853,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",1,39.75148910340483,True
+cross_domain_mit_source__calce+severson__to__nasa,rul,train_mean,common,yaş (döngü),"[0, 50)",14,175.4742158426369,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,train_mean,common,yaş (döngü),"[50, 100)",5,178.54272043745726,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,train_mean,common,yaş (döngü),"[100, 200)",1,185.6818181818182,True
+cross_domain_mit_source__calce+severson__to__nasa,rul,xgboost,common,yaş (döngü),"[0, 50)",14,352.9938335964912,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,xgboost,common,yaş (döngü),"[50, 100)",5,296.0994840601504,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,xgboost,common,yaş (döngü),"[100, 200)",1,316.3021816666667,True
+cross_domain_mit_source__calce+severson__to__nasa,rul,xgboost,history,yaş (döngü),"[0, 50)",14,159.70637580116957,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,xgboost,history,yaş (döngü),"[50, 100)",5,158.5757492105263,False
+cross_domain_mit_source__calce+severson__to__nasa,rul,xgboost,history,yaş (döngü),"[100, 200)",1,269.2827313095238,True
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,yaş (döngü),"[0, 50)",34,23.72018999755675,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,yaş (döngü),"[50, 100)",18,28.488850459810745,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,yaş (döngü),"[100, 200)",10,26.515648121290855,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,yaş (döngü),"[0, 50)",34,23.5459762782015,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,yaş (döngü),"[50, 100)",18,28.765989258940998,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,yaş (döngü),"[100, 200)",10,26.050894985435004,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,yaş (döngü),"[0, 50)",34,23.284997568603142,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,yaş (döngü),"[50, 100)",18,28.12868965741053,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,yaş (döngü),"[100, 200)",10,25.047723121381402,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",34,1.2290960567837708,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",18,0.8158353053681175,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",10,0.8564179232327698,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,yaş (döngü),"[0, 50)",34,19.117280113960078,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,yaş (döngü),"[50, 100)",18,24.887934350949255,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,yaş (döngü),"[100, 200)",10,22.48489901836235,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,yaş (döngü),"[0, 50)",34,23.97003900283553,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,yaş (döngü),"[50, 100)",18,28.266738028762273,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,yaş (döngü),"[100, 200)",10,26.456471095129643,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,yaş (döngü),"[0, 50)",34,22.484284986853396,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,yaş (döngü),"[50, 100)",18,24.293552332466497,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,yaş (döngü),"[100, 200)",10,19.504395262109004,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",12,236.88454410674578,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",9,206.57994512347224,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",8,201.71491228070184,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[200, 400)",8,199.08052631578954,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[400, 800)",8,91.2674074074074,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,common,yaş (döngü),"[0, 50)",12,334.98479862450273,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,common,yaş (döngü),"[50, 100)",9,390.4933590751199,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,common,yaş (döngü),"[100, 200)",8,318.8016101550141,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,common,yaş (döngü),"[200, 400)",8,147.81674390525012,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,common,yaş (döngü),"[400, 800)",8,51.7489420621425,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,history,yaş (döngü),"[0, 50)",12,314.8353132454126,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,history,yaş (döngü),"[50, 100)",9,336.35761549250543,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,history,yaş (döngü),"[100, 200)",8,185.99701579287088,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,history,yaş (döngü),"[200, 400)",8,113.9908137222655,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,random_forest,history,yaş (döngü),"[400, 800)",8,45.601820121818996,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,ridge,history,yaş (döngü),"[0, 50)",12,196.81335050848438,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,ridge,history,yaş (döngü),"[50, 100)",9,229.13738178626247,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,ridge,history,yaş (döngü),"[100, 200)",8,225.67745922529363,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,ridge,history,yaş (döngü),"[200, 400)",8,197.58521159487356,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,ridge,history,yaş (döngü),"[400, 800)",8,203.82120356366966,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",12,296.8879203339025,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",9,342.48411276383985,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",8,552.2907495116925,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[200, 400)",8,431.0573437400889,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[400, 800)",8,218.09894598484115,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,train_mean,common,yaş (döngü),"[0, 50)",12,296.49861008154187,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,train_mean,common,yaş (döngü),"[50, 100)",9,303.5008730356698,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,train_mean,common,yaş (döngü),"[100, 200)",8,235.73245614035096,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,train_mean,common,yaş (döngü),"[200, 400)",8,92.76129385964916,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,train_mean,common,yaş (döngü),"[400, 800)",8,97.91077322936971,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,common,yaş (döngü),"[0, 50)",12,334.07374673200707,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,common,yaş (döngü),"[50, 100)",9,407.2090111322275,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,common,yaş (döngü),"[100, 200)",8,379.24184145742504,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,common,yaş (döngü),"[200, 400)",8,215.85593505867502,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,common,yaş (döngü),"[400, 800)",8,52.29133574342963,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,history,yaş (döngü),"[0, 50)",12,326.24874223404925,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,history,yaş (döngü),"[50, 100)",9,357.0913115521327,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,history,yaş (döngü),"[100, 200)",8,237.22861917887502,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,history,yaş (döngü),"[200, 400)",8,141.16644771796874,False
+cross_domain_mit_source__nasa+severson__to__calce,rul,xgboost,history,yaş (döngü),"[400, 800)",8,49.52875637378518,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,yaş (döngü),"[0, 50)",13,12.205681059914685,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,yaş (döngü),"[50, 100)",13,20.51401052291613,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,yaş (döngü),"[100, 200)",9,23.595453562503796,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,yaş (döngü),"[200, 400)",8,18.39236691754229,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,yaş (döngü),"[400, 800)",8,12.831135290974766,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,yaş (döngü),"[800, 1600)",6,33.853658329324325,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,yaş (döngü),"[0, 50)",13,10.268654348057032,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,yaş (döngü),"[50, 100)",13,7.28646202649631,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,yaş (döngü),"[100, 200)",9,4.08109457015745,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,yaş (döngü),"[200, 400)",8,5.8160570297406045,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,yaş (döngü),"[400, 800)",8,19.757601287465217,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,yaş (döngü),"[800, 1600)",6,51.73728155746545,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,yaş (döngü),"[0, 50)",13,15.28368351914513,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,yaş (döngü),"[50, 100)",13,10.821296966633561,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,yaş (döngü),"[100, 200)",9,5.464678562733303,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,yaş (döngü),"[200, 400)",8,3.8785521001984113,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,yaş (döngü),"[400, 800)",8,19.59540441219953,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,yaş (döngü),"[800, 1600)",6,57.8953695993599,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",13,1.1888677767883549,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",13,2.587048108246767,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",9,2.9903553015701476,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[200, 400)",8,3.1072513627156155,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[400, 800)",8,3.3346687823181504,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[800, 1600)",6,4.13093812751457,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,yaş (döngü),"[0, 50)",13,10.787870854779637,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,yaş (döngü),"[50, 100)",13,11.765986867703068,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,yaş (döngü),"[100, 200)",9,7.287288938183385,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,yaş (döngü),"[200, 400)",8,4.797133305297064,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,yaş (döngü),"[400, 800)",8,14.746611829264321,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,yaş (döngü),"[800, 1600)",6,49.002914129096304,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,yaş (döngü),"[0, 50)",13,12.911292516671262,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,yaş (döngü),"[50, 100)",13,22.02270277557853,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,yaş (döngü),"[100, 200)",9,19.43888730735816,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,yaş (döngü),"[200, 400)",8,8.387193230253695,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,yaş (döngü),"[400, 800)",8,12.906091034424366,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,yaş (döngü),"[800, 1600)",6,42.87254192527311,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,yaş (döngü),"[0, 50)",13,10.962575139947251,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,yaş (döngü),"[50, 100)",13,11.32567831947418,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,yaş (döngü),"[100, 200)",9,7.224480424980353,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,yaş (döngü),"[200, 400)",8,9.862302480242858,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,yaş (döngü),"[400, 800)",8,15.086351948473832,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,yaş (döngü),"[800, 1600)",6,30.44707749773713,False
+cross_domain_mit_source__severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",12,196.50843432689157,False
+cross_domain_mit_source__severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",9,111.47602777471621,False
+cross_domain_mit_source__severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",8,95.54069767441862,False
+cross_domain_mit_source__severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[200, 400)",8,95.54069767441862,False
+cross_domain_mit_source__severson__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[400, 800)",8,75.16969853574506,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,common,yaş (döngü),"[0, 50)",12,187.19715330507057,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,common,yaş (döngü),"[50, 100)",9,136.70301519008277,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,common,yaş (döngü),"[100, 200)",8,102.39822728457526,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,common,yaş (döngü),"[200, 400)",8,81.48066213691285,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,common,yaş (döngü),"[400, 800)",8,84.80810189899796,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,history,yaş (döngü),"[0, 50)",12,283.00018008367596,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,history,yaş (döngü),"[50, 100)",9,288.47196814047794,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,history,yaş (döngü),"[100, 200)",8,154.7151202770667,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,history,yaş (döngü),"[200, 400)",8,96.4572316964548,False
+cross_domain_mit_source__severson__to__calce,rul,random_forest,history,yaş (döngü),"[400, 800)",8,69.26428701848326,False
+cross_domain_mit_source__severson__to__calce,rul,ridge,history,yaş (döngü),"[0, 50)",12,356.26061980237665,False
+cross_domain_mit_source__severson__to__calce,rul,ridge,history,yaş (döngü),"[50, 100)",9,336.48381416886366,False
+cross_domain_mit_source__severson__to__calce,rul,ridge,history,yaş (döngü),"[100, 200)",8,291.45932204220145,False
+cross_domain_mit_source__severson__to__calce,rul,ridge,history,yaş (döngü),"[200, 400)",8,242.94052898236296,False
+cross_domain_mit_source__severson__to__calce,rul,ridge,history,yaş (döngü),"[400, 800)",8,228.6271589392287,False
+cross_domain_mit_source__severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",12,296.8879203339025,False
+cross_domain_mit_source__severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",9,342.48411276383985,False
+cross_domain_mit_source__severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",8,552.2907495116925,False
+cross_domain_mit_source__severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[200, 400)",8,431.0573437400889,False
+cross_domain_mit_source__severson__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[400, 800)",8,218.09894598484115,False
+cross_domain_mit_source__severson__to__calce,rul,train_mean,common,yaş (döngü),"[0, 50)",12,276.31055519161487,False
+cross_domain_mit_source__severson__to__calce,rul,train_mean,common,yaş (döngü),"[50, 100)",9,255.9489143612918,False
+cross_domain_mit_source__severson__to__calce,rul,train_mean,common,yaş (döngü),"[100, 200)",8,182.64534883720933,False
+cross_domain_mit_source__severson__to__calce,rul,train_mean,common,yaş (döngü),"[200, 400)",8,65.55715116279069,False
+cross_domain_mit_source__severson__to__calce,rul,train_mean,common,yaş (döngü),"[400, 800)",8,145.99925925925928,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,common,yaş (döngü),"[0, 50)",12,196.2609461302817,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,common,yaş (döngü),"[50, 100)",9,179.31533634597156,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,common,yaş (döngü),"[100, 200)",8,151.15563937375,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,common,yaş (döngü),"[200, 400)",8,115.7102195075,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,common,yaş (döngü),"[400, 800)",8,88.8316218274074,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,history,yaş (döngü),"[0, 50)",12,269.34800865545776,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,history,yaş (döngü),"[50, 100)",9,248.2189060440758,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,history,yaş (döngü),"[100, 200)",8,111.13373778687499,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,history,yaş (döngü),"[200, 400)",8,84.51474343812501,False
+cross_domain_mit_source__severson__to__calce,rul,xgboost,history,yaş (döngü),"[400, 800)",8,80.4710778837037,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,yaş (döngü),"[0, 50)",13,5.288905325261745,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,yaş (döngü),"[50, 100)",13,8.27596439272775,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,yaş (döngü),"[100, 200)",9,4.89143510072052,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,yaş (döngü),"[200, 400)",8,7.076802371095424,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,yaş (döngü),"[400, 800)",8,20.51059578470292,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,yaş (döngü),"[800, 1600)",6,53.2555509282252,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,yaş (döngü),"[0, 50)",13,5.458150396630293,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,yaş (döngü),"[50, 100)",13,8.282320741213258,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,yaş (döngü),"[100, 200)",9,4.234506900862486,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,yaş (döngü),"[200, 400)",8,6.039424330291067,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,yaş (döngü),"[400, 800)",8,19.706901627435833,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,yaş (döngü),"[800, 1600)",6,51.14823104347788,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,yaş (döngü),"[0, 50)",13,5.349107137326007,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,yaş (döngü),"[50, 100)",13,8.521691520876196,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,yaş (döngü),"[100, 200)",9,4.990022660405361,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,yaş (döngü),"[200, 400)",8,6.916795089284451,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,yaş (döngü),"[400, 800)",8,22.009099275264905,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,yaş (döngü),"[800, 1600)",6,58.16461431051383,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",13,1.1888677767883549,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",13,2.587048108246767,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",9,2.9903553015701476,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[200, 400)",8,3.1072513627156155,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[400, 800)",8,3.3346687823181504,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[800, 1600)",6,4.13093812751457,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,yaş (döngü),"[0, 50)",13,7.3114645852371725,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,yaş (döngü),"[50, 100)",13,8.928347523658353,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,yaş (döngü),"[100, 200)",9,3.915806056867983,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,yaş (döngü),"[200, 400)",8,4.20442551881813,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,yaş (döngü),"[400, 800)",8,19.548689830674306,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,yaş (döngü),"[800, 1600)",6,54.00927671754502,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,yaş (döngü),"[0, 50)",13,5.371205253489237,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,yaş (döngü),"[50, 100)",13,8.362561806886303,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,yaş (döngü),"[100, 200)",9,5.097818308893116,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,yaş (döngü),"[200, 400)",8,7.31720651277817,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,yaş (döngü),"[400, 800)",8,20.797588887690893,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,yaş (döngü),"[800, 1600)",6,53.62387551966362,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,yaş (döngü),"[0, 50)",13,6.265498242673513,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,yaş (döngü),"[50, 100)",13,7.754421660137493,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,yaş (döngü),"[100, 200)",9,4.711129113388649,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,yaş (döngü),"[200, 400)",8,6.716691443586087,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,yaş (döngü),"[400, 800)",8,18.02188403751522,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,yaş (döngü),"[800, 1600)",6,47.69120220574776,False
+cross_domain_mit_source__severson__to__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",14,398.8847409220727,False
+cross_domain_mit_source__severson__to__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",5,356.51005420528065,False
+cross_domain_mit_source__severson__to__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",1,289.2093023255814,True
+cross_domain_mit_source__severson__to__nasa,rul,random_forest,common,yaş (döngü),"[0, 50)",14,322.8086510338716,False
+cross_domain_mit_source__severson__to__nasa,rul,random_forest,common,yaş (döngü),"[50, 100)",5,258.39206411738616,False
+cross_domain_mit_source__severson__to__nasa,rul,random_forest,common,yaş (döngü),"[100, 200)",1,295.63632173150324,True
+cross_domain_mit_source__severson__to__nasa,rul,random_forest,history,yaş (döngü),"[0, 50)",14,123.61891521795229,False
+cross_domain_mit_source__severson__to__nasa,rul,random_forest,history,yaş (döngü),"[50, 100)",5,68.14366511856086,False
+cross_domain_mit_source__severson__to__nasa,rul,random_forest,history,yaş (döngü),"[100, 200)",1,140.86370225859923,True
+cross_domain_mit_source__severson__to__nasa,rul,ridge,history,yaş (döngü),"[0, 50)",14,255.6681594863285,False
+cross_domain_mit_source__severson__to__nasa,rul,ridge,history,yaş (döngü),"[50, 100)",5,217.99463957691424,False
+cross_domain_mit_source__severson__to__nasa,rul,ridge,history,yaş (döngü),"[100, 200)",1,281.90546449922334,True
+cross_domain_mit_source__severson__to__nasa,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",14,60.820614616818865,False
+cross_domain_mit_source__severson__to__nasa,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",5,42.12571438993853,False
+cross_domain_mit_source__severson__to__nasa,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",1,39.75148910340483,True
+cross_domain_mit_source__severson__to__nasa,rul,train_mean,common,yaş (döngü),"[0, 50)",14,183.89704882360942,False
+cross_domain_mit_source__severson__to__nasa,rul,train_mean,common,yaş (döngü),"[50, 100)",5,186.9655534184298,False
+cross_domain_mit_source__severson__to__nasa,rul,train_mean,common,yaş (döngü),"[100, 200)",1,194.1046511627907,True
+cross_domain_mit_source__severson__to__nasa,rul,xgboost,common,yaş (döngü),"[0, 50)",14,321.8959271491228,False
+cross_domain_mit_source__severson__to__nasa,rul,xgboost,common,yaş (döngü),"[50, 100)",5,190.01315736541352,False
+cross_domain_mit_source__severson__to__nasa,rul,xgboost,common,yaş (döngü),"[100, 200)",1,277.15810785714285,True
+cross_domain_mit_source__severson__to__nasa,rul,xgboost,history,yaş (döngü),"[0, 50)",14,109.5914611601462,False
+cross_domain_mit_source__severson__to__nasa,rul,xgboost,history,yaş (döngü),"[50, 100)",5,56.30392638421052,False
+cross_domain_mit_source__severson__to__nasa,rul,xgboost,history,yaş (döngü),"[100, 200)",1,182.5106484047619,True
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,yaş (döngü),"[0, 50)",34,23.837947727630524,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,yaş (döngü),"[50, 100)",18,29.502149708428888,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,yaş (döngü),"[100, 200)",10,27.067595277124006,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,yaş (döngü),"[0, 50)",34,23.85625342392698,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,yaş (döngü),"[50, 100)",18,29.507069723920495,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,yaş (döngü),"[100, 200)",10,26.983054146981477,False
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,yaş (döngü),"[0, 50)",34,24.127750980655275,False
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,yaş (döngü),"[50, 100)",18,29.70922282101547,False
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,yaş (döngü),"[100, 200)",10,26.58023338076079,False
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",34,1.2290960567837708,False
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",18,0.8158353053681175,False
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",10,0.8564179232327698,False
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,yaş (döngü),"[0, 50)",34,20.134704029094294,False
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,yaş (döngü),"[50, 100)",18,25.995408803247418,False
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,yaş (döngü),"[100, 200)",10,23.592373470660508,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,yaş (döngü),"[0, 50)",34,23.86944328222744,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,yaş (döngü),"[50, 100)",18,29.69554763819248,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,yaş (döngü),"[100, 200)",10,27.118562449726266,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,yaş (döngü),"[0, 50)",34,20.274863555813457,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,yaş (döngü),"[50, 100)",18,26.219071080293823,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,yaş (döngü),"[100, 200)",10,23.52012431651801,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,lstm,history,yaş (döngü),"[0, 50)",43,159.7987981181775,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,lstm,history,yaş (döngü),"[50, 100)",43,118.04009288387597,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,lstm,history,yaş (döngü),"[100, 200)",43,86.49525205383868,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,lstm,history,yaş (döngü),"[200, 400)",42,62.58334914943716,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,lstm,history,yaş (döngü),"[400, 800)",40,37.65418995896727,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",43,271.0438282647584,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",43,271.0438282647585,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",43,273.66630450528754,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[200, 400)",42,185.8701134930643,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[400, 800)",40,56.702945301542776,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,common,yaş (döngü),"[0, 50)",43,327.0905596957966,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,common,yaş (döngü),"[50, 100)",43,340.2335733596673,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,common,yaş (döngü),"[100, 200)",43,279.8295296235182,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,common,yaş (döngü),"[200, 400)",42,70.71843362473764,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,common,yaş (döngü),"[400, 800)",40,79.16990760041998,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,history,yaş (döngü),"[0, 50)",43,169.0770227395226,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,history,yaş (döngü),"[50, 100)",43,59.50895244702901,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,history,yaş (döngü),"[100, 200)",43,63.19339043685187,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,history,yaş (döngü),"[200, 400)",42,62.837611672108906,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,random_forest,history,yaş (döngü),"[400, 800)",40,52.03287873827773,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,ridge,history,yaş (döngü),"[0, 50)",43,230.87436412706992,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,ridge,history,yaş (döngü),"[50, 100)",43,187.52678118785124,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,ridge,history,yaş (döngü),"[100, 200)",43,132.82887879768708,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,ridge,history,yaş (döngü),"[200, 400)",42,71.48106584928829,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,ridge,history,yaş (döngü),"[400, 800)",40,69.5548352006576,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",43,2314.3148337351763,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",43,3025.03903398721,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",43,2100.250720131798,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[200, 400)",42,642.8324493272145,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[400, 800)",40,68.46835475061852,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,train_mean,common,yaş (döngü),"[0, 50)",43,345.8126848234822,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,train_mean,common,yaş (döngü),"[50, 100)",43,297.64982110912337,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,train_mean,common,yaş (döngü),"[100, 200)",43,227.34153628857018,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,train_mean,common,yaş (döngü),"[200, 400)",42,90.77596328989769,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,train_mean,common,yaş (döngü),"[400, 800)",40,59.91896105297229,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,transformer,history,yaş (döngü),"[0, 50)",43,114.85837072520172,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,transformer,history,yaş (döngü),"[50, 100)",43,56.31601548527132,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,transformer,history,yaş (döngü),"[100, 200)",43,58.05068947630022,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,transformer,history,yaş (döngü),"[200, 400)",42,88.31769117809601,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,transformer,history,yaş (döngü),"[400, 800)",40,52.546725847989634,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,common,yaş (döngü),"[0, 50)",43,271.72074992510676,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,common,yaş (döngü),"[50, 100)",43,325.72293175882464,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,common,yaş (döngü),"[100, 200)",43,272.88194497676085,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,common,yaş (döngü),"[200, 400)",42,69.63379416174864,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,common,yaş (döngü),"[400, 800)",40,64.15200951136045,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,history,yaş (döngü),"[0, 50)",43,136.08976016421454,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,history,yaş (döngü),"[50, 100)",43,102.04505571813954,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,history,yaş (döngü),"[100, 200)",43,98.32141426483051,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,history,yaş (döngü),"[200, 400)",42,49.91805321396478,False
+cross_domain_zero_shot__calce+nasa__to__severson,rul,xgboost,history,yaş (döngü),"[400, 800)",40,39.568571660869566,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,yaş (döngü),"[0, 50)",124,33.60780220335347,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,yaş (döngü),"[50, 100)",124,35.947470640674474,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,yaş (döngü),"[100, 200)",124,30.974288721327728,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,yaş (döngü),"[200, 400)",123,23.365705933177164,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,yaş (döngü),"[400, 800)",121,15.087736863759439,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,yaş (döngü),"[800, 1600)",55,12.757461424536107,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,yaş (döngü),"[1600, 10000)",8,14.199759559894325,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,yaş (döngü),"[0, 50)",124,28.1291853565532,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,yaş (döngü),"[50, 100)",124,32.836455820628295,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,yaş (döngü),"[100, 200)",124,34.62294707795054,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,yaş (döngü),"[200, 400)",123,30.774464475744406,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,yaş (döngü),"[400, 800)",121,27.035234171371723,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,yaş (döngü),"[800, 1600)",55,24.213831447465836,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,yaş (döngü),"[1600, 10000)",8,15.144067332223466,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[0, 50)",124,22.639192094622455,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[50, 100)",124,23.02572031513959,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[100, 200)",124,21.767211276042808,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[200, 400)",123,18.439109197542237,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[400, 800)",121,14.981697248244298,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[800, 1600)",55,14.10130108563412,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[1600, 10000)",8,8.632038362809743,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,yaş (döngü),"[0, 50)",124,22.951977638548346,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,yaş (döngü),"[50, 100)",124,22.034317504131693,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,yaş (döngü),"[100, 200)",124,22.054113760793676,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,yaş (döngü),"[200, 400)",123,21.489534426648525,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,yaş (döngü),"[400, 800)",121,19.955365065685985,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,yaş (döngü),"[800, 1600)",55,21.577911882387333,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,yaş (döngü),"[1600, 10000)",8,23.67104235322377,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",124,0.02480209097018573,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",124,0.01624396847507349,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",124,0.018874941615655352,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[200, 400)",123,0.0335249923713428,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[400, 800)",121,0.050704697365158695,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[800, 1600)",55,0.04811566416622799,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[1600, 10000)",8,0.057168091409225526,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,yaş (döngü),"[0, 50)",124,24.10562733292609,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,yaş (döngü),"[50, 100)",124,23.971222857718118,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,yaş (döngü),"[100, 200)",124,23.459747251400806,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,yaş (döngü),"[200, 400)",123,22.023352931057197,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,yaş (döngü),"[400, 800)",121,18.521485591238715,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,yaş (döngü),"[800, 1600)",55,16.370968920183255,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,yaş (döngü),"[1600, 10000)",8,12.300749351214195,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,yaş (döngü),"[0, 50)",124,40.11117012507231,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,yaş (döngü),"[50, 100)",124,41.555694327233624,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,yaş (döngü),"[100, 200)",124,32.31226617766623,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,yaş (döngü),"[200, 400)",123,19.290282958671604,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,yaş (döngü),"[400, 800)",121,10.737730040241109,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,yaş (döngü),"[800, 1600)",55,8.039440332176925,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,yaş (döngü),"[1600, 10000)",8,5.529147271932182,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,yaş (döngü),"[0, 50)",124,27.804891956765807,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,yaş (döngü),"[50, 100)",124,33.31876393672286,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,yaş (döngü),"[100, 200)",124,35.14582171922163,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,yaş (döngü),"[200, 400)",123,24.31198300154428,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,yaş (döngü),"[400, 800)",121,23.0377418661411,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,yaş (döngü),"[800, 1600)",55,23.21923386590021,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,yaş (döngü),"[1600, 10000)",8,14.723914710460503,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[0, 50)",124,19.203733335178637,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[50, 100)",124,25.37723268277125,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[100, 200)",124,26.443856911640854,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[200, 400)",123,25.172002140931543,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[400, 800)",121,21.561390516839996,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[800, 1600)",55,23.259268029931835,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[1600, 10000)",8,19.51404293067364,False
+cross_domain_zero_shot__calce__to__nasa,rul,lstm,history,yaş (döngü),"[0, 50)",14,207.24022963422027,False
+cross_domain_zero_shot__calce__to__nasa,rul,lstm,history,yaş (döngü),"[50, 100)",5,270.3165818696742,False
+cross_domain_zero_shot__calce__to__nasa,rul,lstm,history,yaş (döngü),"[100, 200)",1,325.74242349206344,True
+cross_domain_zero_shot__calce__to__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",14,321.67543859649123,False
+cross_domain_zero_shot__calce__to__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",5,279.3007518796992,False
+cross_domain_zero_shot__calce__to__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",1,211.99999999999994,True
+cross_domain_zero_shot__calce__to__nasa,rul,random_forest,common,yaş (döngü),"[0, 50)",14,303.35661156337443,False
+cross_domain_zero_shot__calce__to__nasa,rul,random_forest,common,yaş (döngü),"[50, 100)",5,389.89811865654474,False
+cross_domain_zero_shot__calce__to__nasa,rul,random_forest,common,yaş (döngü),"[100, 200)",1,373.3137582741625,True
+cross_domain_zero_shot__calce__to__nasa,rul,random_forest,history,yaş (döngü),"[0, 50)",14,152.18073341605054,False
+cross_domain_zero_shot__calce__to__nasa,rul,random_forest,history,yaş (döngü),"[50, 100)",5,275.2267604669018,False
+cross_domain_zero_shot__calce__to__nasa,rul,random_forest,history,yaş (döngü),"[100, 200)",1,383.16723434123094,True
+cross_domain_zero_shot__calce__to__nasa,rul,ridge,history,yaş (döngü),"[0, 50)",14,119.55696220908644,False
+cross_domain_zero_shot__calce__to__nasa,rul,ridge,history,yaş (döngü),"[50, 100)",5,81.35688509800679,False
+cross_domain_zero_shot__calce__to__nasa,rul,ridge,history,yaş (döngü),"[100, 200)",1,117.66926946649288,True
+cross_domain_zero_shot__calce__to__nasa,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",14,60.820614616818865,False
+cross_domain_zero_shot__calce__to__nasa,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",5,42.12571438993853,False
+cross_domain_zero_shot__calce__to__nasa,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",1,39.75148910340483,True
+cross_domain_zero_shot__calce__to__nasa,rul,train_mean,common,yaş (döngü),"[0, 50)",14,145.29239766081872,False
+cross_domain_zero_shot__calce__to__nasa,rul,train_mean,common,yaş (döngü),"[50, 100)",5,148.3609022556391,False
+cross_domain_zero_shot__calce__to__nasa,rul,train_mean,common,yaş (döngü),"[100, 200)",1,155.5,True
+cross_domain_zero_shot__calce__to__nasa,rul,transformer,history,yaş (döngü),"[0, 50)",14,218.16946840970763,False
+cross_domain_zero_shot__calce__to__nasa,rul,transformer,history,yaş (döngü),"[50, 100)",5,261.33791480867166,False
+cross_domain_zero_shot__calce__to__nasa,rul,transformer,history,yaş (döngü),"[100, 200)",1,324.13771447222217,True
+cross_domain_zero_shot__calce__to__nasa,rul,xgboost,common,yaş (döngü),"[0, 50)",14,367.8558904824562,False
+cross_domain_zero_shot__calce__to__nasa,rul,xgboost,common,yaş (döngü),"[50, 100)",5,430.3077741503759,False
+cross_domain_zero_shot__calce__to__nasa,rul,xgboost,common,yaş (döngü),"[100, 200)",1,397.71595892857147,True
+cross_domain_zero_shot__calce__to__nasa,rul,xgboost,history,yaş (döngü),"[0, 50)",14,206.90620614774852,False
+cross_domain_zero_shot__calce__to__nasa,rul,xgboost,history,yaş (döngü),"[50, 100)",5,290.34951754135335,False
+cross_domain_zero_shot__calce__to__nasa,rul,xgboost,history,yaş (döngü),"[100, 200)",1,365.8910176190476,True
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,yaş (döngü),"[0, 50)",34,21.613231146500222,False
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,yaş (döngü),"[50, 100)",18,26.938518936721,False
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,yaş (döngü),"[100, 200)",10,24.475692763047093,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,yaş (döngü),"[0, 50)",34,24.54306098910614,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,yaş (döngü),"[50, 100)",18,25.34784096569695,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,yaş (döngü),"[100, 200)",10,21.21571533351891,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,yaş (döngü),"[0, 50)",34,23.875052180539438,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,yaş (döngü),"[50, 100)",18,24.57441358128958,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,yaş (döngü),"[100, 200)",10,20.374163573638178,False
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,yaş (döngü),"[0, 50)",34,22.2300222516753,False
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,yaş (döngü),"[50, 100)",18,27.60489984462533,False
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,yaş (döngü),"[100, 200)",10,25.026926572417317,False
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",34,1.2290960567837708,False
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",18,0.8158353053681175,False
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",10,0.8564179232327698,False
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,yaş (döngü),"[0, 50)",34,14.510412425926813,False
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,yaş (döngü),"[50, 100)",18,15.622131030647806,False
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,yaş (döngü),"[100, 200)",10,12.231746427070217,False
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,yaş (döngü),"[0, 50)",34,24.104580231409724,False
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,yaş (döngü),"[50, 100)",18,28.739366664344228,False
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,yaş (döngü),"[100, 200)",10,27.03840045160244,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,yaş (döngü),"[0, 50)",34,24.23797610659284,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,yaş (döngü),"[50, 100)",18,24.34358267393214,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,yaş (döngü),"[100, 200)",10,20.99594138308937,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,yaş (döngü),"[0, 50)",34,23.39510263504358,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,yaş (döngü),"[50, 100)",18,23.32396164523149,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,yaş (döngü),"[100, 200)",10,17.720399007066206,False
+cross_domain_zero_shot__calce__to__severson,rul,lstm,history,yaş (döngü),"[0, 50)",43,108.97687985287139,False
+cross_domain_zero_shot__calce__to__severson,rul,lstm,history,yaş (döngü),"[50, 100)",43,93.28341376744187,False
+cross_domain_zero_shot__calce__to__severson,rul,lstm,history,yaş (döngü),"[100, 200)",43,96.11974940293472,False
+cross_domain_zero_shot__calce__to__severson,rul,lstm,history,yaş (döngü),"[200, 400)",42,141.7272191881879,False
+cross_domain_zero_shot__calce__to__severson,rul,lstm,history,yaş (döngü),"[400, 800)",40,139.5122442576905,False
+cross_domain_zero_shot__calce__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",43,96.04651162790698,False
+cross_domain_zero_shot__calce__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",43,96.04651162790701,False
+cross_domain_zero_shot__calce__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",43,94.18644067796613,False
+cross_domain_zero_shot__calce__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[200, 400)",42,92.60412871888285,False
+cross_domain_zero_shot__calce__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[400, 800)",40,56.702945301542776,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,common,yaş (döngü),"[0, 50)",43,106.53229111765951,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,common,yaş (döngü),"[50, 100)",43,113.95245948140426,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,common,yaş (döngü),"[100, 200)",43,77.9848095395274,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,common,yaş (döngü),"[200, 400)",42,78.40262186005582,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,common,yaş (döngü),"[400, 800)",40,81.7387003244506,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,history,yaş (döngü),"[0, 50)",43,54.64903710356418,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,history,yaş (döngü),"[50, 100)",43,53.42096846865814,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,history,yaş (döngü),"[100, 200)",43,101.60460780540869,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,history,yaş (döngü),"[200, 400)",42,122.19198545982447,False
+cross_domain_zero_shot__calce__to__severson,rul,random_forest,history,yaş (döngü),"[400, 800)",40,70.60410836888455,False
+cross_domain_zero_shot__calce__to__severson,rul,ridge,history,yaş (döngü),"[0, 50)",43,253.11090651374641,False
+cross_domain_zero_shot__calce__to__severson,rul,ridge,history,yaş (döngü),"[50, 100)",43,234.05766595854732,False
+cross_domain_zero_shot__calce__to__severson,rul,ridge,history,yaş (döngü),"[100, 200)",43,215.79335593443716,False
+cross_domain_zero_shot__calce__to__severson,rul,ridge,history,yaş (döngü),"[200, 400)",42,230.38552258292844,False
+cross_domain_zero_shot__calce__to__severson,rul,ridge,history,yaş (döngü),"[400, 800)",40,325.6344324068081,False
+cross_domain_zero_shot__calce__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",43,2314.3148337351763,False
+cross_domain_zero_shot__calce__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",43,3025.03903398721,False
+cross_domain_zero_shot__calce__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",43,2100.250720131798,False
+cross_domain_zero_shot__calce__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[200, 400)",42,642.8324493272145,False
+cross_domain_zero_shot__calce__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[400, 800)",40,68.46835475061852,False
+cross_domain_zero_shot__calce__to__severson,rul,train_mean,common,yaş (döngü),"[0, 50)",43,253.69767441860466,False
+cross_domain_zero_shot__calce__to__severson,rul,train_mean,common,yaş (döngü),"[50, 100)",43,206.5,False
+cross_domain_zero_shot__calce__to__severson,rul,train_mean,common,yaş (döngü),"[100, 200)",43,137.06214689265536,False
+cross_domain_zero_shot__calce__to__severson,rul,train_mean,common,yaş (döngü),"[200, 400)",42,61.29350333940498,False
+cross_domain_zero_shot__calce__to__severson,rul,train_mean,common,yaş (döngü),"[400, 800)",40,145.03899018232818,False
+cross_domain_zero_shot__calce__to__severson,rul,transformer,history,yaş (döngü),"[0, 50)",43,85.71192079639297,False
+cross_domain_zero_shot__calce__to__severson,rul,transformer,history,yaş (döngü),"[50, 100)",43,84.64114105581396,False
+cross_domain_zero_shot__calce__to__severson,rul,transformer,history,yaş (döngü),"[100, 200)",43,101.19010277817013,False
+cross_domain_zero_shot__calce__to__severson,rul,transformer,history,yaş (döngü),"[200, 400)",42,87.22016312879984,False
+cross_domain_zero_shot__calce__to__severson,rul,transformer,history,yaş (döngü),"[400, 800)",40,43.488628195519496,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,common,yaş (döngü),"[0, 50)",43,102.054851404841,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,common,yaş (döngü),"[50, 100)",43,149.36677472558137,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,common,yaş (döngü),"[100, 200)",43,106.41439171139359,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,common,yaş (döngü),"[200, 400)",42,82.46878617704917,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,common,yaş (döngü),"[400, 800)",40,55.23926011186817,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,history,yaş (döngü),"[0, 50)",43,60.4209714603702,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,history,yaş (döngü),"[50, 100)",43,47.24877503255814,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,history,yaş (döngü),"[100, 200)",43,50.346561885593225,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,history,yaş (döngü),"[200, 400)",42,77.8039718457802,False
+cross_domain_zero_shot__calce__to__severson,rul,xgboost,history,yaş (döngü),"[400, 800)",40,91.01138140757364,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,yaş (döngü),"[0, 50)",124,2.2342883387096717,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,yaş (döngü),"[50, 100)",124,2.6216033238123098,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,yaş (döngü),"[100, 200)",124,2.7700510293967007,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,yaş (döngü),"[200, 400)",123,3.0712493242222494,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,yaş (döngü),"[400, 800)",121,5.120251635636695,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,yaş (döngü),"[800, 1600)",55,8.143816783971083,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,yaş (döngü),"[1600, 10000)",8,10.238620424857967,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,yaş (döngü),"[0, 50)",124,2.442498279904915,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,yaş (döngü),"[50, 100)",124,3.3502639066146935,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,yaş (döngü),"[100, 200)",124,4.886123942582603,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,yaş (döngü),"[200, 400)",123,7.434917363256071,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,yaş (döngü),"[400, 800)",121,8.43169856665591,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,yaş (döngü),"[800, 1600)",55,12.617995861731934,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,yaş (döngü),"[1600, 10000)",8,10.082908263084283,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,yaş (döngü),"[0, 50)",124,2.9494197029587945,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,yaş (döngü),"[50, 100)",124,4.484438149826938,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,yaş (döngü),"[100, 200)",124,5.804011069951256,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,yaş (döngü),"[200, 400)",123,7.926979793073936,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,yaş (döngü),"[400, 800)",121,8.680041303678102,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,yaş (döngü),"[800, 1600)",55,11.37273000365644,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,yaş (döngü),"[1600, 10000)",8,8.56051877249273,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,yaş (döngü),"[0, 50)",124,3.0217928753642305,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,yaş (döngü),"[50, 100)",124,1.7216491925789459,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,yaş (döngü),"[100, 200)",124,2.545255773553035,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,yaş (döngü),"[200, 400)",123,5.423642130009639,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,yaş (döngü),"[400, 800)",121,11.573202829005062,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,yaş (döngü),"[800, 1600)",55,9.215138724121946,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,yaş (döngü),"[1600, 10000)",8,11.813467277173723,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",124,0.02480209097018573,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",124,0.01624396847507349,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",124,0.018874941615655352,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[200, 400)",123,0.0335249923713428,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[400, 800)",121,0.050704697365158695,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[800, 1600)",55,0.04811566416622799,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[1600, 10000)",8,0.057168091409225526,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,yaş (döngü),"[0, 50)",124,15.718634275857964,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,yaş (döngü),"[50, 100)",124,15.584229800649991,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,yaş (döngü),"[100, 200)",124,15.090645230316117,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,yaş (döngü),"[200, 400)",123,13.658171317045715,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,yaş (döngü),"[400, 800)",121,10.485187054141363,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,yaş (döngü),"[800, 1600)",55,8.120254547120691,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,yaş (döngü),"[1600, 10000)",8,4.233667337215662,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,yaş (döngü),"[0, 50)",124,2.679731653774413,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,yaş (döngü),"[50, 100)",124,0.9686794362707707,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,yaş (döngü),"[100, 200)",124,1.0961558252339902,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,yaş (döngü),"[200, 400)",123,2.2052954795238926,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,yaş (döngü),"[400, 800)",121,5.185980872304084,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,yaş (döngü),"[800, 1600)",55,6.933762310250165,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,yaş (döngü),"[1600, 10000)",8,7.042464448825962,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,yaş (döngü),"[0, 50)",124,2.649864326605421,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,yaş (döngü),"[50, 100)",124,4.837644184926679,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,yaş (döngü),"[100, 200)",124,5.856083933782077,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,yaş (döngü),"[200, 400)",123,8.395425042081966,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,yaş (döngü),"[400, 800)",121,9.85976406277976,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,yaş (döngü),"[800, 1600)",55,14.590800231170222,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,yaş (döngü),"[1600, 10000)",8,16.043693570115025,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,yaş (döngü),"[0, 50)",124,3.275224356095524,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,yaş (döngü),"[50, 100)",124,2.3633631575219916,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,yaş (döngü),"[100, 200)",124,3.4447751512040563,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,yaş (döngü),"[200, 400)",123,7.052715495380108,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,yaş (döngü),"[400, 800)",121,9.263477769604005,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,yaş (döngü),"[800, 1600)",55,20.098628721141957,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,yaş (döngü),"[1600, 10000)",8,23.51705912957334,False
+cross_domain_zero_shot__nasa__to__calce,rul,lstm,history,yaş (döngü),"[0, 50)",12,339.55832867657864,False
+cross_domain_zero_shot__nasa__to__calce,rul,lstm,history,yaş (döngü),"[50, 100)",9,414.7269880709558,False
+cross_domain_zero_shot__nasa__to__calce,rul,lstm,history,yaş (döngü),"[100, 200)",8,360.6058105504167,False
+cross_domain_zero_shot__nasa__to__calce,rul,lstm,history,yaş (döngü),"[200, 400)",8,211.69831356041666,False
+cross_domain_zero_shot__nasa__to__calce,rul,lstm,history,yaş (döngü),"[400, 800)",8,54.504034764444455,False
+cross_domain_zero_shot__nasa__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",12,367.61078973843047,False
+cross_domain_zero_shot__nasa__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",9,469.08293838862556,False
+cross_domain_zero_shot__nasa__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",8,419.25,False
+cross_domain_zero_shot__nasa__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[200, 400)",8,269.25,False
+cross_domain_zero_shot__nasa__to__calce,rul,mean_life_minus_age,common,yaş (döngü),"[400, 800)",8,91.2674074074074,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,common,yaş (döngü),"[0, 50)",12,357.5805127443475,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,common,yaş (döngü),"[50, 100)",9,433.1978640794606,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,common,yaş (döngü),"[100, 200)",8,381.93406655069515,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,common,yaş (döngü),"[200, 400)",8,233.18852945080445,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,common,yaş (döngü),"[400, 800)",8,63.17387227423957,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,history,yaş (döngü),"[0, 50)",12,343.2911473857066,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,history,yaş (döngü),"[50, 100)",9,423.5215975217553,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,history,yaş (döngü),"[100, 200)",8,369.2072846797494,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,history,yaş (döngü),"[200, 400)",8,217.777070935093,False
+cross_domain_zero_shot__nasa__to__calce,rul,random_forest,history,yaş (döngü),"[400, 800)",8,52.95845083224173,False
+cross_domain_zero_shot__nasa__to__calce,rul,ridge,history,yaş (döngü),"[0, 50)",12,327.1443509880194,False
+cross_domain_zero_shot__nasa__to__calce,rul,ridge,history,yaş (döngü),"[50, 100)",9,403.02476554226445,False
+cross_domain_zero_shot__nasa__to__calce,rul,ridge,history,yaş (döngü),"[100, 200)",8,347.93563539790836,False
+cross_domain_zero_shot__nasa__to__calce,rul,ridge,history,yaş (döngü),"[200, 400)",8,186.163798551437,False
+cross_domain_zero_shot__nasa__to__calce,rul,ridge,history,yaş (döngü),"[400, 800)",8,46.523955480099694,False
+cross_domain_zero_shot__nasa__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",12,296.8879203339025,False
+cross_domain_zero_shot__nasa__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",9,342.48411276383985,False
+cross_domain_zero_shot__nasa__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",8,552.2907495116925,False
+cross_domain_zero_shot__nasa__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[200, 400)",8,431.0573437400889,False
+cross_domain_zero_shot__nasa__to__calce,rul,slope_extrapolation,history,yaş (döngü),"[400, 800)",8,218.09894598484115,False
+cross_domain_zero_shot__nasa__to__calce,rul,train_mean,common,yaş (döngü),"[0, 50)",12,365.8820422535212,False
+cross_domain_zero_shot__nasa__to__calce,rul,train_mean,common,yaş (döngü),"[50, 100)",9,449.5631347325661,False
+cross_domain_zero_shot__nasa__to__calce,rul,train_mean,common,yaş (döngü),"[100, 200)",8,398.78571428571433,False
+cross_domain_zero_shot__nasa__to__calce,rul,train_mean,common,yaş (döngü),"[200, 400)",8,248.78571428571428,False
+cross_domain_zero_shot__nasa__to__calce,rul,train_mean,common,yaş (döngü),"[400, 800)",8,73.16502645502645,False
+cross_domain_zero_shot__nasa__to__calce,rul,transformer,history,yaş (döngü),"[0, 50)",12,341.36274772764665,False
+cross_domain_zero_shot__nasa__to__calce,rul,transformer,history,yaş (döngü),"[50, 100)",9,416.21070671413906,False
+cross_domain_zero_shot__nasa__to__calce,rul,transformer,history,yaş (döngü),"[100, 200)",8,363.3789747075,False
+cross_domain_zero_shot__nasa__to__calce,rul,transformer,history,yaş (döngü),"[200, 400)",8,218.8240590282292,False
+cross_domain_zero_shot__nasa__to__calce,rul,transformer,history,yaş (döngü),"[400, 800)",8,57.92241958740741,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,common,yaş (döngü),"[0, 50)",12,357.59182460591546,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,common,yaş (döngü),"[50, 100)",9,425.6065941633886,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,common,yaş (döngü),"[100, 200)",8,389.76082398975626,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,common,yaş (döngü),"[200, 400)",8,252.14230054443502,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,common,yaş (döngü),"[400, 800)",8,80.01406643867111,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,history,yaş (döngü),"[0, 50)",12,344.5109765214789,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,history,yaş (döngü),"[50, 100)",9,428.73912293554497,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,history,yaş (döngü),"[100, 200)",8,378.7763998225,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,history,yaş (döngü),"[200, 400)",8,228.7511351265625,False
+cross_domain_zero_shot__nasa__to__calce,rul,xgboost,history,yaş (döngü),"[400, 800)",8,59.29503494740741,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,yaş (döngü),"[0, 50)",13,24.013105727087307,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,yaş (döngü),"[50, 100)",13,21.422369054358192,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,yaş (döngü),"[100, 200)",9,19.180245644524806,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,yaş (döngü),"[200, 400)",8,17.427474533787485,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,yaş (döngü),"[400, 800)",8,12.182197747070877,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,yaş (döngü),"[800, 1600)",6,34.09726575707358,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,yaş (döngü),"[0, 50)",13,15.461033135067467,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,yaş (döngü),"[50, 100)",13,22.526600075835496,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,yaş (döngü),"[100, 200)",9,25.280811933557228,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,yaş (döngü),"[200, 400)",8,23.187549201222804,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,yaş (döngü),"[400, 800)",8,15.812348479809197,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,yaş (döngü),"[800, 1600)",6,26.907329539608785,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,yaş (döngü),"[0, 50)",13,15.522812304267749,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,yaş (döngü),"[50, 100)",13,21.910593222845257,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,yaş (döngü),"[100, 200)",9,23.512347062877218,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,yaş (döngü),"[200, 400)",8,20.579006236775758,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,yaş (döngü),"[400, 800)",8,13.31591431522928,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,yaş (döngü),"[800, 1600)",6,30.707659214950766,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,yaş (döngü),"[0, 50)",13,30.047141196057336,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,yaş (döngü),"[50, 100)",13,24.904094957653832,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,yaş (döngü),"[100, 200)",9,12.454089288974107,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,yaş (döngü),"[200, 400)",8,8.787814456495411,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,yaş (döngü),"[400, 800)",8,47.46187271862563,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,yaş (döngü),"[800, 1600)",6,147.66702704107183,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",13,1.1888677767883549,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",13,2.587048108246767,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",9,2.9903553015701476,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[200, 400)",8,3.1072513627156155,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[400, 800)",8,3.3346687823181504,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,yaş (döngü),"[800, 1600)",6,4.13093812751457,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,yaş (döngü),"[0, 50)",13,27.388187212766343,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,yaş (döngü),"[50, 100)",13,24.572240274623127,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,yaş (döngü),"[100, 200)",9,23.738409782560268,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,yaş (döngü),"[200, 400)",8,20.472575077728447,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,yaş (döngü),"[400, 800)",8,13.14690520960791,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,yaş (döngü),"[800, 1600)",6,30.970653397010263,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,yaş (döngü),"[0, 50)",13,20.11796569533944,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,yaş (döngü),"[50, 100)",13,20.746114603777663,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,yaş (döngü),"[100, 200)",9,18.456662505901885,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,yaş (döngü),"[200, 400)",8,16.15641559991761,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,yaş (döngü),"[400, 800)",8,11.677185961568465,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,yaş (döngü),"[800, 1600)",6,36.21654349899324,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,yaş (döngü),"[0, 50)",13,14.801947332712707,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,yaş (döngü),"[50, 100)",13,21.15504273007714,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,yaş (döngü),"[100, 200)",9,23.843972758935543,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,yaş (döngü),"[200, 400)",8,20.275863102619113,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,yaş (döngü),"[400, 800)",8,16.724813395867006,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,yaş (döngü),"[800, 1600)",6,28.429167525471044,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,yaş (döngü),"[0, 50)",13,32.38955439264486,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,yaş (döngü),"[50, 100)",13,36.83912591489794,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,yaş (döngü),"[100, 200)",9,39.053642880367924,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,yaş (döngü),"[200, 400)",8,36.04911242924127,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,yaş (döngü),"[400, 800)",8,23.66355885025444,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,yaş (döngü),"[800, 1600)",6,19.468489862609744,False
+cross_domain_zero_shot__nasa__to__severson,rul,lstm,history,yaş (döngü),"[0, 50)",43,385.18268277914893,False
+cross_domain_zero_shot__nasa__to__severson,rul,lstm,history,yaş (döngü),"[50, 100)",43,332.684842271938,False
+cross_domain_zero_shot__nasa__to__severson,rul,lstm,history,yaş (döngü),"[100, 200)",43,261.3165700524168,False
+cross_domain_zero_shot__nasa__to__severson,rul,lstm,history,yaş (döngü),"[200, 400)",42,121.20371923396297,False
+cross_domain_zero_shot__nasa__to__severson,rul,lstm,history,yaş (döngü),"[400, 800)",40,33.00264492435717,False
+cross_domain_zero_shot__nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",43,431.5329174859312,False
+cross_domain_zero_shot__nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",43,398.7093023255814,False
+cross_domain_zero_shot__nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",43,327.9839924670433,False
+cross_domain_zero_shot__nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[200, 400)",42,185.94171220400727,False
+cross_domain_zero_shot__nasa__to__severson,rul,mean_life_minus_age,common,yaş (döngü),"[400, 800)",40,56.702945301542776,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,common,yaş (döngü),"[0, 50)",43,412.2489313707292,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,common,yaş (döngü),"[50, 100)",43,361.950484199315,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,common,yaş (döngü),"[100, 200)",43,293.9296971353249,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,common,yaş (döngü),"[200, 400)",42,158.6874088176451,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,common,yaş (döngü),"[400, 800)",40,39.41226438612542,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,history,yaş (döngü),"[0, 50)",43,374.95668062126856,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,history,yaş (döngü),"[50, 100)",43,322.4113873044553,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,history,yaş (döngü),"[100, 200)",43,253.03297293624314,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,history,yaş (döngü),"[200, 400)",42,116.902231919122,False
+cross_domain_zero_shot__nasa__to__severson,rul,random_forest,history,yaş (döngü),"[400, 800)",40,19.993186742447083,False
+cross_domain_zero_shot__nasa__to__severson,rul,ridge,history,yaş (döngü),"[0, 50)",43,355.7525341530859,False
+cross_domain_zero_shot__nasa__to__severson,rul,ridge,history,yaş (döngü),"[50, 100)",43,291.50896924147986,False
+cross_domain_zero_shot__nasa__to__severson,rul,ridge,history,yaş (döngü),"[100, 200)",43,207.94158197726608,False
+cross_domain_zero_shot__nasa__to__severson,rul,ridge,history,yaş (döngü),"[200, 400)",42,74.87834085917247,False
+cross_domain_zero_shot__nasa__to__severson,rul,ridge,history,yaş (döngü),"[400, 800)",40,83.34004305464377,False
+cross_domain_zero_shot__nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",43,2314.3148337351763,False
+cross_domain_zero_shot__nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",43,3025.03903398721,False
+cross_domain_zero_shot__nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",43,2100.250720131798,False
+cross_domain_zero_shot__nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[200, 400)",42,642.8324493272145,False
+cross_domain_zero_shot__nasa__to__severson,rul,slope_extrapolation,history,yaş (döngü),"[400, 800)",40,68.46835475061852,False
+cross_domain_zero_shot__nasa__to__severson,rul,train_mean,common,yaş (döngü),"[0, 50)",43,427.74501661129574,False
+cross_domain_zero_shot__nasa__to__severson,rul,train_mean,common,yaş (döngü),"[50, 100)",43,378.2450166112957,False
+cross_domain_zero_shot__nasa__to__severson,rul,train_mean,common,yaş (döngü),"[100, 200)",43,307.6135324186172,False
+cross_domain_zero_shot__nasa__to__severson,rul,train_mean,common,yaş (döngü),"[200, 400)",42,165.57422586520948,False
+cross_domain_zero_shot__nasa__to__severson,rul,train_mean,common,yaş (döngü),"[400, 800)",40,40.71070927669806,False
+cross_domain_zero_shot__nasa__to__severson,rul,transformer,history,yaş (döngü),"[0, 50)",43,386.4835917663344,False
+cross_domain_zero_shot__nasa__to__severson,rul,transformer,history,yaş (döngü),"[50, 100)",43,331.030587515814,False
+cross_domain_zero_shot__nasa__to__severson,rul,transformer,history,yaş (döngü),"[100, 200)",43,256.85402118926555,False
+cross_domain_zero_shot__nasa__to__severson,rul,transformer,history,yaş (döngü),"[200, 400)",42,122.4006908943048,False
+cross_domain_zero_shot__nasa__to__severson,rul,transformer,history,yaş (döngü),"[400, 800)",40,29.679841376830293,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,common,yaş (döngü),"[0, 50)",43,378.35755849658284,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,common,yaş (döngü),"[50, 100)",43,353.6376862203932,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,common,yaş (döngü),"[100, 200)",43,300.2996465241158,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,common,yaş (döngü),"[200, 400)",42,177.67266254830216,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,common,yaş (döngü),"[400, 800)",40,57.662892017143335,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,history,yaş (döngü),"[0, 50)",43,384.4153032790698,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,history,yaş (döngü),"[50, 100)",43,335.59184666372096,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,history,yaş (döngü),"[100, 200)",43,268.3497827911959,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,history,yaş (döngü),"[200, 400)",42,131.89116396435944,False
+cross_domain_zero_shot__nasa__to__severson,rul,xgboost,history,yaş (döngü),"[400, 800)",40,22.735583182187938,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,yaş (döngü),"[0, 50)",124,31.670165880159384,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,yaş (döngü),"[50, 100)",124,31.35496466126588,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,yaş (döngü),"[100, 200)",124,28.02260358157028,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,yaş (döngü),"[200, 400)",123,24.243142248739996,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,yaş (döngü),"[400, 800)",121,18.527684257273155,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,yaş (döngü),"[800, 1600)",55,14.93810664235571,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,yaş (döngü),"[1600, 10000)",8,10.637030260916395,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,yaş (döngü),"[0, 50)",124,27.44584800547866,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,yaş (döngü),"[50, 100)",124,30.264286788604235,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,yaş (döngü),"[100, 200)",124,35.24621569569918,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,yaş (döngü),"[200, 400)",123,35.26857241440284,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,yaş (döngü),"[400, 800)",121,32.26614338654689,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,yaş (döngü),"[800, 1600)",55,28.208063068649174,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,yaş (döngü),"[1600, 10000)",8,20.94331068676188,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[0, 50)",124,24.278643768090593,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[50, 100)",124,27.631857219669637,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[100, 200)",124,26.712671908319546,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[200, 400)",123,22.48329471956794,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[400, 800)",121,17.962773713117304,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[800, 1600)",55,16.118550760636744,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,yaş (döngü),"[1600, 10000)",8,10.525280431374535,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,yaş (döngü),"[0, 50)",124,38.169994626631876,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,yaş (döngü),"[50, 100)",124,32.98828062178893,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,yaş (döngü),"[100, 200)",124,31.898132711088724,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,yaş (döngü),"[200, 400)",123,33.53733506528782,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,yaş (döngü),"[400, 800)",121,33.34355567085889,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,yaş (döngü),"[800, 1600)",55,13.735483966348973,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,yaş (döngü),"[1600, 10000)",8,27.797176946717382,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",124,0.02480209097018573,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",124,0.01624396847507349,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",124,0.018874941615655352,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[200, 400)",123,0.0335249923713428,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[400, 800)",121,0.050704697365158695,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[800, 1600)",55,0.04811566416622799,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,yaş (döngü),"[1600, 10000)",8,0.057168091409225526,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,yaş (döngü),"[0, 50)",124,27.312418795922724,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,yaş (döngü),"[50, 100)",124,27.17801432071475,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,yaş (döngü),"[100, 200)",124,26.666538714397443,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,yaş (döngü),"[200, 400)",123,25.23014439405383,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,yaş (döngü),"[400, 800)",121,21.72827705423535,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,yaş (döngü),"[800, 1600)",55,19.57776038317989,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,yaş (döngü),"[1600, 10000)",8,15.50754081421083,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,yaş (döngü),"[0, 50)",124,38.545723089452785,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,yaş (döngü),"[50, 100)",124,39.59840426943792,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,yaş (döngü),"[100, 200)",124,27.918568127350614,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,yaş (döngü),"[200, 400)",123,22.172466038727336,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,yaş (döngü),"[400, 800)",121,17.67086661432086,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,yaş (döngü),"[800, 1600)",55,14.118579702409061,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,yaş (döngü),"[1600, 10000)",8,9.889187101642744,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,yaş (döngü),"[0, 50)",124,27.92048500809443,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,yaş (döngü),"[50, 100)",124,32.31760605890029,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,yaş (döngü),"[100, 200)",124,35.14252293577354,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,yaş (döngü),"[200, 400)",123,32.30804963068018,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,yaş (döngü),"[400, 800)",121,28.620496415018827,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,yaş (döngü),"[800, 1600)",55,24.347961929447244,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,yaş (döngü),"[1600, 10000)",8,15.088908948024462,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[0, 50)",124,21.876594522293363,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[50, 100)",124,27.676274623093832,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[100, 200)",124,27.683824990615875,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[200, 400)",123,23.923313968846855,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[400, 800)",121,19.39087252836526,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[800, 1600)",55,15.368042432934807,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,yaş (döngü),"[1600, 10000)",8,6.529620384372709,False
+in_domain__calce,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",12,226.1899985773225,False
+in_domain__calce,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",9,179.46991239408305,False
+in_domain__calce,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",8,171.72853535353542,False
+in_domain__calce,rul,mean_life_minus_age,common,yaş (döngü),"[200, 400)",8,171.6075820707071,False
+in_domain__calce,rul,mean_life_minus_age,common,yaş (döngü),"[400, 800)",8,91.2479012345679,False
+in_domain__calce,rul,random_forest,common,yaş (döngü),"[0, 50)",12,199.97066905404154,False
+in_domain__calce,rul,random_forest,common,yaş (döngü),"[50, 100)",9,90.00669346905006,False
+in_domain__calce,rul,random_forest,common,yaş (döngü),"[100, 200)",8,45.00177487751607,False
+in_domain__calce,rul,random_forest,common,yaş (döngü),"[200, 400)",8,48.05982080951279,False
+in_domain__calce,rul,random_forest,common,yaş (döngü),"[400, 800)",8,44.572229228687725,False
+in_domain__calce,rul,random_forest,history,yaş (döngü),"[0, 50)",12,178.30302326935373,False
+in_domain__calce,rul,random_forest,history,yaş (döngü),"[50, 100)",9,88.53957065348378,False
+in_domain__calce,rul,random_forest,history,yaş (döngü),"[100, 200)",8,31.462077354464316,False
+in_domain__calce,rul,random_forest,history,yaş (döngü),"[200, 400)",8,35.84484966232921,False
+in_domain__calce,rul,random_forest,history,yaş (döngü),"[400, 800)",8,34.303458049038795,False
+in_domain__calce,rul,ridge,history,yaş (döngü),"[0, 50)",12,228.99072990024465,False
+in_domain__calce,rul,ridge,history,yaş (döngü),"[50, 100)",9,176.62985819904415,False
+in_domain__calce,rul,ridge,history,yaş (döngü),"[100, 200)",8,109.65982758172275,False
+in_domain__calce,rul,ridge,history,yaş (döngü),"[200, 400)",8,74.84193377709067,False
+in_domain__calce,rul,ridge,history,yaş (döngü),"[400, 800)",8,79.13383762950362,False
+in_domain__calce,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",12,296.8879203339025,False
+in_domain__calce,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",9,342.48411276383985,False
+in_domain__calce,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",8,552.2907495116925,False
+in_domain__calce,rul,slope_extrapolation,history,yaş (döngü),"[200, 400)",8,431.0573437400889,False
+in_domain__calce,rul,slope_extrapolation,history,yaş (döngü),"[400, 800)",8,218.09894598484115,False
+in_domain__calce,rul,train_mean,common,yaş (döngü),"[0, 50)",12,291.1513373168302,False
+in_domain__calce,rul,train_mean,common,yaş (döngü),"[50, 100)",9,289.9458566709751,False
+in_domain__calce,rul,train_mean,common,yaş (döngü),"[100, 200)",8,220.73926767676764,False
+in_domain__calce,rul,train_mean,common,yaş (döngü),"[200, 400)",8,82.75181818181818,False
+in_domain__calce,rul,train_mean,common,yaş (döngü),"[400, 800)",8,110.67355780022447,False
+in_domain__calce,rul,xgboost,common,yaş (döngü),"[0, 50)",12,163.64237277975354,False
+in_domain__calce,rul,xgboost,common,yaş (döngü),"[50, 100)",9,96.31914867298579,False
+in_domain__calce,rul,xgboost,common,yaş (döngü),"[100, 200)",8,49.005432375,False
+in_domain__calce,rul,xgboost,common,yaş (döngü),"[200, 400)",8,50.8700657475,False
+in_domain__calce,rul,xgboost,common,yaş (döngü),"[400, 800)",8,46.35788622650259,False
+in_domain__calce,rul,xgboost,history,yaş (döngü),"[0, 50)",12,141.81691298591548,False
+in_domain__calce,rul,xgboost,history,yaş (döngü),"[50, 100)",9,82.12132624881515,False
+in_domain__calce,rul,xgboost,history,yaş (döngü),"[100, 200)",8,40.7015228,False
+in_domain__calce,rul,xgboost,history,yaş (döngü),"[200, 400)",8,41.13676035,False
+in_domain__calce,rul,xgboost,history,yaş (döngü),"[400, 800)",8,34.62803773725926,False
+in_domain__calce,soh,random_forest,common,yaş (döngü),"[0, 50)",13,4.989801317877444,False
+in_domain__calce,soh,random_forest,common,yaş (döngü),"[50, 100)",13,7.129324796523794,False
+in_domain__calce,soh,random_forest,common,yaş (döngü),"[100, 200)",9,4.294468632087062,False
+in_domain__calce,soh,random_forest,common,yaş (döngü),"[200, 400)",8,4.517929100212731,False
+in_domain__calce,soh,random_forest,common,yaş (döngü),"[400, 800)",8,5.950209996748055,False
+in_domain__calce,soh,random_forest,common,yaş (döngü),"[800, 1600)",6,7.692671540606323,False
+in_domain__calce,soh,random_forest,extended,yaş (döngü),"[0, 50)",13,5.106725966946041,False
+in_domain__calce,soh,random_forest,extended,yaş (döngü),"[50, 100)",13,7.080339609740156,False
+in_domain__calce,soh,random_forest,extended,yaş (döngü),"[100, 200)",9,4.398310888755593,False
+in_domain__calce,soh,random_forest,extended,yaş (döngü),"[200, 400)",8,4.755969396684105,False
+in_domain__calce,soh,random_forest,extended,yaş (döngü),"[400, 800)",8,5.565428755822051,False
+in_domain__calce,soh,random_forest,extended,yaş (döngü),"[800, 1600)",6,6.8782053302441595,False
+in_domain__calce,soh,ridge,common,yaş (döngü),"[0, 50)",13,8.07470489591888,False
+in_domain__calce,soh,ridge,common,yaş (döngü),"[50, 100)",13,8.716848010414859,False
+in_domain__calce,soh,ridge,common,yaş (döngü),"[100, 200)",9,7.248847874688218,False
+in_domain__calce,soh,ridge,common,yaş (döngü),"[200, 400)",8,7.545189788858887,False
+in_domain__calce,soh,ridge,common,yaş (döngü),"[400, 800)",8,6.95738353368572,False
+in_domain__calce,soh,ridge,common,yaş (döngü),"[800, 1600)",6,8.265319311008945,False
+in_domain__calce,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",13,1.1888677767883549,False
+in_domain__calce,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",13,2.5870481082467673,False
+in_domain__calce,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",9,2.9903553015701476,False
+in_domain__calce,soh,soh_persistence_ref,history,yaş (döngü),"[200, 400)",8,3.1072513627156155,False
+in_domain__calce,soh,soh_persistence_ref,history,yaş (döngü),"[400, 800)",8,3.3346687823181504,False
+in_domain__calce,soh,soh_persistence_ref,history,yaş (döngü),"[800, 1600)",6,4.13093812751457,False
+in_domain__calce,soh,train_mean,common,yaş (döngü),"[0, 50)",13,16.207609947140263,False
+in_domain__calce,soh,train_mean,common,yaş (döngü),"[50, 100)",13,16.11646752375372,False
+in_domain__calce,soh,train_mean,common,yaş (döngü),"[100, 200)",9,12.93355056202041,False
+in_domain__calce,soh,train_mean,common,yaş (döngü),"[200, 400)",8,9.991783451301755,False
+in_domain__calce,soh,train_mean,common,yaş (döngü),"[400, 800)",8,11.513541837030969,False
+in_domain__calce,soh,train_mean,common,yaş (döngü),"[800, 1600)",6,43.17418239619067,False
+in_domain__calce,soh,xgboost,common,yaş (döngü),"[0, 50)",13,4.015620030713221,False
+in_domain__calce,soh,xgboost,common,yaş (döngü),"[50, 100)",13,7.32523812760778,False
+in_domain__calce,soh,xgboost,common,yaş (döngü),"[100, 200)",9,4.616261968106893,False
+in_domain__calce,soh,xgboost,common,yaş (döngü),"[200, 400)",8,4.979826163457482,False
+in_domain__calce,soh,xgboost,common,yaş (döngü),"[400, 800)",8,6.573929981709189,False
+in_domain__calce,soh,xgboost,common,yaş (döngü),"[800, 1600)",6,7.088600608299918,False
+in_domain__calce,soh,xgboost,extended,yaş (döngü),"[0, 50)",13,4.63900143346581,False
+in_domain__calce,soh,xgboost,extended,yaş (döngü),"[50, 100)",13,7.122053956224572,False
+in_domain__calce,soh,xgboost,extended,yaş (döngü),"[100, 200)",9,4.7637321140456415,False
+in_domain__calce,soh,xgboost,extended,yaş (döngü),"[200, 400)",8,5.214860971058819,False
+in_domain__calce,soh,xgboost,extended,yaş (döngü),"[400, 800)",8,6.070715139772253,False
+in_domain__calce,soh,xgboost,extended,yaş (döngü),"[800, 1600)",6,6.864809928080084,False
+in_domain__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",14,44.44168881800461,False
+in_domain__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",5,49.6390977443609,False
+in_domain__nasa,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",1,42.5,True
+in_domain__nasa,rul,random_forest,common,yaş (döngü),"[0, 50)",14,39.62538221287338,False
+in_domain__nasa,rul,random_forest,common,yaş (döngü),"[50, 100)",5,52.38542745249761,False
+in_domain__nasa,rul,random_forest,common,yaş (döngü),"[100, 200)",1,34.07438186703745,True
+in_domain__nasa,rul,random_forest,history,yaş (döngü),"[0, 50)",14,29.604872503995605,False
+in_domain__nasa,rul,random_forest,history,yaş (döngü),"[50, 100)",5,39.47393592637731,False
+in_domain__nasa,rul,random_forest,history,yaş (döngü),"[100, 200)",1,35.15174008538926,True
+in_domain__nasa,rul,ridge,history,yaş (döngü),"[0, 50)",14,33.267654408278545,False
+in_domain__nasa,rul,ridge,history,yaş (döngü),"[50, 100)",5,39.61216815992055,False
+in_domain__nasa,rul,ridge,history,yaş (döngü),"[100, 200)",1,32.088783892865166,True
+in_domain__nasa,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",14,60.820614616818865,False
+in_domain__nasa,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",5,42.12571438993852,False
+in_domain__nasa,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",1,39.75148910340483,True
+in_domain__nasa,rul,train_mean,common,yaş (döngü),"[0, 50)",14,40.01368952684742,False
+in_domain__nasa,rul,train_mean,common,yaş (döngü),"[50, 100)",5,43.0002848029164,False
+in_domain__nasa,rul,train_mean,common,yaş (döngü),"[100, 200)",1,31.150000000000006,True
+in_domain__nasa,rul,xgboost,common,yaş (döngü),"[0, 50)",14,39.61847107134503,False
+in_domain__nasa,rul,xgboost,common,yaş (döngü),"[50, 100)",5,51.5956988406015,False
+in_domain__nasa,rul,xgboost,common,yaş (döngü),"[100, 200)",1,36.520046523809526,True
+in_domain__nasa,rul,xgboost,history,yaş (döngü),"[0, 50)",14,29.997885616666665,False
+in_domain__nasa,rul,xgboost,history,yaş (döngü),"[50, 100)",5,39.79524579849624,False
+in_domain__nasa,rul,xgboost,history,yaş (döngü),"[100, 200)",1,35.22019068571428,True
+in_domain__nasa,soh,random_forest,common,yaş (döngü),"[0, 50)",34,7.491009213887781,False
+in_domain__nasa,soh,random_forest,common,yaş (döngü),"[50, 100)",18,6.665331067851746,False
+in_domain__nasa,soh,random_forest,common,yaş (döngü),"[100, 200)",10,8.645026313528732,False
+in_domain__nasa,soh,random_forest,extended,yaş (döngü),"[0, 50)",34,8.11261425483857,False
+in_domain__nasa,soh,random_forest,extended,yaş (döngü),"[50, 100)",18,7.796840881501382,False
+in_domain__nasa,soh,random_forest,extended,yaş (döngü),"[100, 200)",10,7.757765518800635,False
+in_domain__nasa,soh,ridge,common,yaş (döngü),"[0, 50)",34,14.056412989928079,False
+in_domain__nasa,soh,ridge,common,yaş (döngü),"[50, 100)",18,12.536561371763314,False
+in_domain__nasa,soh,ridge,common,yaş (döngü),"[100, 200)",10,8.780885074519425,False
+in_domain__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",34,1.2290960567837708,False
+in_domain__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",18,0.8158353053681175,False
+in_domain__nasa,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",10,0.8564179232327699,False
+in_domain__nasa,soh,train_mean,common,yaş (döngü),"[0, 50)",34,16.04438913373426,False
+in_domain__nasa,soh,train_mean,common,yaş (döngü),"[50, 100)",18,11.677510117985378,False
+in_domain__nasa,soh,train_mean,common,yaş (döngü),"[100, 200)",10,6.034385007846448,False
+in_domain__nasa,soh,xgboost,common,yaş (döngü),"[0, 50)",34,7.064889084098005,False
+in_domain__nasa,soh,xgboost,common,yaş (döngü),"[50, 100)",18,6.477808492543932,False
+in_domain__nasa,soh,xgboost,common,yaş (döngü),"[100, 200)",10,8.899199897115368,False
+in_domain__nasa,soh,xgboost,extended,yaş (döngü),"[0, 50)",34,7.529420539000986,False
+in_domain__nasa,soh,xgboost,extended,yaş (döngü),"[50, 100)",18,7.9980600331440685,False
+in_domain__nasa,soh,xgboost,extended,yaş (döngü),"[100, 200)",10,8.019993681732043,False
+in_domain__severson,rul,mean_life_minus_age,common,yaş (döngü),"[0, 50)",43,44.02412888436896,False
+in_domain__severson,rul,mean_life_minus_age,common,yaş (döngü),"[50, 100)",43,44.02412888436896,False
+in_domain__severson,rul,mean_life_minus_age,common,yaş (döngü),"[100, 200)",43,40.44608757279617,False
+in_domain__severson,rul,mean_life_minus_age,common,yaş (döngü),"[200, 400)",42,34.57743645977387,False
+in_domain__severson,rul,mean_life_minus_age,common,yaş (döngü),"[400, 800)",40,35.05482893224649,False
+in_domain__severson,rul,random_forest,common,yaş (döngü),"[0, 50)",43,45.497869114056165,False
+in_domain__severson,rul,random_forest,common,yaş (döngü),"[50, 100)",43,38.54276755287142,False
+in_domain__severson,rul,random_forest,common,yaş (döngü),"[100, 200)",43,33.971335914333096,False
+in_domain__severson,rul,random_forest,common,yaş (döngü),"[200, 400)",42,29.353047215023167,False
+in_domain__severson,rul,random_forest,common,yaş (döngü),"[400, 800)",40,11.28027672655972,False
+in_domain__severson,rul,random_forest,history,yaş (döngü),"[0, 50)",43,45.18411261354443,False
+in_domain__severson,rul,random_forest,history,yaş (döngü),"[50, 100)",43,39.020491139305676,False
+in_domain__severson,rul,random_forest,history,yaş (döngü),"[100, 200)",43,35.10021768406993,False
+in_domain__severson,rul,random_forest,history,yaş (döngü),"[200, 400)",42,21.548916165770084,False
+in_domain__severson,rul,random_forest,history,yaş (döngü),"[400, 800)",40,5.829718683172488,False
+in_domain__severson,rul,ridge,history,yaş (döngü),"[0, 50)",43,64.78046043238659,False
+in_domain__severson,rul,ridge,history,yaş (döngü),"[50, 100)",43,54.21627325535838,False
+in_domain__severson,rul,ridge,history,yaş (döngü),"[100, 200)",43,41.44955041553198,False
+in_domain__severson,rul,ridge,history,yaş (döngü),"[200, 400)",42,43.559972115525234,False
+in_domain__severson,rul,ridge,history,yaş (döngü),"[400, 800)",40,49.766244424273225,False
+in_domain__severson,rul,slope_extrapolation,history,yaş (döngü),"[0, 50)",43,2314.3148337351763,False
+in_domain__severson,rul,slope_extrapolation,history,yaş (döngü),"[50, 100)",43,3025.03903398721,False
+in_domain__severson,rul,slope_extrapolation,history,yaş (döngü),"[100, 200)",43,2100.250720131798,False
+in_domain__severson,rul,slope_extrapolation,history,yaş (döngü),"[200, 400)",42,642.8324493272145,False
+in_domain__severson,rul,slope_extrapolation,history,yaş (döngü),"[400, 800)",40,68.46835475061852,False
+in_domain__severson,rul,train_mean,common,yaş (döngü),"[0, 50)",43,216.10089369245406,False
+in_domain__severson,rul,train_mean,common,yaş (döngü),"[50, 100)",43,169.54657374883178,False
+in_domain__severson,rul,train_mean,common,yaş (döngü),"[100, 200)",43,101.90027697784664,False
+in_domain__severson,rul,train_mean,common,yaş (döngü),"[200, 400)",42,74.58157873431452,False
+in_domain__severson,rul,train_mean,common,yaş (döngü),"[400, 800)",40,182.0826278166178,False
+in_domain__severson,rul,xgboost,common,yaş (döngü),"[0, 50)",43,48.16156122923588,False
+in_domain__severson,rul,xgboost,common,yaş (döngü),"[50, 100)",43,39.51379580465116,False
+in_domain__severson,rul,xgboost,common,yaş (döngü),"[100, 200)",43,34.68023771115819,False
+in_domain__severson,rul,xgboost,common,yaş (döngü),"[200, 400)",42,30.143608817000604,False
+in_domain__severson,rul,xgboost,common,yaş (döngü),"[400, 800)",40,13.271644258336607,False
+in_domain__severson,rul,xgboost,history,yaş (döngü),"[0, 50)",43,46.69308036544851,False
+in_domain__severson,rul,xgboost,history,yaş (döngü),"[50, 100)",43,41.71251862790698,False
+in_domain__severson,rul,xgboost,history,yaş (döngü),"[100, 200)",43,34.96348049458569,False
+in_domain__severson,rul,xgboost,history,yaş (döngü),"[200, 400)",42,20.348301376332728,False
+in_domain__severson,rul,xgboost,history,yaş (döngü),"[400, 800)",40,5.209412806218793,False
+in_domain__severson,soh,random_forest,common,yaş (döngü),"[0, 50)",124,0.5796714886767079,False
+in_domain__severson,soh,random_forest,common,yaş (döngü),"[50, 100)",124,0.6153780385753245,False
+in_domain__severson,soh,random_forest,common,yaş (döngü),"[100, 200)",124,0.7018075259013925,False
+in_domain__severson,soh,random_forest,common,yaş (döngü),"[200, 400)",123,0.851077930059897,False
+in_domain__severson,soh,random_forest,common,yaş (döngü),"[400, 800)",121,1.0675414552131621,False
+in_domain__severson,soh,random_forest,common,yaş (döngü),"[800, 1600)",55,1.026127015556452,False
+in_domain__severson,soh,random_forest,common,yaş (döngü),"[1600, 10000)",8,1.0688318076944914,False
+in_domain__severson,soh,random_forest,extended,yaş (döngü),"[0, 50)",124,0.5039454169310985,False
+in_domain__severson,soh,random_forest,extended,yaş (döngü),"[50, 100)",124,0.5316866843743069,False
+in_domain__severson,soh,random_forest,extended,yaş (döngü),"[100, 200)",124,0.6275751000330138,False
+in_domain__severson,soh,random_forest,extended,yaş (döngü),"[200, 400)",123,0.7717934363614419,False
+in_domain__severson,soh,random_forest,extended,yaş (döngü),"[400, 800)",121,0.9390607579923258,False
+in_domain__severson,soh,random_forest,extended,yaş (döngü),"[800, 1600)",55,0.8512149235015043,False
+in_domain__severson,soh,random_forest,extended,yaş (döngü),"[1600, 10000)",8,1.1296852711750813,False
+in_domain__severson,soh,ridge,common,yaş (döngü),"[0, 50)",124,1.054140416522121,False
+in_domain__severson,soh,ridge,common,yaş (döngü),"[50, 100)",124,0.9664110609550194,False
+in_domain__severson,soh,ridge,common,yaş (döngü),"[100, 200)",124,1.2333888965425368,False
+in_domain__severson,soh,ridge,common,yaş (döngü),"[200, 400)",123,1.8107342779438347,False
+in_domain__severson,soh,ridge,common,yaş (döngü),"[400, 800)",121,2.5222373168608385,False
+in_domain__severson,soh,ridge,common,yaş (döngü),"[800, 1600)",55,3.7064208112187655,False
+in_domain__severson,soh,ridge,common,yaş (döngü),"[1600, 10000)",8,4.244351165088925,False
+in_domain__severson,soh,soh_persistence_ref,history,yaş (döngü),"[0, 50)",124,0.02480209097018573,False
+in_domain__severson,soh,soh_persistence_ref,history,yaş (döngü),"[50, 100)",124,0.01624396847507349,False
+in_domain__severson,soh,soh_persistence_ref,history,yaş (döngü),"[100, 200)",124,0.018874941615655352,False
+in_domain__severson,soh,soh_persistence_ref,history,yaş (döngü),"[200, 400)",123,0.0335249923713428,False
+in_domain__severson,soh,soh_persistence_ref,history,yaş (döngü),"[400, 800)",121,0.050704697365158695,False
+in_domain__severson,soh,soh_persistence_ref,history,yaş (döngü),"[800, 1600)",55,0.04811566416622799,False
+in_domain__severson,soh,soh_persistence_ref,history,yaş (döngü),"[1600, 10000)",8,0.057168091409225526,False
+in_domain__severson,soh,train_mean,common,yaş (döngü),"[0, 50)",124,4.048383078076691,False
+in_domain__severson,soh,train_mean,common,yaş (döngü),"[50, 100)",124,3.95402792194627,False
+in_domain__severson,soh,train_mean,common,yaş (döngü),"[100, 200)",124,3.612816856485677,False
+in_domain__severson,soh,train_mean,common,yaş (döngü),"[200, 400)",123,2.8434691855144,False
+in_domain__severson,soh,train_mean,common,yaş (döngü),"[400, 800)",121,3.5566425242562274,False
+in_domain__severson,soh,train_mean,common,yaş (döngü),"[800, 1600)",55,4.143979823850342,False
+in_domain__severson,soh,train_mean,common,yaş (döngü),"[1600, 10000)",8,7.74154889603407,False
+in_domain__severson,soh,xgboost,common,yaş (döngü),"[0, 50)",124,0.5763957052187437,False
+in_domain__severson,soh,xgboost,common,yaş (döngü),"[50, 100)",124,0.614143031818181,False
+in_domain__severson,soh,xgboost,common,yaş (döngü),"[100, 200)",124,0.7161485736289407,False
+in_domain__severson,soh,xgboost,common,yaş (döngü),"[200, 400)",123,0.8369085220525719,False
+in_domain__severson,soh,xgboost,common,yaş (döngü),"[400, 800)",121,1.0596128931613555,False
+in_domain__severson,soh,xgboost,common,yaş (döngü),"[800, 1600)",55,1.0787655033468342,False
+in_domain__severson,soh,xgboost,common,yaş (döngü),"[1600, 10000)",8,0.964365437848652,False
+in_domain__severson,soh,xgboost,extended,yaş (döngü),"[0, 50)",124,0.525725281195763,False
+in_domain__severson,soh,xgboost,extended,yaş (döngü),"[50, 100)",124,0.5263170453372433,False
+in_domain__severson,soh,xgboost,extended,yaş (döngü),"[100, 200)",124,0.6562698989866329,False
+in_domain__severson,soh,xgboost,extended,yaş (döngü),"[200, 400)",123,0.8056780964923019,False
+in_domain__severson,soh,xgboost,extended,yaş (döngü),"[400, 800)",121,0.9406379602707615,False
+in_domain__severson,soh,xgboost,extended,yaş (döngü),"[800, 1600)",55,0.8604228258483334,False
+in_domain__severson,soh,xgboost,extended,yaş (döngü),"[1600, 10000)",8,1.0016869419074388,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[0, 70)",24,40.66464987076098,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[70, 75)",15,23.971441102729543,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[75, 80)",16,18.67022050717315,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[80, 85)",20,14.07780971924422,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[85, 90)",20,8.703604872886897,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[90, 95)",14,7.08476864421837,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[95, 200)",2,3.384095013633841,True
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[0, 70)",24,40.82768040290396,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[70, 75)",15,24.028503115775585,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",16,18.417729403219823,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",20,13.887930460191539,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",20,8.248553320731569,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",14,6.123023638120186,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",2,2.378158985041493,True
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[0, 70)",24,39.70533427192614,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[70, 75)",15,23.506887933073177,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[75, 80)",16,18.41796236794138,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[80, 85)",20,13.580195268098382,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[85, 90)",20,8.966634269144011,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[90, 95)",14,5.6574643485121365,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[95, 200)",2,1.718768362013482,True
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[0, 70)",24,1.2252744141447809,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[70, 75)",15,1.1100124999090788,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",16,0.9814284051654999,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",20,0.6885621916886285,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",20,0.9299641281829186,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",14,0.7690421653290904,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",2,1.5558855185461262,True
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[0, 70)",24,36.16328239035462,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[70, 75)",15,20.12349545099779,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[75, 80)",16,14.925986304266115,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[80, 85)",20,9.994553178831975,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[85, 90)",20,4.833741768861175,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[90, 95)",14,1.4008311787523646,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[95, 200)",2,5.730447205493464,True
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[0, 70)",24,40.784962048650065,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[70, 75)",15,23.775821163449173,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[75, 80)",16,18.360816049703015,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[80, 85)",20,14.205476413629404,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[85, 90)",20,8.876013757386398,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[90, 95)",14,7.487649107200007,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[95, 200)",2,2.736154721163792,True
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[0, 70)",24,36.756715070005676,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[70, 75)",15,19.630857929271958,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",16,13.778241558712027,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",20,10.867149065211878,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",20,7.6907679941220035,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",14,7.174474969370899,False
+cross_domain_mit_source__calce+severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",2,2.449808098772599,True
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[0, 70)",12,27.208836174482688,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[70, 75)",11,2.7043296947303532,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[75, 80)",11,5.16064983007252,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[80, 85)",11,9.7155675371276,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[85, 90)",11,15.454724742255365,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[90, 95)",12,20.154888771869775,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[95, 200)",13,19.937134311441056,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[0, 70)",12,45.28951928247161,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[70, 75)",11,20.172259526711567,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",11,16.00874835380391,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",11,11.661957412880376,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",11,7.656782992372699,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",12,3.6843444611075995,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",13,5.554956182841077,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,gerçek SOH (%),"[0, 70)",12,49.81570687111447,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,gerçek SOH (%),"[70, 75)",11,21.32131963048132,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,gerçek SOH (%),"[75, 80)",11,15.764855400287667,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,gerçek SOH (%),"[80, 85)",11,10.283104959911784,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,gerçek SOH (%),"[85, 90)",11,4.640213978798506,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,gerçek SOH (%),"[90, 95)",12,1.879718835347208,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,ridge,common,gerçek SOH (%),"[95, 200)",13,10.450288704054323,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[0, 70)",12,4.663330085264816,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[70, 75)",11,5.351974675273379,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",11,2.488089349747089,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",11,4.100189352510078,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",11,2.1878498726548576,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",12,2.5260319543862906,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",13,1.6182092350186974,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[0, 70)",12,42.39517897930002,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[70, 75)",11,16.196726025888175,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[75, 80)",11,11.022857656287343,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[80, 85)",11,6.0634723343553025,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[85, 90)",11,1.3629517739225865,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[90, 95)",12,3.9211676221198624,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[95, 200)",13,10.025824021798734,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[0, 70)",12,36.015360674676884,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[70, 75)",11,10.099284574360329,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[75, 80)",11,5.798214544661463,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[80, 85)",11,6.323727799460111,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[85, 90)",11,7.072858323176537,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[90, 95)",12,10.689639231228886,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[95, 200)",13,17.97478218154166,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[0, 70)",12,26.33516000531234,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[70, 75)",11,17.003962323881556,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",11,15.465216956049925,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",11,11.801694028601792,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",11,8.969527840890049,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",12,8.96559323396314,False
+cross_domain_mit_source__nasa+severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",13,9.014058923034332,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[0, 70)",12,47.24795466083178,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[70, 75)",11,21.81073571192163,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[75, 80)",11,16.954198528305326,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[80, 85)",11,12.679387640581172,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[85, 90)",11,8.563039377741104,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[90, 95)",12,4.699656515170336,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,common,gerçek SOH (%),"[95, 200)",13,2.3371383469118463,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[0, 70)",12,45.38775539276148,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[70, 75)",11,21.1208745883964,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",11,16.57668124280294,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",11,12.273085055904398,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",11,7.945021345857502,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",12,3.5783951110205128,False
+cross_domain_mit_source__severson__to__calce,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",13,2.4664896241716896,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,gerçek SOH (%),"[0, 70)",12,51.17800217047959,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,gerçek SOH (%),"[70, 75)",11,23.849349004481414,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,gerçek SOH (%),"[75, 80)",11,18.163117415196012,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,gerçek SOH (%),"[80, 85)",11,13.43544548429247,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,gerçek SOH (%),"[85, 90)",11,8.618299412378462,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,gerçek SOH (%),"[90, 95)",12,4.613273131406823,False
+cross_domain_mit_source__severson__to__calce,soh,ridge,common,gerçek SOH (%),"[95, 200)",13,2.2492012521339566,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[0, 70)",12,4.663330085264816,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[70, 75)",11,5.351974675273379,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",11,2.488089349747089,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",11,4.100189352510078,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",11,2.1878498726548576,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",12,2.5260319543862906,False
+cross_domain_mit_source__severson__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",13,1.6182092350186974,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[0, 70)",12,47.401541567748744,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[70, 75)",11,21.2030886143369,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[75, 80)",11,16.029220244736067,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[80, 85)",11,11.069834922804027,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[85, 90)",11,5.903739250647067,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[90, 95)",12,1.4190573361673737,False
+cross_domain_mit_source__severson__to__calce,soh,train_mean,common,gerçek SOH (%),"[95, 200)",13,5.019461433350009,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[0, 70)",12,47.60269549304067,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[70, 75)",11,22.28582390568116,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[75, 80)",11,17.395223563781748,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[80, 85)",11,12.94966983297672,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[85, 90)",11,8.686706311288345,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[90, 95)",12,4.940649120299867,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,common,gerçek SOH (%),"[95, 200)",13,2.3957177774186396,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[0, 70)",12,42.24436116473877,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[70, 75)",11,18.540867678038882,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",11,14.80893550295885,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",11,10.984155445284413,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",11,7.740162996044405,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",12,4.212339889830987,False
+cross_domain_mit_source__severson__to__calce,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",13,3.4485787556785343,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[0, 70)",24,40.800210144967366,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[70, 75)",15,24.771678286689983,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[75, 80)",16,19.482810919804038,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[80, 85)",20,14.889657322085274,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[85, 90)",20,10.023782141062846,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[90, 95)",14,5.8960717674729395,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,common,gerçek SOH (%),"[95, 200)",2,2.294500706093304,True
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[0, 70)",24,40.92594318721354,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[70, 75)",15,24.80486968516487,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",16,19.3895598457186,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",20,14.739272990453081,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",20,9.754565257424996,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",14,5.927083697197424,False
+cross_domain_mit_source__severson__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",2,2.5472696979560014,True
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[0, 70)",24,40.868571039158006,False
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[70, 75)",15,24.837555220829024,False
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[75, 80)",16,19.7205903726125,False
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[80, 85)",20,14.780026334312856,False
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[85, 90)",20,10.305949686709784,False
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[90, 95)",14,6.179425988289609,False
+cross_domain_mit_source__severson__to__nasa,soh,ridge,common,gerçek SOH (%),"[95, 200)",2,2.0761414250115595,True
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[0, 70)",24,1.2252744141447809,False
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[70, 75)",15,1.1100124999090788,False
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",16,0.9814284051654999,False
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",20,0.6885621916886285,False
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",20,0.9299641281829186,False
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",14,0.7690421653290904,False
+cross_domain_mit_source__severson__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",2,1.5558855185461262,True
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[0, 70)",24,37.27075684265278,False
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[70, 75)",15,21.230969903295954,False
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[75, 80)",16,16.033460756564278,False
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[80, 85)",20,11.102027631130138,False
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[85, 90)",20,5.941216221159339,False
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[90, 95)",14,2.1317295234781604,False
+cross_domain_mit_source__severson__to__nasa,soh,train_mean,common,gerçek SOH (%),"[95, 200)",2,4.6229727531953,True
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[0, 70)",24,40.88620526034923,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[70, 75)",15,24.911184369145378,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[75, 80)",16,19.597407788441757,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[80, 85)",20,14.667306803199956,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[85, 90)",20,10.14783268460077,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[90, 95)",14,6.175912022855408,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,common,gerçek SOH (%),"[95, 200)",2,2.361013530127406,True
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[0, 70)",24,37.48022182673734,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[70, 75)",15,21.398140967246643,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",16,15.953496027180496,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",20,10.870551718615912,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",20,5.895000889715513,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",14,2.814368577982245,False
+cross_domain_mit_source__severson__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",2,4.505711896938983,True
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[75, 80)",43,9.75000435653835,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[80, 85)",124,12.553527135548888,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[85, 90)",124,14.65334821328358,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[90, 95)",124,16.356992661875605,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[95, 200)",124,26.009491279991074,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[75, 80)",43,13.840621289902154,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[80, 85)",124,10.962524565487582,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[85, 90)",124,10.466324522666977,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[90, 95)",124,28.23508099181351,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[95, 200)",124,34.55408873227164,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",43,3.6462866578491977,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",124,3.320902941789615,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",124,8.940499174243005,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",124,16.78173082072412,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",124,21.17497203412027,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[75, 80)",43,10.864198989268022,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[80, 85)",124,10.688177678606182,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[85, 90)",124,17.143017017242663,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[90, 95)",124,22.127250885279253,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[95, 200)",124,23.03316139169548,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",43,0.17855184349638897,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",124,0.10767134985014996,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",124,0.07381001246742531,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",124,0.03670950268656115,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",124,0.021693776648341115,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[75, 80)",43,3.994528800808969,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[80, 85)",124,9.042718783025606,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[85, 90)",124,14.14649029401042,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[90, 95)",124,19.553770893857088,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[95, 200)",124,23.34921074366389,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[75, 80)",43,5.949121073536348,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[80, 85)",124,4.450668956359196,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[85, 90)",124,7.229148751779491,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[90, 95)",124,12.334879878416507,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[95, 200)",124,25.95382196165952,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[75, 80)",43,10.266869450971637,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[80, 85)",124,7.388140796576759,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[85, 90)",124,9.830933856680849,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[90, 95)",124,24.90831626577387,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[95, 200)",124,31.359671619369205,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",43,5.098292485444119,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",124,8.59787175798867,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",124,16.92378333914208,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",124,25.148700679794015,False
+cross_domain_zero_shot__calce+nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",124,25.796241260399086,False
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,gerçek SOH (%),"[0, 70)",24,38.739187305536475,False
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,gerçek SOH (%),"[70, 75)",15,22.47532377526352,False
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,gerçek SOH (%),"[75, 80)",16,16.93943196261593,False
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,gerçek SOH (%),"[80, 85)",20,11.888943788812576,False
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,gerçek SOH (%),"[85, 90)",20,6.744904082097743,False
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,gerçek SOH (%),"[90, 95)",14,4.144298557293954,False
+cross_domain_zero_shot__calce__to__nasa,soh,lstm,common,gerçek SOH (%),"[95, 200)",2,3.407907572845236,True
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,gerçek SOH (%),"[0, 70)",24,39.26575029557307,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,gerçek SOH (%),"[70, 75)",15,20.456351684239213,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,gerçek SOH (%),"[75, 80)",16,14.74921120868596,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,gerçek SOH (%),"[80, 85)",20,12.736460141126523,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,gerçek SOH (%),"[85, 90)",20,8.597771872710627,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,gerçek SOH (%),"[90, 95)",14,8.562714368213449,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,common,gerçek SOH (%),"[95, 200)",2,2.81804387428405,True
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[0, 70)",24,38.15289147868327,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[70, 75)",15,19.829172693834284,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",16,14.203666831065064,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",20,12.038646523374352,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",20,8.406772795556462,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",14,8.37686434303098,False
+cross_domain_zero_shot__calce__to__nasa,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",2,2.584160508866938,True
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,gerçek SOH (%),"[0, 70)",24,39.69249565029881,False
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,gerçek SOH (%),"[70, 75)",15,23.03543432127418,False
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,gerçek SOH (%),"[75, 80)",16,17.662260680090004,False
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,gerçek SOH (%),"[80, 85)",20,12.560189343147094,False
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,gerçek SOH (%),"[85, 90)",20,6.0975544795181245,False
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,gerçek SOH (%),"[90, 95)",14,5.390671684348017,False
+cross_domain_zero_shot__calce__to__nasa,soh,ridge,common,gerçek SOH (%),"[95, 200)",2,3.174610767182576,True
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[0, 70)",24,1.2252744141447809,False
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[70, 75)",15,1.1100124999090788,False
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",16,0.9814284051654999,False
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",20,0.6885621916886285,False
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",20,0.9299641281829186,False
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",14,0.7690421653290904,False
+cross_domain_zero_shot__calce__to__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",2,1.5558855185461262,True
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,gerçek SOH (%),"[0, 70)",24,25.599679922279247,False
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,gerçek SOH (%),"[70, 75)",15,9.559892982922417,False
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,gerçek SOH (%),"[75, 80)",16,4.36238383619074,False
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,gerçek SOH (%),"[80, 85)",20,1.2827147692609882,False
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,gerçek SOH (%),"[85, 90)",20,5.729860699214198,False
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,gerçek SOH (%),"[90, 95)",14,9.63701846832081,False
+cross_domain_zero_shot__calce__to__nasa,soh,train_mean,common,gerçek SOH (%),"[95, 200)",2,16.29404967356884,True
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,gerçek SOH (%),"[0, 70)",24,41.31728604400753,False
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,gerçek SOH (%),"[70, 75)",15,24.566453713027233,False
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,gerçek SOH (%),"[75, 80)",16,18.918438629282594,False
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,gerçek SOH (%),"[80, 85)",20,14.231627618118251,False
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,gerçek SOH (%),"[85, 90)",20,8.543001917969578,False
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,gerçek SOH (%),"[90, 95)",14,7.096921023966341,False
+cross_domain_zero_shot__calce__to__nasa,soh,transformer,common,gerçek SOH (%),"[95, 200)",2,4.752179907952708,True
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,gerçek SOH (%),"[0, 70)",24,37.83924968839008,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,gerçek SOH (%),"[70, 75)",15,20.156074935969944,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,gerçek SOH (%),"[75, 80)",16,14.655540085490216,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,gerçek SOH (%),"[80, 85)",20,13.12077433856554,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,gerçek SOH (%),"[85, 90)",20,9.263128384838732,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,gerçek SOH (%),"[90, 95)",14,9.046334259161792,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,common,gerçek SOH (%),"[95, 200)",2,2.693578424621025,True
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[0, 70)",24,36.212683173416245,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[70, 75)",15,18.386753666234142,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",16,13.78046220952797,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",20,11.231257858764259,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",20,8.422244957566154,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",14,8.506422444728802,False
+cross_domain_zero_shot__calce__to__nasa,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",2,2.5637702474562927,True
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,gerçek SOH (%),"[75, 80)",43,14.960712211922674,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,gerçek SOH (%),"[80, 85)",124,8.858902249905654,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,gerçek SOH (%),"[85, 90)",124,5.949236064361913,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,gerçek SOH (%),"[90, 95)",124,4.818249333032134,False
+cross_domain_zero_shot__calce__to__severson,soh,lstm,common,gerçek SOH (%),"[95, 200)",124,3.4300861115292527,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,gerçek SOH (%),"[75, 80)",43,6.338465223835299,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,gerçek SOH (%),"[80, 85)",124,4.928787133561777,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,gerçek SOH (%),"[85, 90)",124,8.437469184438775,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,gerçek SOH (%),"[90, 95)",124,11.513198118302068,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,common,gerçek SOH (%),"[95, 200)",124,6.04971423043764,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",43,7.05651344353807,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",124,4.26509496597131,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",124,7.488651688207146,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",124,10.949592989128256,False
+cross_domain_zero_shot__calce__to__severson,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",124,6.938424308709955,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,gerçek SOH (%),"[75, 80)",43,102.47504399123406,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,gerçek SOH (%),"[80, 85)",124,28.943967248226485,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,gerçek SOH (%),"[85, 90)",124,9.792318328105805,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,gerçek SOH (%),"[90, 95)",124,4.924177662435911,False
+cross_domain_zero_shot__calce__to__severson,soh,ridge,common,gerçek SOH (%),"[95, 200)",124,3.604512867269748,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",43,0.17855184349638897,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",124,0.10767134985014996,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",124,0.07381001246742531,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",124,0.03670950268656115,False
+cross_domain_zero_shot__calce__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",124,0.021693776648341115,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,gerçek SOH (%),"[75, 80)",43,4.392464256259155,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,gerçek SOH (%),"[80, 85)",124,1.3543606914654263,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,gerçek SOH (%),"[85, 90)",124,5.759497236942296,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,gerçek SOH (%),"[90, 95)",124,11.166777836788961,False
+cross_domain_zero_shot__calce__to__severson,soh,train_mean,common,gerçek SOH (%),"[95, 200)",124,14.962217686595766,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,gerçek SOH (%),"[75, 80)",43,17.48888156982603,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,gerçek SOH (%),"[80, 85)",124,9.966179754720839,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,gerçek SOH (%),"[85, 90)",124,6.349448754676069,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,gerçek SOH (%),"[90, 95)",124,4.643911532655373,False
+cross_domain_zero_shot__calce__to__severson,soh,transformer,common,gerçek SOH (%),"[95, 200)",124,1.922498818509569,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,gerçek SOH (%),"[75, 80)",43,3.832616728315097,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,gerçek SOH (%),"[80, 85)",124,5.9013010884981645,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,gerçek SOH (%),"[85, 90)",124,13.48383465129642,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,gerçek SOH (%),"[90, 95)",124,12.595302127564198,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,common,gerçek SOH (%),"[95, 200)",124,7.05999480600503,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",43,4.388296776412772,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",124,13.832148727579082,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",124,17.29693036003674,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",124,12.96068035325322,False
+cross_domain_zero_shot__calce__to__severson,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",124,5.282374164134477,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,gerçek SOH (%),"[0, 70)",12,27.66918224061646,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,gerçek SOH (%),"[70, 75)",11,2.594676222796888,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,gerçek SOH (%),"[75, 80)",11,4.341725551179318,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,gerçek SOH (%),"[80, 85)",11,9.11539910916865,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,gerçek SOH (%),"[85, 90)",11,14.356569476844495,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,gerçek SOH (%),"[90, 95)",12,18.378997483445,False
+cross_domain_zero_shot__nasa__to__calce,soh,lstm,common,gerçek SOH (%),"[95, 200)",13,23.770490485915385,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,gerçek SOH (%),"[0, 70)",12,21.23903173532266,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,gerçek SOH (%),"[70, 75)",11,6.293775633750343,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,gerçek SOH (%),"[75, 80)",11,11.76088274108709,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,gerçek SOH (%),"[80, 85)",11,16.02944881804082,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,gerçek SOH (%),"[85, 90)",11,20.531056148984117,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,gerçek SOH (%),"[90, 95)",12,24.362999935316925,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,common,gerçek SOH (%),"[95, 200)",13,23.113579222313255,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,gerçek SOH (%),"[0, 70)",12,23.990208815889424,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,gerçek SOH (%),"[70, 75)",11,2.4814671052328703,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",11,7.372564793956348,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",11,11.994203301984383,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",11,17.247889612296152,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",12,21.832224799736323,False
+cross_domain_zero_shot__nasa__to__calce,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",13,22.51991657515899,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,gerçek SOH (%),"[0, 70)",12,117.51445993433101,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,gerçek SOH (%),"[70, 75)",11,50.61796334388358,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,gerçek SOH (%),"[75, 80)",11,38.3689191038308,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,gerçek SOH (%),"[80, 85)",11,26.64408740919296,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,gerçek SOH (%),"[85, 90)",11,13.46506339618829,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,gerçek SOH (%),"[90, 95)",12,8.250912454701526,False
+cross_domain_zero_shot__nasa__to__calce,soh,ridge,common,gerçek SOH (%),"[95, 200)",13,23.061499720771515,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[0, 70)",12,4.663330085264816,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[70, 75)",11,5.351974675273379,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",11,2.488089349747089,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",11,4.100189352510078,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",11,2.1878498726548576,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",12,2.5260319543862906,False
+cross_domain_zero_shot__nasa__to__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",13,1.6182092350186974,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,gerçek SOH (%),"[0, 70)",12,24.136680127310452,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,gerçek SOH (%),"[70, 75)",11,2.07741635314715,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,gerçek SOH (%),"[75, 80)",11,7.23564119570223,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,gerçek SOH (%),"[80, 85)",11,12.195026517634268,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,gerçek SOH (%),"[85, 90)",11,17.361122189791228,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,gerçek SOH (%),"[90, 95)",12,22.179666474109432,False
+cross_domain_zero_shot__nasa__to__calce,soh,train_mean,common,gerçek SOH (%),"[95, 200)",13,28.28432287378831,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,gerçek SOH (%),"[0, 70)",12,29.547477490954225,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,gerçek SOH (%),"[70, 75)",11,3.473155580225462,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,gerçek SOH (%),"[75, 80)",11,2.922487992139751,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,gerçek SOH (%),"[80, 85)",11,7.537776404623528,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,gerçek SOH (%),"[85, 90)",11,12.650850937662145,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,gerçek SOH (%),"[90, 95)",12,17.182227711498328,False
+cross_domain_zero_shot__nasa__to__calce,soh,transformer,common,gerçek SOH (%),"[95, 200)",13,21.415502076623348,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,gerçek SOH (%),"[0, 70)",12,22.78735477579897,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,gerçek SOH (%),"[70, 75)",11,7.63280240179999,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,gerçek SOH (%),"[75, 80)",11,13.26435912437416,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,gerçek SOH (%),"[80, 85)",11,16.354277877721255,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,gerçek SOH (%),"[85, 90)",11,19.97145543494452,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,gerçek SOH (%),"[90, 95)",12,21.39485118424864,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,common,gerçek SOH (%),"[95, 200)",13,21.641169206662678,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,gerçek SOH (%),"[0, 70)",12,15.66787954405769,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,gerçek SOH (%),"[70, 75)",11,17.44498977724567,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",11,23.237452371817536,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",11,27.882030756254046,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",11,33.39314925297222,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",12,37.99606056256937,False
+cross_domain_zero_shot__nasa__to__calce,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",13,39.89315499943554,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[75, 80)",43,7.023929237038685,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[80, 85)",124,9.255367810101005,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[85, 90)",124,14.1832977467769,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[90, 95)",124,19.532181180993394,False
+cross_domain_zero_shot__nasa__to__severson,soh,lstm,common,gerçek SOH (%),"[95, 200)",124,26.508652584294683,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[75, 80)",43,20.45250241371844,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[80, 85)",124,23.1069350936644,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[85, 90)",124,24.08169407598258,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[90, 95)",124,32.309846552544485,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,common,gerçek SOH (%),"[95, 200)",124,34.76833247360817,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",43,2.296573390580753,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",124,6.311362533268797,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",124,11.211610461554102,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",124,19.315569856980517,False
+cross_domain_zero_shot__nasa__to__severson,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",124,25.254681362790585,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[75, 80)",43,220.07581049075998,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[80, 85)",124,60.808759751650776,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[85, 90)",124,25.585478400042973,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[90, 95)",124,17.826311482162577,False
+cross_domain_zero_shot__nasa__to__severson,soh,ridge,common,gerçek SOH (%),"[95, 200)",124,29.77305730692118,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",43,0.17855184349638897,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",124,0.10767134985014996,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",124,0.07381001246742531,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",124,0.03670950268656115,False
+cross_domain_zero_shot__nasa__to__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",124,0.021693776648341115,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[75, 80)",43,7.201320263805603,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[80, 85)",124,12.24951024602224,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[85, 90)",124,17.353281757007057,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[90, 95)",124,22.76056235685372,False
+cross_domain_zero_shot__nasa__to__severson,soh,train_mean,common,gerçek SOH (%),"[95, 200)",124,26.556002206660523,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[75, 80)",43,14.908083257637795,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[80, 85)",124,10.89799335734043,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[85, 90)",124,13.891580260800408,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[90, 95)",124,18.241624179461514,False
+cross_domain_zero_shot__nasa__to__severson,soh,transformer,common,gerçek SOH (%),"[95, 200)",124,26.800490898961055,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[75, 80)",43,16.874456049884586,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[80, 85)",124,13.960201927352639,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[85, 90)",124,16.863355482255002,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[90, 95)",124,29.16626980182821,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,common,gerçek SOH (%),"[95, 200)",124,34.24437825794926,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",43,3.525464641426544,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",124,4.921060508797862,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",124,8.50020490348525,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",124,19.99415398168215,False
+cross_domain_zero_shot__nasa__to__severson,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",124,26.65102367747586,False
+in_domain__calce,soh,random_forest,common,gerçek SOH (%),"[0, 70)",12,9.571395387652483,False
+in_domain__calce,soh,random_forest,common,gerçek SOH (%),"[70, 75)",11,9.577133912220708,False
+in_domain__calce,soh,random_forest,common,gerçek SOH (%),"[75, 80)",11,5.872874384761196,False
+in_domain__calce,soh,random_forest,common,gerçek SOH (%),"[80, 85)",11,4.875603299678803,False
+in_domain__calce,soh,random_forest,common,gerçek SOH (%),"[85, 90)",11,3.356739228271151,False
+in_domain__calce,soh,random_forest,common,gerçek SOH (%),"[90, 95)",12,3.2648944158304403,False
+in_domain__calce,soh,random_forest,common,gerçek SOH (%),"[95, 200)",13,4.290474480633845,False
+in_domain__calce,soh,random_forest,extended,gerçek SOH (%),"[0, 70)",12,9.022271190025654,False
+in_domain__calce,soh,random_forest,extended,gerçek SOH (%),"[70, 75)",11,9.095165311632709,False
+in_domain__calce,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",11,5.58831227120258,False
+in_domain__calce,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",11,4.747909876683521,False
+in_domain__calce,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",11,3.1015072684595384,False
+in_domain__calce,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",12,3.410098762734651,False
+in_domain__calce,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",13,4.373356032888913,False
+in_domain__calce,soh,ridge,common,gerçek SOH (%),"[0, 70)",12,10.23429398702468,False
+in_domain__calce,soh,ridge,common,gerçek SOH (%),"[70, 75)",11,6.27144065413651,False
+in_domain__calce,soh,ridge,common,gerçek SOH (%),"[75, 80)",11,4.691340009481254,False
+in_domain__calce,soh,ridge,common,gerçek SOH (%),"[80, 85)",11,5.735289712058696,False
+in_domain__calce,soh,ridge,common,gerçek SOH (%),"[85, 90)",11,6.117697850643363,False
+in_domain__calce,soh,ridge,common,gerçek SOH (%),"[90, 95)",12,6.801419025603747,False
+in_domain__calce,soh,ridge,common,gerçek SOH (%),"[95, 200)",13,8.00463625998661,False
+in_domain__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[0, 70)",12,4.663330085264816,False
+in_domain__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[70, 75)",11,5.35197467527338,False
+in_domain__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",11,2.4880893497470886,False
+in_domain__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",11,4.100189352510077,False
+in_domain__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",11,2.187849872654858,False
+in_domain__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",12,2.5260319543862915,False
+in_domain__calce,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",13,1.6182092350186976,False
+in_domain__calce,soh,train_mean,common,gerçek SOH (%),"[0, 70)",12,36.2546020734871,False
+in_domain__calce,soh,train_mean,common,gerçek SOH (%),"[70, 75)",11,10.062452588550165,False
+in_domain__calce,soh,train_mean,common,gerçek SOH (%),"[75, 80)",11,4.809662849041709,False
+in_domain__calce,soh,train_mean,common,gerçek SOH (%),"[80, 85)",11,1.4437027608740112,False
+in_domain__calce,soh,train_mean,common,gerçek SOH (%),"[85, 90)",11,5.575991243692133,False
+in_domain__calce,soh,train_mean,common,gerçek SOH (%),"[90, 95)",12,10.343957103385346,False
+in_domain__calce,soh,train_mean,common,gerçek SOH (%),"[95, 200)",13,16.570414255631537,False
+in_domain__calce,soh,xgboost,common,gerçek SOH (%),"[0, 70)",12,9.678383298599849,False
+in_domain__calce,soh,xgboost,common,gerçek SOH (%),"[70, 75)",11,10.153564872324909,False
+in_domain__calce,soh,xgboost,common,gerçek SOH (%),"[75, 80)",11,7.457513091663873,False
+in_domain__calce,soh,xgboost,common,gerçek SOH (%),"[80, 85)",11,5.4838626185597965,False
+in_domain__calce,soh,xgboost,common,gerçek SOH (%),"[85, 90)",11,3.4261965625328976,False
+in_domain__calce,soh,xgboost,common,gerçek SOH (%),"[90, 95)",12,3.722314095280937,False
+in_domain__calce,soh,xgboost,common,gerçek SOH (%),"[95, 200)",13,3.7789756198513866,False
+in_domain__calce,soh,xgboost,extended,gerçek SOH (%),"[0, 70)",12,8.997622483687707,False
+in_domain__calce,soh,xgboost,extended,gerçek SOH (%),"[70, 75)",11,8.936914819928964,False
+in_domain__calce,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",11,6.666872053109038,False
+in_domain__calce,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",11,5.226436618481208,False
+in_domain__calce,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",11,3.3667533879618237,False
+in_domain__calce,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",12,4.154027284420902,False
+in_domain__calce,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",13,4.3682625791910565,False
+in_domain__nasa,soh,random_forest,common,gerçek SOH (%),"[0, 70)",24,9.813163459096069,False
+in_domain__nasa,soh,random_forest,common,gerçek SOH (%),"[70, 75)",15,6.109776277539347,False
+in_domain__nasa,soh,random_forest,common,gerçek SOH (%),"[75, 80)",16,4.7859267547421105,False
+in_domain__nasa,soh,random_forest,common,gerçek SOH (%),"[80, 85)",20,7.832041939589735,False
+in_domain__nasa,soh,random_forest,common,gerçek SOH (%),"[85, 90)",20,4.959934394026169,False
+in_domain__nasa,soh,random_forest,common,gerçek SOH (%),"[90, 95)",14,4.531029946498547,False
+in_domain__nasa,soh,random_forest,common,gerçek SOH (%),"[95, 200)",2,10.657067519610834,True
+in_domain__nasa,soh,random_forest,extended,gerçek SOH (%),"[0, 70)",24,9.245314327062252,False
+in_domain__nasa,soh,random_forest,extended,gerçek SOH (%),"[70, 75)",15,5.740381033650024,False
+in_domain__nasa,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",16,5.987907536191254,False
+in_domain__nasa,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",20,9.131573961144124,False
+in_domain__nasa,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",20,6.8760940900514225,False
+in_domain__nasa,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",14,6.426885483983296,False
+in_domain__nasa,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",2,11.893808077398754,True
+in_domain__nasa,soh,ridge,common,gerçek SOH (%),"[0, 70)",24,11.513608355166864,False
+in_domain__nasa,soh,ridge,common,gerçek SOH (%),"[70, 75)",15,7.3088001284067525,False
+in_domain__nasa,soh,ridge,common,gerçek SOH (%),"[75, 80)",16,11.936023131470655,False
+in_domain__nasa,soh,ridge,common,gerçek SOH (%),"[80, 85)",20,14.881303851736126,False
+in_domain__nasa,soh,ridge,common,gerçek SOH (%),"[85, 90)",20,14.454166690575567,False
+in_domain__nasa,soh,ridge,common,gerçek SOH (%),"[90, 95)",14,18.799320275739422,False
+in_domain__nasa,soh,ridge,common,gerçek SOH (%),"[95, 200)",2,23.526253025739063,True
+in_domain__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[0, 70)",24,1.2252744141447809,False
+in_domain__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[70, 75)",15,1.1100124999090786,False
+in_domain__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",16,0.9814284051654999,False
+in_domain__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",20,0.6885621916886285,False
+in_domain__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",20,0.9299641281829186,False
+in_domain__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",14,0.7690421653290904,False
+in_domain__nasa,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",2,1.5558855185461262,True
+in_domain__nasa,soh,train_mean,common,gerçek SOH (%),"[0, 70)",24,14.06125279767797,False
+in_domain__nasa,soh,train_mean,common,gerçek SOH (%),"[70, 75)",15,2.028484025030026,False
+in_domain__nasa,soh,train_mean,common,gerçek SOH (%),"[75, 80)",16,7.115775100052204,False
+in_domain__nasa,soh,train_mean,common,gerçek SOH (%),"[80, 85)",20,12.047376512021716,False
+in_domain__nasa,soh,train_mean,common,gerçek SOH (%),"[85, 90)",20,17.265604797029233,False
+in_domain__nasa,soh,train_mean,common,gerçek SOH (%),"[90, 95)",14,21.100891263560374,False
+in_domain__nasa,soh,train_mean,common,gerçek SOH (%),"[95, 200)",2,28.08759957289151,True
+in_domain__nasa,soh,xgboost,common,gerçek SOH (%),"[0, 70)",24,9.697934204207924,False
+in_domain__nasa,soh,xgboost,common,gerçek SOH (%),"[70, 75)",15,6.141973198549315,False
+in_domain__nasa,soh,xgboost,common,gerçek SOH (%),"[75, 80)",16,5.055505175086977,False
+in_domain__nasa,soh,xgboost,common,gerçek SOH (%),"[80, 85)",20,7.444022538037418,False
+in_domain__nasa,soh,xgboost,common,gerçek SOH (%),"[85, 90)",20,4.570209062468738,False
+in_domain__nasa,soh,xgboost,common,gerçek SOH (%),"[90, 95)",14,3.642053308183822,False
+in_domain__nasa,soh,xgboost,common,gerçek SOH (%),"[95, 200)",2,7.78295616021324,True
+in_domain__nasa,soh,xgboost,extended,gerçek SOH (%),"[0, 70)",24,9.488317346320109,False
+in_domain__nasa,soh,xgboost,extended,gerçek SOH (%),"[70, 75)",15,5.24017726827083,False
+in_domain__nasa,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",16,5.4006241197766265,False
+in_domain__nasa,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",20,9.114535582337446,False
+in_domain__nasa,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",20,6.9775609012433,False
+in_domain__nasa,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",14,4.124568815561868,False
+in_domain__nasa,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",2,7.734976594995848,True
+in_domain__severson,soh,random_forest,common,gerçek SOH (%),"[75, 80)",43,0.5042740332586321,False
+in_domain__severson,soh,random_forest,common,gerçek SOH (%),"[80, 85)",124,0.7242789053543874,False
+in_domain__severson,soh,random_forest,common,gerçek SOH (%),"[85, 90)",124,1.240337682922688,False
+in_domain__severson,soh,random_forest,common,gerçek SOH (%),"[90, 95)",124,1.1068983113604827,False
+in_domain__severson,soh,random_forest,common,gerçek SOH (%),"[95, 200)",124,0.7755412394135945,False
+in_domain__severson,soh,random_forest,extended,gerçek SOH (%),"[75, 80)",43,0.5240955628013471,False
+in_domain__severson,soh,random_forest,extended,gerçek SOH (%),"[80, 85)",124,0.730001388471209,False
+in_domain__severson,soh,random_forest,extended,gerçek SOH (%),"[85, 90)",124,1.1473247210787891,False
+in_domain__severson,soh,random_forest,extended,gerçek SOH (%),"[90, 95)",124,1.0111501091720505,False
+in_domain__severson,soh,random_forest,extended,gerçek SOH (%),"[95, 200)",124,0.6447150977257825,False
+in_domain__severson,soh,ridge,common,gerçek SOH (%),"[75, 80)",43,2.8970533865146666,False
+in_domain__severson,soh,ridge,common,gerçek SOH (%),"[80, 85)",124,5.142741781907373,False
+in_domain__severson,soh,ridge,common,gerçek SOH (%),"[85, 90)",124,3.6034450330792334,False
+in_domain__severson,soh,ridge,common,gerçek SOH (%),"[90, 95)",124,2.109318074451333,False
+in_domain__severson,soh,ridge,common,gerçek SOH (%),"[95, 200)",124,1.6527931056171357,False
+in_domain__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[75, 80)",43,0.17855184349638897,False
+in_domain__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[80, 85)",124,0.10767134985014995,False
+in_domain__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[85, 90)",124,0.07381001246742531,False
+in_domain__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[90, 95)",124,0.03670950268656115,False
+in_domain__severson,soh,soh_persistence_ref,history,gerçek SOH (%),"[95, 200)",124,0.021693776648341115,False
+in_domain__severson,soh,train_mean,common,gerçek SOH (%),"[75, 80)",43,16.07045220843857,False
+in_domain__severson,soh,train_mean,common,gerçek SOH (%),"[80, 85)",124,11.010989917568347,False
+in_domain__severson,soh,train_mean,common,gerçek SOH (%),"[85, 90)",124,5.908711924746335,False
+in_domain__severson,soh,train_mean,common,gerçek SOH (%),"[90, 95)",124,1.1517376063252505,False
+in_domain__severson,soh,train_mean,common,gerçek SOH (%),"[95, 200)",124,3.2974509978253,False
+in_domain__severson,soh,xgboost,common,gerçek SOH (%),"[75, 80)",43,0.8759912485295217,False
+in_domain__severson,soh,xgboost,common,gerçek SOH (%),"[80, 85)",124,0.7335596138128556,False
+in_domain__severson,soh,xgboost,common,gerçek SOH (%),"[85, 90)",124,1.2379626054856687,False
+in_domain__severson,soh,xgboost,common,gerçek SOH (%),"[90, 95)",124,1.1405018587686637,False
+in_domain__severson,soh,xgboost,common,gerçek SOH (%),"[95, 200)",124,0.7504748933604163,False
+in_domain__severson,soh,xgboost,extended,gerçek SOH (%),"[75, 80)",43,0.6449104103938661,False
+in_domain__severson,soh,xgboost,extended,gerçek SOH (%),"[80, 85)",124,0.7453150114418933,False
+in_domain__severson,soh,xgboost,extended,gerçek SOH (%),"[85, 90)",124,1.212542984917229,False
+in_domain__severson,soh,xgboost,extended,gerçek SOH (%),"[90, 95)",124,1.0163832649609748,False
+in_domain__severson,soh,xgboost,extended,gerçek SOH (%),"[95, 200)",124,0.6472872521703235,False

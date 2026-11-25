@@ -1,0 +1,68 @@
+{
+  "scenario": "cross_domain_zero_shot__nasa__to__calce",
+  "family": "cross_domain_zero_shot",
+  "split_id": "7f6ef17673d5b07f",
+  "fold": 0,
+  "sources": [
+    "nasa"
+  ],
+  "target": "calce",
+  "generated_utc": "2026-11-25T12:28:06Z",
+  "eda_config_hash": "c9725a0d711d8823",
+  "target_config": {
+    "q_ref_method": "nominal",
+    "eol_threshold_pct": 80.0,
+    "persistence": 3,
+    "early_reference_cycles": 5,
+    "min_reference_cycles": 3,
+    "early_life_cycles": 100,
+    "soh_min_pct": 5.0,
+    "soh_max_pct": 115.0,
+    "spike_tol_pct": 15.0
+  },
+  "quality_thresholds": {
+    "min_valid_cycles": 20,
+    "max_missing_capacity_frac": 0.1,
+    "max_flagged_cycle_frac": 0.2,
+    "sampling_gap_factor": 10.0
+  },
+  "exclusion_policy": "report_only",
+  "access_log": [
+    "train",
+    "validation",
+    "train",
+    "validation",
+    "train",
+    "validation"
+  ],
+  "test_accessed": false,
+  "target_labels_read": false,
+  "cells_by_role": {
+    "train": 27,
+    "validation": 7
+  },
+  "split_cells_missing_in_data": [],
+  "decisions": [
+    {
+      "id": "EDA-001",
+      "date": "2026-11-24",
+      "decision": "EDA aşamasında hiçbir hücre dışlanmaz; eşik ihlalleri uyarı olarak raporlanır.",
+      "rationale": "İyi sonuç için hücre eleme yapılmaması (#10); dışlamalar önceden yazılmış kurallarla yapılır.",
+      "based_on": "documentation"
+    },
+    {
+      "id": "EDA-002",
+      "date": "2026-11-24",
+      "decision": "Kapasite (charge/discharge_capacity_Ah) yalnız etiket kaynağıdır; kapsam tablolarında kullanılmaz.",
+      "rationale": "Hedef sızıntısını önlemek (#8, #11).",
+      "based_on": "documentation"
+    },
+    {
+      "id": "EDA-003",
+      "date": "2026-11-24",
+      "decision": "Kimya, biçim, sıcaklık ve şarj/deşarj rejimi veri setiyle birlikte değiştiği için veri setleri arası farklar tek bir etkene atfedilmez.",
+      "rationale": "Karışıklık tablosu (coverage/confounding.md) bu etkenlerin veri seti kimliğinden ayrıştırılamadığını gösterir.",
+      "based_on": "metadata"
+    }
+  ]
+}

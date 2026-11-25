@@ -1,0 +1,80 @@
+{
+  "rows": 110468,
+  "cells": 171,
+  "datasets": [
+    "calce",
+    "nasa",
+    "severson"
+  ],
+  "target_config": {
+    "q_ref_method": "nominal",
+    "eol_threshold_pct": 80.0,
+    "persistence": 3,
+    "early_reference_cycles": 5,
+    "min_reference_cycles": 3,
+    "early_life_cycles": 100,
+    "soh_min_pct": 5.0,
+    "soh_max_pct": 115.0,
+    "spike_tol_pct": 15.0
+  },
+  "feature_sets": {
+    "common": [
+      "age__cycles",
+      "charge_time_s__rel",
+      "charge_time_s__rel_mean10",
+      "charge_time_s__rel_slope20",
+      "charge_time_s__rel_delta20",
+      "charge_time_s__missing"
+    ],
+    "extended": [
+      "age__cycles",
+      "charge_time_s__rel",
+      "charge_time_s__rel_mean10",
+      "charge_time_s__rel_slope20",
+      "charge_time_s__rel_delta20",
+      "charge_time_s__missing",
+      "temperature_mean_C__delta",
+      "temperature_mean_C__delta_mean10",
+      "temperature_max_C__delta",
+      "temperature_max_C__delta_mean10",
+      "resistance_dc_pulse__rel",
+      "resistance_eis_re__rel",
+      "resistance_eis_rct__rel"
+    ],
+    "history": [
+      "age__cycles",
+      "charge_time_s__rel",
+      "charge_time_s__rel_mean10",
+      "charge_time_s__rel_slope20",
+      "charge_time_s__rel_delta20",
+      "charge_time_s__missing",
+      "discharge_capacity_Ah__soh",
+      "discharge_capacity_Ah__soh_lag1",
+      "discharge_capacity_Ah__soh_mean10",
+      "discharge_capacity_Ah__slope20",
+      "discharge_capacity_Ah__slope50",
+      "discharge_capacity_Ah__drop"
+    ],
+    "history_extended": [
+      "age__cycles",
+      "charge_time_s__rel",
+      "charge_time_s__rel_mean10",
+      "charge_time_s__rel_slope20",
+      "charge_time_s__rel_delta20",
+      "charge_time_s__missing",
+      "temperature_mean_C__delta",
+      "temperature_mean_C__delta_mean10",
+      "temperature_max_C__delta",
+      "temperature_max_C__delta_mean10",
+      "resistance_dc_pulse__rel",
+      "resistance_eis_re__rel",
+      "resistance_eis_rct__rel",
+      "discharge_capacity_Ah__soh",
+      "discharge_capacity_Ah__soh_lag1",
+      "discharge_capacity_Ah__soh_mean10",
+      "discharge_capacity_Ah__slope20",
+      "discharge_capacity_Ah__slope50",
+      "discharge_capacity_Ah__drop"
+    ]
+  }
+}

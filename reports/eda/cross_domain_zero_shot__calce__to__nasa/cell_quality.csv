@@ -1,0 +1,14 @@
+dataset_id,cell_id,cycles,valid_label_cycles,missing_capacity_frac,flagged_cycle_frac,warnings,action
+calce,CS2_25,6607,68,0.0,0.9897078855759044,bayraklı döngü oranı 0.99 > 0.2,"rapor edildi, dışlanmadı"
+calce,CS2_33,866,862,0.0,0.03002309468822171,,
+calce,CS2_34,776,773,0.0,0.02190721649484536,,
+calce,CS2_35,882,880,0.0,0.023809523809523808,,
+calce,CS2_36,973,970,0.0,0.023638232271325797,,
+calce,CS2_37,1038,1036,0.0,0.019267822736030827,,
+calce,CS2_5,6971,70,0.0,0.9901018505235978,bayraklı döngü oranı 0.99 > 0.2,"rapor edildi, dışlanmadı"
+calce,CS2_6,6306,65,0.0,0.9896923564858865,bayraklı döngü oranı 0.99 > 0.2,"rapor edildi, dışlanmadı"
+calce,CS2_7,1118,101,0.0,0.909660107334526,bayraklı döngü oranı 0.91 > 0.2,"rapor edildi, dışlanmadı"
+calce,CS2_9,1182,1174,0.0,0.15228426395939088,,
+calce,CS2_24,5038,52,0.0,0.9896784438269154,bayraklı döngü oranı 0.99 > 0.2,"rapor edildi, dışlanmadı"
+calce,CS2_3,1584,1025,0.0,0.7045454545454546,bayraklı döngü oranı 0.70 > 0.2,"rapor edildi, dışlanmadı"
+calce,CS2_38,1028,1025,0.0,0.030155642023346304,,

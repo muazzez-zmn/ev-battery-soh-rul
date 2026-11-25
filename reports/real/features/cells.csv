@@ -1,0 +1,172 @@
+dataset_id,cell_id,chemistry,nominal_capacity_Ah,form_factor,manufacturer_model,batch_id,protocol,ambient_temperature_C,source_files,notes
+nasa,B0005,,2.0,cylindrical_18650,,nasa_arc_fy08q4,discharge_cc_2A_to_2.7V;charge_cc_1.5A_to_4.2V_cv_to_20mA,24.0,nasa_B0005,Koşullar NASA README'den (doğrulanmış kapsam #5).
+nasa,B0006,,2.0,cylindrical_18650,,nasa_arc_fy08q4,discharge_cc_2A_to_2.5V;charge_cc_1.5A_to_4.2V_cv_to_20mA,24.0,nasa_B0006,Koşullar NASA README'den (doğrulanmış kapsam #5).
+nasa,B0007,,2.0,cylindrical_18650,,nasa_arc_fy08q4,discharge_cc_2A_to_2.2V;charge_cc_1.5A_to_4.2V_cv_to_20mA,24.0,nasa_B0007,Koşullar NASA README'den (doğrulanmış kapsam #5).
+nasa,B0018,,2.0,cylindrical_18650,,nasa_arc_fy08q4,discharge_cc_2A_to_2.5V;charge_cc_1.5A_to_4.2V_cv_to_20mA,24.0,nasa_B0018,Koşullar NASA README'den (doğrulanmış kapsam #5).
+nasa,B0025,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_1.6704V,24.0,nasa_B0025,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0026,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_1.7731V,24.0,nasa_B0026,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0027,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_2.3783V,24.0,nasa_B0027,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0028,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_2.0A_min_2.5306V,24.0,nasa_B0028,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0029,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_1.8V,43.0,nasa_B0029,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0030,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_1.9167V,43.0,nasa_B0030,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0031,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_2.3048V,43.0,nasa_B0031,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0032,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_2.6028V,43.0,nasa_B0032,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0033,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_0.9861V,24.0,nasa_B0033,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0034,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_1.9435V,24.0,nasa_B0034,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0036,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_2.0A_min_2.6025V,24.0,nasa_B0036,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0038,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_1.0A_min_2.0028V,,nasa_B0038,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0039,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_1.0A_min_2.4193V,,nasa_B0039,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0040,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_1.0A_min_1.749V,,nasa_B0040,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0041,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_4.0A_min_1.7506V,4.0,nasa_B0041,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0042,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_2.0A_min_1.9973V,,nasa_B0042,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0043,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_2.0A_min_2.2201V,,nasa_B0043,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0044,,2.0,cylindrical_18650,,nasa_arc_25_44,inferred:discharge_2.0A_min_2.4477V,,nasa_B0044,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0045,,2.0,cylindrical_18650,,nasa_arc_45_48,inferred:discharge_1.0A_min_1.9641V,4.0,nasa_B0045,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0046,,2.0,cylindrical_18650,,nasa_arc_45_48,inferred:discharge_1.0A_min_2.1449V,4.0,nasa_B0046,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0047,,2.0,cylindrical_18650,,nasa_arc_45_48,inferred:discharge_1.0A_min_2.4655V,4.0,nasa_B0047,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0048,,2.0,cylindrical_18650,,nasa_arc_45_48,inferred:discharge_1.0A_min_2.6767V,4.0,nasa_B0048,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0049,,2.0,cylindrical_18650,,nasa_arc_49_52,inferred:discharge_2.0A_min_1.9714V,4.0,nasa_B0049,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0050,,2.0,cylindrical_18650,,nasa_arc_49_52,inferred:discharge_2.0A_min_0.1927V,4.0,nasa_B0050,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0051,,2.0,cylindrical_18650,,nasa_arc_49_52,inferred:discharge_2.0A_min_2.4694V,4.0,nasa_B0051,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0052,,2.0,cylindrical_18650,,nasa_arc_49_52,inferred:discharge_2.0A_min_0.2268V,4.0,nasa_B0052,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0053,,2.0,cylindrical_18650,,nasa_arc_53_56,inferred:discharge_2.0A_min_1.9334V,4.0,nasa_B0053,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0054,,2.0,cylindrical_18650,,nasa_arc_53_56,inferred:discharge_2.0A_min_2.1589V,4.0,nasa_B0054,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0055,,2.0,cylindrical_18650,,nasa_arc_53_56,inferred:discharge_2.0A_min_2.4794V,4.0,nasa_B0055,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+nasa,B0056,,2.0,cylindrical_18650,,nasa_arc_53_56,inferred:discharge_2.0A_min_2.6803V,4.0,nasa_B0056,"Doğrulanmamış kapsam: protokol veriden çıkarıldı, README ile karşılaştırılmadı."
+calce,CS2_3,LCO,1.1,prismatic,,multi_rate,multi_rate:discharge_multi_level_0.11-2.2A;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_3,Ayrı analiz: çok seviyeli deşarj; akım döngüden döngüye değişir
+calce,CS2_5,LCO,1.1,prismatic,,partial_low_soc,partial_low_soc:discharge_partial_3.77-2.7V_0.55A;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_5,"Ayrı analiz: kısmi döngü, düşük SOC bölgesi"
+calce,CS2_6,LCO,1.1,prismatic,,partial_low_soc,partial_low_soc:discharge_partial_3.77-2.7V_0.55A;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_6,"Ayrı analiz: kısmi döngü, düşük SOC bölgesi"
+calce,CS2_7,LCO,1.1,prismatic,,random_cutoff,random_cutoff:discharge_cc_0.55A_random_cutoff;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_7,"Ayrı analiz: 0,55 A; kesme gerilimi rastgele değiştirilmiş"
+calce,CS2_9,LCO,1.1,prismatic,,multi_rate,multi_rate:discharge_multi_level_0.11-2.2A;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_9,Ayrı analiz: çok seviyeli deşarj; akım döngüden döngüye değişir
+calce,CS2_24,LCO,1.1,prismatic,,partial_high_soc,partial_high_soc:discharge_partial_4.2-3.77V_0.55A;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_24,"Ayrı analiz: kısmi döngü, yüksek SOC bölgesi"
+calce,CS2_25,LCO,1.1,prismatic,,partial_high_soc,partial_high_soc:discharge_partial_4.2-3.77V_0.55A;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_25,"Ayrı analiz: kısmi döngü, yüksek SOC bölgesi"
+calce,CS2_33,LCO,1.1,prismatic,,cc_0p5C,cc_0p5C:discharge_cc_0.5C_to_2.7V;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_33,"Ana deney: 0,5C sabit akım, tam döngü"
+calce,CS2_34,LCO,1.1,prismatic,,cc_0p5C,cc_0p5C:discharge_cc_0.5C_to_2.7V;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_34,"Ana deney: 0,5C sabit akım, tam döngü"
+calce,CS2_35,LCO,1.1,prismatic,,cc_1C,cc_1C:discharge_cc_1C_to_2.7V;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_35,"Ana deney: 1C sabit akım, tam döngü"
+calce,CS2_36,LCO,1.1,prismatic,,cc_1C,cc_1C:discharge_cc_1C_to_2.7V;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_36,"Ana deney: 1C sabit akım, tam döngü"
+calce,CS2_37,LCO,1.1,prismatic,,cc_1C,cc_1C:discharge_cc_1C_to_2.7V;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_37,"Ana deney: 1C sabit akım, tam döngü"
+calce,CS2_38,LCO,1.1,prismatic,,cc_1C,cc_1C:discharge_cc_1C_to_2.7V;charge_cc_0.5C_to_4.2V_cv_to_0.05A,,calce_CS2_38,"Ana deney: 1C sabit akım, tam döngü"
+severson,b1c0,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1+batch2,fastcharge:3.6C(80%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12;severson_2017-06-30,parçalar b1c0+b2c7; kimlik: barkod yok; yazar listesine dayanıldı
+severson,b1c1,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1+batch2,fastcharge:3.6C(80%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12;severson_2017-06-30,parçalar b1c1+b2c8; kimlik: barkod yok; yazar listesine dayanıldı
+severson,b1c2,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1+batch2,fastcharge:3.6C(80%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12;severson_2017-06-30,parçalar b1c2+b2c9; kimlik: barkod yok; yazar listesine dayanıldı
+severson,b1c3,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1+batch2,fastcharge:4C(80%)-4C;discharge_4C_to_2.0V,30.0,severson_2017-05-12;severson_2017-06-30,parçalar b1c3+b2c15; kimlik: barkod yok; yazar listesine dayanıldı
+severson,b1c4,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1+batch2,fastcharge:4C(80%)-4C;discharge_4C_to_2.0V,30.0,severson_2017-05-12;severson_2017-06-30,parçalar b1c4+b2c16; kimlik: barkod yok; yazar listesine dayanıldı
+severson,b1c5,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:4.4C(80%)-4.4C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c5; kimlik: tek parça
+severson,b1c6,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:4.8C(80%)-4.8C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c6; kimlik: tek parça
+severson,b1c7,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:4.8C(80%)-4.8C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c7; kimlik: tek parça
+severson,b1c9,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(40%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c9; kimlik: tek parça
+severson,b1c11,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(50%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c11; kimlik: tek parça
+severson,b1c14,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(60%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c14; kimlik: tek parça
+severson,b1c15,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(60%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c15; kimlik: tek parça
+severson,b1c16,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(60%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c16; kimlik: tek parça
+severson,b1c17,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(60%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c17; kimlik: tek parça
+severson,b1c18,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(70%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c18; kimlik: tek parça
+severson,b1c19,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(70%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c19; kimlik: tek parça
+severson,b1c20,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(80%)-5.4C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c20; kimlik: tek parça
+severson,b1c21,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:5.4C(80%)-5.4C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c21; kimlik: tek parça
+severson,b1c23,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(30%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c23; kimlik: tek parça
+severson,b1c24,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(40%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c24; kimlik: tek parça
+severson,b1c25,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(40%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c25; kimlik: tek parça
+severson,b1c26,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(40%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c26; kimlik: tek parça
+severson,b1c27,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(40%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c27; kimlik: tek parça
+severson,b1c28,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(50%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c28; kimlik: tek parça
+severson,b1c29,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(50%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c29; kimlik: tek parça
+severson,b1c30,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(50%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c30; kimlik: tek parça
+severson,b1c31,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(50%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c31; kimlik: tek parça
+severson,b1c32,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(60%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c32; kimlik: tek parça
+severson,b1c33,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:6C(60%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c33; kimlik: tek parça
+severson,b1c34,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:7C(30%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c34; kimlik: tek parça
+severson,b1c35,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:7C(30%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c35; kimlik: tek parça
+severson,b1c36,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:7C(40%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c36; kimlik: tek parça
+severson,b1c37,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:7C(40%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c37; kimlik: tek parça
+severson,b1c38,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:7C(40%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c38; kimlik: tek parça
+severson,b1c39,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:7C(40%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c39; kimlik: tek parça
+severson,b1c40,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:8C(15%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c40; kimlik: tek parça
+severson,b1c41,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:8C(15%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c41; kimlik: tek parça
+severson,b1c42,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:8C(25%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c42; kimlik: tek parça
+severson,b1c43,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:8C(25%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c43; kimlik: tek parça
+severson,b1c44,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:8C(35%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c44; kimlik: tek parça
+severson,b1c45,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch1,fastcharge:8C(35%)-3.6C;discharge_4C_to_2.0V,30.0,severson_2017-05-12,parçalar b1c45; kimlik: tek parça
+severson,b2c0,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:1C(4%)-6C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c0; kimlik: tek parça
+severson,b2c1,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:2C(10%)-6C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c1; kimlik: tek parça
+severson,b2c2,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:2C(2%)-5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c2; kimlik: tek parça
+severson,b2c3,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:2C(7%)-5.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c3; kimlik: tek parça
+severson,b2c4,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:3.6C(22%)-5.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c4; kimlik: tek parça
+severson,b2c5,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:3.6C(2%)-4.85C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c5; kimlik: tek parça
+severson,b2c6,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:3.6C(30%)-6C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c6; kimlik: tek parça
+severson,b2c10,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:3.6C(9%)-5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c10; kimlik: tek parça
+severson,b2c11,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4C(13%)-5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c11; kimlik: tek parça
+severson,b2c12,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4C(31%)-5;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c12; kimlik: tek parça
+severson,b2c13,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4C(40%)-6C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c13; kimlik: tek parça
+severson,b2c14,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4C(4%)-4.85C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c14; kimlik: tek parça
+severson,b2c17,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.4C(24%)-5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c17; kimlik: tek parça
+severson,b2c18,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.4C(47%)-5.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c18; kimlik: tek parça
+severson,b2c19,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.4C(55%)-6C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c19; kimlik: tek parça
+severson,b2c20,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.4C(8%)-4.85C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c20; kimlik: tek parça
+severson,b2c21,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.65C(19%)-4.85C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c21; kimlik: tek parça
+severson,b2c22,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.65C(44%)-5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c22; kimlik: tek parça
+severson,b2c23,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.65C(69%)-6C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c23; kimlik: tek parça
+severson,b2c24,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.8C(80%)-4.8C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c24; kimlik: tek parça
+severson,b2c25,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.8C(80%)-4.8C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c25; kimlik: tek parça
+severson,b2c26,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.8C(80%)-4.8C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c26; kimlik: tek parça
+severson,b2c27,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.9C(27%)-4.75C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c27; kimlik: tek parça
+severson,b2c28,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.9C(61%)-4.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c28; kimlik: tek parça
+severson,b2c29,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:4.9C(69%)-4.25C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c29; kimlik: tek parça
+severson,b2c30,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.2C(10%)-4.75C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c30; kimlik: tek parça
+severson,b2c31,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.2C(37%)-4.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c31; kimlik: tek parça
+severson,b2c32,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.2C(50%)-4.25C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c32; kimlik: tek parça
+severson,b2c33,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.2C(58%)-4C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c33; kimlik: tek parça
+severson,b2c34,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.2C(66%)-3.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c34; kimlik: tek parça
+severson,b2c35,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.2C(71%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c35; kimlik: tek parça
+severson,b2c36,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.6C(25%)-4.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c36; kimlik: tek parça
+severson,b2c37,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.6C(38%)-4.25C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c37; kimlik: tek parça
+severson,b2c38,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.6C(47%)-4C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c38; kimlik: tek parça
+severson,b2c39,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.6C(58%)-3.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c39; kimlik: tek parça
+severson,b2c40,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.6C(5%)-4.75C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c40; kimlik: tek parça
+severson,b2c41,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:5.6C(65%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c41; kimlik: tek parça
+severson,b2c42,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:6C(20%)-4.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c42; kimlik: tek parça
+severson,b2c43,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:6C(31%)-4.25C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c43; kimlik: tek parça
+severson,b2c44,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:6C(40%)-4C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c44; kimlik: tek parça
+severson,b2c45,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:6C(4%)-4.75C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c45; kimlik: tek parça
+severson,b2c46,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:6C(52%)-3.5C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c46; kimlik: tek parça
+severson,b2c47,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch2,fastcharge:6C(60%)-3C;discharge_4C_to_2.0V,30.0,severson_2017-06-30,parçalar b2c47; kimlik: tek parça
+severson,b3c0,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5C(67%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c0; kimlik: tek parça
+severson,b3c1,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.3C(54%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c1; kimlik: tek parça
+severson,b3c3,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(36%)-4.3C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c3; kimlik: tek parça
+severson,b3c4,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(19%)-4.6C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c4; kimlik: tek parça
+severson,b3c5,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(36%)-4.3C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c5; kimlik: tek parça
+severson,b3c6,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:3.7C(31%)-5.9C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c6; kimlik: tek parça
+severson,b3c7,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:4.8C(80%)-4.8C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c7; kimlik: tek parça
+severson,b3c8,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5C(67%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c8; kimlik: tek parça
+severson,b3c9,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.3C(54%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c9; kimlik: tek parça
+severson,b3c10,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:4.8C(80%)-4.8C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c10; kimlik: tek parça
+severson,b3c11,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(19%)-4.6C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c11; kimlik: tek parça
+severson,b3c12,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(36%)-4.3C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c12; kimlik: tek parça
+severson,b3c13,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(19%)-4.6C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c13; kimlik: tek parça
+severson,b3c14,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(36%)-4.3C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c14; kimlik: tek parça
+severson,b3c15,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.9C(15%)-4.6C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c15; kimlik: tek parça
+severson,b3c16,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:4.8C(80%)-4.8C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c16; kimlik: tek parça
+severson,b3c17,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.3C(54%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c17; kimlik: tek parça
+severson,b3c18,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(19%)-4.6C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c18; kimlik: tek parça
+severson,b3c19,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(36%)-4.3C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c19; kimlik: tek parça
+severson,b3c20,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5C(67%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c20; kimlik: tek parça
+severson,b3c21,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:3.7C(31%)-5.9C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c21; kimlik: tek parça
+severson,b3c22,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.9C(60%)-3.1C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c22; kimlik: tek parça
+severson,b3c24,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5C(67%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c24; kimlik: tek parça
+severson,b3c25,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.3C(54%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c25; kimlik: tek parça
+severson,b3c26,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(19%)-4.6C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c26; kimlik: tek parça
+severson,b3c27,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(36%)-4.3C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c27; kimlik: tek parça
+severson,b3c28,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:3.7C(31%)-5.9C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c28; kimlik: tek parça
+severson,b3c29,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.9C(15%)-4.6C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c29; kimlik: tek parça
+severson,b3c30,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.3C(54%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c30; kimlik: tek parça
+severson,b3c31,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.9C(60%)-3.1C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c31; kimlik: tek parça
+severson,b3c33,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5C(67%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c33; kimlik: tek parça
+severson,b3c34,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.3C(54%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c34; kimlik: tek parça
+severson,b3c35,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(19%)-4.6C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c35; kimlik: tek parça
+severson,b3c36,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(36%)-4.3C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c36; kimlik: tek parça
+severson,b3c38,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5C(67%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c38; kimlik: tek parça
+severson,b3c39,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.3C(54%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c39; kimlik: tek parça
+severson,b3c40,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(19%)-4.6C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c40; kimlik: tek parça
+severson,b3c41,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.6C(36%)-4.3C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c41; kimlik: tek parça
+severson,b3c44,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:5.3C(54%)-4C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c44; kimlik: tek parça
+severson,b3c45,LFP,1.1,cylindrical_18650,A123 APR18650M1A,batch3,fastcharge:4.8C(80%)-4.8C-newstructure;discharge_4C_to_2.0V,30.0,severson_2018-04-12,parçalar b3c45; kimlik: tek parça

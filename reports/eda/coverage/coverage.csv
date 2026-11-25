@@ -1,0 +1,4 @@
+dataset_id,cells,cycles,avail_start_time_utc,avail_test_time_s,avail_charge_time_s,avail_discharge_time_s,avail_discharge_current_A,avail_temperature_mean_C,avail_temperature_max_C,avail_ambient_temperature_C,resistance_methods,ambient_C_min,ambient_C_max,cell_temp_mean_C_p05,cell_temp_mean_C_p95,discharge_current_A_median,protocols,has_timeseries,sampling_median_s,sampling_p95_s,large_gaps
+nasa,34,2794,0.0,1.0,0.9906943450250537,1.0,0.9910522548317824,1.0,1.0,1.0,eis_rct;eis_re,4.0,43.0,5.9959417508757,45.95494749406071,-2.010244253122133,33,False,,,
+calce,13,34369,0.0,1.0,0.9914166836393261,1.0,1.0,0.0,0.0,0.0,dc_pulse,,,,,-0.5501185059547424,6,False,,,
+severson,124,100501,0.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0,dc_pulse,30.0,30.0,31.26008850189029,37.440043720540054,,69,False,,,
