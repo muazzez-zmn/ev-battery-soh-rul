@@ -397,9 +397,14 @@ def conform(df: pd.DataFrame, schema: TableSchema) -> pd.DataFrame:
             if c.dtype == "string":
                 out[c.name] = out[c.name].astype(object)
     out = out[schema.column_names]
-    for c in schema.columns:  # tümüyle boş sayısal sütunlar (ör. boş tabloların birleşimi) object kalmasın
-        if c.dtype in ("float", "int") and out[c.name].dtype == object and out[c.name].isna().all():
-            out[c.name] = out[c.name].astype("float64" if c.dtype == "float" else "int64")
+    for c in schema.columns:  # boş ve dolu tabloların birleşiminde sayısal sütunlar object kalmasın
+        if c.dtype in ("float", "int") and out[c.name].dtype == object:
+            col = out[c.name]
+            num = pd.to_numeric(col, errors="coerce")
+            if num.isna().equals(col.isna()):  # yalnız gerçekten sayısal değerler dönüştürülür; metin hata olarak kalır
+                out[c.name] = num.astype("float64") if c.dtype == "float" or num.isna().any() else num.astype("int64")
+        elif c.dtype == "datetime" and out[c.name].dtype == object and out[c.name].isna().all():
+            out[c.name] = pd.Series(pd.NaT, index=out.index, dtype="datetime64[ns, UTC]")
     if schema.order_by:
         out = out.sort_values(list(schema.order_by), kind="stable").reset_index(drop=True)
     return out
