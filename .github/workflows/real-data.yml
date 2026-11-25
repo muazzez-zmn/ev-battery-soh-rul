@@ -10,8 +10,8 @@ on:
         default: "nasa calce"
         required: true
       stages:
-        description: "Aşamalar: report eda features benchmark errors package"
-        default: "report eda features benchmark errors package"
+        description: "Aşamalar: report eda features benchmark errors package summary"
+        default: "report eda features benchmark errors package summary"
         required: true
       bench_args:
         description: "Ek benchmark argümanları (ör. --sequence-families cross_domain_zero_shot)"
@@ -76,7 +76,7 @@ jobs:
         if: always()
         run: |
           cat reports/real/status.md >> "$GITHUB_STEP_SUMMARY" || true
-          for f in reports/benchmark/summary.md reports/errors/findings.md reports/eda/coverage/confounding.md; do
+          for f in reports/results.md reports/errors/findings.md reports/eda/coverage/confounding.md; do
             if [ -f "$f" ]; then { echo; echo "## $f"; cat "$f"; } >> "$GITHUB_STEP_SUMMARY"; fi
           done
       - name: Sonuçları results dalına yaz
